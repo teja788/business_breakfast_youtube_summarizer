@@ -83,6 +83,7 @@ OVERRIDES = {
     "CE Info Systems": "MAPMYINDIA.NS",           # listed company behind MapmyIndia
     "CE Info Systems (MapmyIndia)": "MAPMYINDIA.NS",
     "MapmyIndia": "MAPMYINDIA.NS",
+    "CAMS": "CAMS.NS",                         # Computer Age Management Services; search hit Precision Camshafts
 }
 
 # Curated sector by Yahoo symbol. Yahoo's sector API (quoteSummary/v7) 401s from
@@ -96,7 +97,7 @@ SECTOR_OVERRIDES = {
     "BEL.NS": "Defence", "BSE.NS": "Financial Services", "BAJAJHFL.NS": "Financial Services",
     "BHARTIARTL.NS": "Telecom", "BIOCON.NS": "Pharmaceuticals", "BLUESTARCO.NS": "Consumer Durables",
     "CCL.NS": "FMCG", "CDSL.NS": "Financial Services", "CGPOWER.NS": "Capital Goods",
-    "CANBK.NS": "Banking", "CRAMC.NS": "Financial Services", "COALINDIA.NS": "Mining",
+    "CANBK.NS": "Banking", "CAMS.NS": "Financial Services", "CRAMC.NS": "Financial Services", "COALINDIA.NS": "Mining",
     "COFORGE.NS": "IT", "CUMMINSIND.NS": "Capital Goods", "DCBBANK.NS": "Banking",
     "DIXON.NS": "Consumer Durables", "DRREDDY.NS": "Pharmaceuticals", "ERIS.NS": "Pharmaceuticals",
     "GMRAIRPORT.NS": "Infrastructure", "GRMOVER.NS": "FMCG", "GRSE.NS": "Defence",

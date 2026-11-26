@@ -1,0 +1,96 @@
+# Business Breakfast | Stock/Share Market News | 23rd November 2026 || TV5 Money
+# Uploaded: 2026-11-23
+# https://youtu.be/H7RFOgeVGfs
+# Telugu -> English translation by Codex
+
+[Vasanth:] Let us examine market strength. After Friday's negative opening, markets recovered sharply from the day's lows. Buying in IT and banking shares, together with continued FII buying, drove the reversal. After three falling sessions, IT gained about 1%; Infosys, HCL Technologies and TCS rose 1%-2%. Private banks gained more than 3.5%, led by IndusInd Bank, which rose nearly 8% to a one-month high. Axis Bank, Union Bank and HDFC Bank gained roughly 3%-4.5%.
+
+Bank Nifty rose more than 2.5%, broke 64,000 for the first time and closed near 64,635 at a record high, forming long bullish daily and weekly candles. Realty and auto also saw buying. Media corrected about 2%, while consumer durables and metals were under pressure. Nifty Midcap closed 0.4% higher and Smallcap marginally lower. Apollo Hospitals, Axis Bank, Max Healthcare, HDFC Bank, UltraTech Cement and Maruti Suzuki were among the gainers; Titan, Tata Steel, NTPC, HAL, Eternal and Dr Reddy's were among the losers.
+
+The rupee strengthened below 93 to a seven-month high, while India VIX jumped about 8%. Gold rebounded after last week's steep sell-off amid talk of a possible Federal Reserve rate increase. Nifty opened lower near 25,368, recovered to an intraday high of 25,808 and closed more than 1% higher; Sensex gained roughly 890 points. US markets closed negative and Asian markets were in the red, but Gift Nifty was up 75-80 points, indicating a gap-up opening.
+
+[Vasanth:] Kutumba Rao, Kranthi and Ramakrishna are with us on Zoom. Kutumba Rao garu, Friday brought a good rally and Gift Nifty indicates another gap-up. Can the rally continue or should we expect consolidation?
+
+[Kutumba Rao:] Watch the ups and downs carefully because this move has been driven purely by FII buying. This was the fourth consecutive rising week and markets are within striking distance of lifetime highs. Yet last week Nifty gained about 2.85% and Sensex 2.7%, while Midcap was nearly flat and Smallcap closed negative. Domestic institutions sold about Rs 13,000 crore while FIIs bought more than Rs 62,000 crore. Only large-caps are moving. Friday's breadth stayed negative despite the strong recovery: 1,406 advances against 2,192 declines on NSE. It is an institution-driven, not retail-driven, rally.
+
+The dollar reached almost a 20-month high globally, yet the rupee strengthened to 92.67, a seven-month high. If FII flows stop, our markets can correct sharply. The US had one of its biggest weekly falls: Dow, Nasdaq and S&P fell more than 8%, Nasdaq nearly 10% and below 23,000, S&P below 7,000 and Dow below 49,000. It would be foolish to assume India can remain strong indefinitely without a US recovery, though our economy is resilient.
+
+October core-sector output grew 10.9% year on year as iron, coal and electricity production did well. November has more holidays, but output may still be close to 10%. Gold fell more than 10% and silver about 15% in one week after hawkish Fed commentary; gold fell below $4,000 per ounce and may go below $3,500. Palladium and platinum also weakened. Immediate recovery is uncertain, though prices may stabilize.
+
+The market assigns a 96% chance to a US rate hike. We must see what RBI does on December 4 because Indian retail inflation is above target. Higher rates may control inflation but hurt growth; El Nino is another issue. Investors who bought four weeks ago should protect profits with trailing stop-losses.
+
+Banking is the clear sector winner. Nifty gained 2.85% last week while Bank Nifty gained nearly 6%; over four weeks Nifty rose about 14% and Bank Nifty nearly 20%. Both PSU and private banks participated. Nifty's highest call open interest is at 26,000 and puts at 25,500. A sustained break above 26,000 can take Nifty toward lifetime highs. Bank Nifty call open interest has shifted to 65,000. Put implied volatility near 15 is above call IV near 13 and VIX remains elevated, but the setup still supports the rally. PCR is near 1.44 and deserves attention.
+
+Today is the monthly F&O expiry, so December rollovers must be watched. By the second or third week of December, expectations for third-quarter results will start building. FIIs have effectively brought the Christmas rally early; long-only funds have earned about 20% in dollar terms from the low. Do not become excessively bullish. Stay with momentum, use trailing stops and hold only selected stocks. We warned against shares above 100 PE; many mid- and small-caps have not recovered even during this four-week rally. Stay invested where volumes and higher-top/higher-bottom formations confirm strength. Ashoka Buildcon, Waaree Energies, ACME Solar, Adani Energy, Natco Pharma and Maruti Suzuki may see action. It remains a buy-on-dips market, but protect profits.
+
+[Ramakrishna:] Technically Nifty and Bank Nifty are very strong. Bank Nifty gained 2.5% Friday and about 5%-5.9% for the week as Union Bank, Bank of Maharashtra, Kotak, Federal Bank, Axis and ICICI approached 52-week highs. Since October's bottom the market has risen about 16% with higher highs and higher lows. Immediate Nifty resistance is 26,000 and then the lifetime high of 26,373; short-term support is 25,500. RSI is 78.13 and MACD is rising, though contracting histogram bars warn of a one-day cool-off. India VIX rose 7.51%. In Nifty 500, about 250 shares rose and 250 fell; a few heavyweights such as ICICI Bank, HDFC Bank and Reliance drove the index. For monthly settlement, 26,200 call writing is resistance and 25,500 put writing is support.
+
+[Kranthi:] The market is in an uptrend led by liquidity. FII inflows this month exceed Rs 1 lakh crore. SEBI's consultation paper on FII disclosure norms may encourage further flows, but December holiday activity must be watched. Nifty may touch 26,000 intraday, though selling can emerge at the higher range. Sustaining above 26,000 for a few days could bring a catch-up rally in mid- and small-caps. Crude is around $90-$92; a decline of another $10-$15 a barrel would ease Indian inflation concerns. For the next few days or weeks Nifty may stay within a 25,000-26,000 band. Tata Steel's subsidiary transaction with APL Apollo Tubes and Tata Steel's reciprocal stake purchase in APL Apollo are an interesting deal to watch. Large-caps remain positive.
+
+[Caller:] Can I pick up TD Power Systems, Pricol and E2E Networks during this weakness?
+
+[Kutumba Rao:] Accumulate TD Power Systems slowly. Results did not lift it much, but it also did not fall and is stabilizing. Buy with a stop-loss at Rs 550-Rs 560. E2E Networks is exposed to the global AI/chip correction and closed near Rs 478 after falling below Rs 500, but Indian demand and its domestic work support the business. Hold it and buy slowly rather than aggressively.
+
+[Caller:] Can I buy Azad Engineering and a jewellery share for the long term? I own Nvidia and Netflix at low prices and am up 200%; can I add?
+
+[Kutumba Rao:] Wait on Azad Engineering after its strong aerospace and defence rally. Fresh buying is preferable near or below Rs 2,000, not immediately; existing positional traders should use a trailing stop. Nvidia should already have seen some profit-booking. It broke critical $150 support and slid toward $120; watch for a recovery toward $150 to make another exit. Netflix has adjusted its model and is holding near $57, but near its one-month high around $66-$67, partially exit.
+
+[Caller:] I bought MTAR Technologies near Rs 7,630 and am down 26%. Can I add?
+
+[Ramakrishna:] It trades near Rs 5,614 and has pulled back to support. Add near Rs 5,300 with a strict stop; below Rs 5,000-Rs 5,050 it can weaken further.
+
+[Caller:] We hold Happiest Minds for the long term.
+
+[Kutumba Rao:] Hold. We discussed it near Rs 400 when ITC's takeover became known, but it corrected about 30% after the acquisition. With a free-float market capitalization around Rs 2,400 crore and more than Rs 1,800 crore cash, it is underpriced. Under a large group such as ITC, it can revive despite being near its 52-week low.
+
+[Caller:] I hold GMR Airports at Rs 110, MosChip at Rs 260 and PVP Ventures at Rs 68 for two years.
+
+[Kutumba Rao:] GMR was bought high near resistance at Rs 110-Rs 115. Hold; it can return above Rs 110, and exit then. MosChip has disappointing results and no fresh triggers; below Rs 160 it may revisit its 52-week low. Exit on rallies and shift to another stock. The audio did not permit a reliable PVP Ventures answer.
+
+[Caller:] What about ESDS and Kotak Mahindra Bank?
+
+[Kranthi:] ESDS had speculative listing activity up to about Rs 1,800 and has since declined consistently. Medium- or short-term holders should exit on rallies. Hold Kotak Mahindra Bank: Bank Nifty is at a lifetime high, FII flows are strong and Kotak must participate if Nifty rallies further.
+
+[Caller:] What about Pricol, a jewellery company, and CDSL versus CAMS for the long term?
+
+[Kutumba Rao:] Pricol is a strong auto-component company and looks attractive after correcting from about Rs 750 to Rs 620; hold. Be cautious with gold and jewellery shares after gold's more than 20% correction. Festival and wedding demand can support them, but after December they may not remain as strong; use trailing stops for positional trades. Market-infrastructure businesses such as CDSL and CAMS can be bought on declines for the long term.
+
+[Caller:] Can I enter Viyash Scientific and RVNL?
+
+[Kranthi:] Viyash has speculative activity, but medium- to long-term investors may add on dips. Hold RVNL if already owned. A pre-budget railway rally is possible; wait for renewed positive momentum before a fresh medium- or short-term entry.
+
+[Caller:] Tenneco for the long term?
+
+[Kutumba Rao:] It has weakened after results missed high expectations for about Rs 800 crore topline and Rs 125-Rs 130 crore bottom line, though results improved quarter on quarter. Hold at current levels. Support is Rs 450-Rs 460; below Rs 450 be cautious because it may test its 52-week low.
+
+[Vasanth:] Markets opened gap-up. Nifty is above 25,900 and Bank Nifty around 64,635.
+
+[Kutumba Rao:] IT shares are leading, with TCS, Infosys and HCL Tech strong. Nifty must sustain above 25,900 intraday and close above 26,000 to build momentum; persistent trade below 25,900 needs caution. All 12 Bank Nifty stocks are positive. SBI is near Rs 1,178 and may approach its 52-week high. HDFC Bank is near Rs 860; above Rs 860 it can target Rs 1,000-plus over the next couple of months. HLV is at a 20% upper circuit; investors who bought above double digits should use the rally to exit. 63 Moons may improve after the NSEL issue and distribution of roughly Rs 2,000 crore; it is already up 6%. Metals are weak, IT better and banking momentum continues.
+
+[Ramakrishna:] Nifty's morning gain eased from 130-150 points to about 75. Monthly settlement can raise volatility. Try positional longs near 25,700-25,750. Intraday, 25,950 can offer a selling opportunity; for a breakout long, wait for today's high near 25,990 and a move above 26,000.
+
+[Caller:] I am down 60% in Vedanta-related demerged shares and Shakti Pumps.
+
+[Kutumba Rao:] We advised selling the six Vedanta shares after demerger because special situations move quickly. Now there is little choice but to hold and reduce positions on rallies. Metals are range-bound to weak as copper and other base metals sit at multi-month lows. APL Apollo also opened 10% down after buying Tata Steel's tube company at what the market sees as a high price. Wait for rallies and remain cautious.
+
+[Caller:] I am in losses in Anant Raj, Newgen Software and JM Financial.
+
+[Ramakrishna:] Newgen trades near Rs 416 and has consolidated between Rs 400-Rs 500 for a year after major two-year weakness; exit it. Anant Raj near Rs 443 is close to support and may be held, but exit if it decisively breaks Rs 390.
+
+[Email to Kranthi:] Can one buy HFCL, Sterlite Technologies and Netweb?
+
+[Kranthi:] HFCL reached Rs 282 and is consolidating. Its decent results are already priced in. Investors with high risk appetite and conviction in the data-centre theme can build medium- to long-term positions in Sterlite Technologies and HFCL with strict stop-losses.
+
+[Email to Kutumba Rao:] Can Laurus Labs be bought on dips?
+
+[Kutumba Rao:] Yes. Earnings and business momentum are strong, but it has not corrected much from its Rs 2,488 52-week high, only about Rs 160-Rs 170. It becomes a good bet near Rs 2,000-Rs 2,100 if a market correction takes it there.
+
+[Email to Ramakrishna:] Can Bosch be bought given bonus and split news?
+
+[Ramakrishna:] If it can be held for another year, it can provide moderate to good returns.
+
+[Email to Kranthi:] Can STL Networks be bought now?
+
+[Kranthi:] Buy slowly and add on dips.
+
+[Vasanth:] Thank you. Tomorrow is a market holiday, so Business Breakfast returns the day after tomorrow.

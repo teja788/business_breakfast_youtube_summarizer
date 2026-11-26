@@ -5,6 +5,33 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| Suzlon | Hold | — | Hold at current levels without averaging. | 2026-11-26 | 14 | Hold x9, Accumulate x3, Add x1, Buy x1 |
+| Happiest Minds | Hold | near Rs 81 | Hold while ITC Infotech transaction steps proceed. | 2026-11-26 | 11 | Hold x4, Watch x2, Accumulate x2, Buy x2, Avoid x1 |
+| VA Tech Wabag | Accumulate | around Rs 1,800 | Accumulate slowly in tranches with an extremely long-term view. | 2026-11-26 | 6 | Hold x2, Buy x2, Watch x1, Accumulate x1 |
+| REC | Hold | — | Hold for dividend until the PFC merger; avoid aggressive averaging. | 2026-11-26 | 4 | Hold x3, Sell x1 |
+| Shakti Pumps | Sell | on rallies | Use rallies to exit and do not average. | 2026-11-26 | 4 | Sell x3, Hold x1 |
+| SJVN | Hold | — | Hold mainly for dividend income. | 2026-11-26 | 4 | Hold x3, Sell / switch out x1 |
+| Asian Paints | Hold | — | Hold despite increased competition. | 2026-11-26 | 2 | Avoid x1, Hold x1 |
+| LG Electronics | Buy | on weakness | Buy on weakness for the medium to long term. | 2026-11-26 | 2 | Buy (long term) x1, Buy x1 |
+| HG Infra Engineering | Hold | — | Hold cautiously but do not average. | 2026-11-26 | 2 | Hold x2 |
+| Shriram Finance | Hold | — | Hold existing shares; do not initiate fresh buying now. | 2026-11-26 | 2 | Buy x1, Hold x1 |
+| Midwest | Sell | stop-loss Rs 920-Rs 930 | Exit on rallies or maintain a strict stop. | 2026-11-26 | 2 | Watch x1, Sell x1 |
+| Oriana Power | Avoid | near Rs 180 | Do not average; wait a couple of quarters. | 2026-11-26 | 2 | Hold x1, Avoid x1 |
+| Bosch | Buy | after 3:1 bonus and split to Rs 2 face value | Buy only after it trades ex-bonus and ex-split. | 2026-11-26 | 1 | Buy x1 |
+| Laurus Labs | Buy | Rs 2,000-Rs 2,100 | Buy if a market correction brings it into the preferred band. | 2026-11-23 | 23 | Buy x11, Hold x10, Accumulate x1, Watch x1 |
+| CDSL | Accumulate | on declines | Buy on declines for the long term. | 2026-11-23 | 9 | Hold x4, Accumulate x2, Sell x1, Avoid x1, Buy x1 |
+| GMR Airports | Hold | exit above Rs 110 | Hold for a recovery above the purchase area, then exit. | 2026-11-23 | 7 | Hold x3, Buy x2, Buy / switch into x1, Watch x1 |
+| Azad Engineering | Watch | Rs 2,000 or below | Wait for a deeper correction before fresh buying. | 2026-11-23 | 5 | Watch x2, Hold x2, Accumulate x1 |
+| MosChip | Sell | on rallies | Exit on rallies and shift to a better stock. | 2026-11-23 | 4 | Avoid x1, Watch x1, Accumulate x1, Sell x1 |
+| E2E Networks | Accumulate | near Rs 478 | Hold and add slowly, not aggressively. | 2026-11-23 | 3 | Hold x2, Accumulate x1 |
+| TD Power Systems | Buy | stop-loss Rs 550-Rs 560 | Accumulate slowly with a stop-loss. | 2026-11-23 | 3 | Buy on dips x1, Hold x1, Buy x1 |
+| Pricol | Hold | near Rs 620 | Hold after the correction. | 2026-11-23 | 3 | Buy x2, Hold x1 |
+| CAMS | Accumulate | on declines | Buy on declines for the long term. | 2026-11-23 | 2 | Watch x1, Accumulate x1 |
+| Nvidia | Sell | near $150 | Use a recovery toward critical former support to exit further. | 2026-11-23 | 1 | Sell x1 |
+| Netflix | Sell | near $66-$67 | Partially exit near the one-month high. | 2026-11-23 | 1 | Sell x1 |
+| Tenneco | Hold | support Rs 450-Rs 460 | Hold, but be cautious below Rs 450. | 2026-11-23 | 1 | Hold x1 |
+| HLV | Sell | on the 20% upper-circuit rally | Use the rally to exit. | 2026-11-23 | 1 | Sell x1 |
+| Vedanta-related demerged shares | Sell | on rallies | Hold for now and reduce positions on rallies. | 2026-11-23 | 1 | Sell x1 |
 | Poonawalla Fincorp | Accumulate | — | Prefer larger NBFCs and remain invested. | 2026-11-20 | 7 | Hold x4, Accumulate x2, Buy x1 |
 | Jio Financial Services | Accumulate | — | Prefer larger NBFCs and remain invested. | 2026-11-20 | 7 | Hold x5, Buy x1, Accumulate x1 |
 | IDFC First Bank | Buy | above Rs 89-Rs 90 | Preferred over Federal Bank; buy at the take-off stage. | 2026-11-20 | 6 | Buy x2, Sell x1, Sell / switch out x1, Hold x1, Watch x1 |
@@ -12,7 +39,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | ICICI Bank | Buy | — | A definite good bet among stronger banks. | 2026-11-20 | 2 | Buy x2 |
 | Piramal Finance | Accumulate | — | Prefer larger NBFCs and remain invested. | 2026-11-20 | 1 | Accumulate x1 |
 | Gold ETF | Avoid | gold near $3,500 per ounce | Avoid a short-horizon fresh purchase; another 5%-10% correction is possible. | 2026-11-20 | 1 | Avoid x1 |
-| Happiest Minds | Buy | — | Buy at current levels. | 2026-11-19 | 9 | Watch x2, Hold x2, Accumulate x2, Buy x2, Avoid x1 |
 | NCC | Hold | Rs 229 | Hold; consider fresh purchases only after momentum returns. | 2026-11-18 | 16 | Hold x11, Accumulate x2, Add x1, Watch x1, Buy x1 |
 | Kaynes Technology | Avoid | — | Avoid immediately after heavy short-selling following the results. | 2026-11-18 | 2 | Watch x1, Avoid x1 |
 | Birla Corporation | Hold | — | Hold despite a 20% caller loss. | 2026-11-18 | 2 | Hold x2 |
@@ -38,14 +64,11 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | KIMS | Buy | — | Kutumba Rao's preferred hospital-sector choice. | 2026-11-05 | 5 | Hold x3, Buy x2 |
 | South Indian Bank | Buy | Caller bought at Rs 49 | Own it and buy on every decline. | 2026-11-05 | 4 | Hold x2, Sell x1, Buy x1 |
 | IREDA | Sell | Bought at Rs 258; rally zone around Rs 120-130 | Do not average; use a mild rally to shift into a stronger stock. | 2026-11-05 | 3 | Sell x2, Hold x1 |
-| SJVN | Hold | Bought at Rs 150 | Do not add; hold only if willing to wait and collect dividends. | 2026-11-05 | 3 | Hold x2, Sell / switch out x1 |
 | Tata Elxsi | Buy | Caller bought around Rs 8,200 | The worst appears over; averaging can be considered. | 2026-11-05 | 2 | Avoid x1, Buy x1 |
 | Apollo Hospitals | Buy | — | Choose it for safety and sector leadership. | 2026-11-05 | 1 | Buy x1 |
 | Coal India | Buy | fresh-money purchase only | Buy with fresh money, not by selling SettleMint [as heard] and KP Energy at depressed levels. | 2026-11-03 | 6 | Hold x3, Buy x2, Accumulate x1 |
 | KP Energy | Hold | caller was down 40% | Do not sell now because valuation is becoming attractive. | 2026-11-03 | 5 | Hold x2, Buy x1, Sell x1, Accumulate x1 |
 | SettleMint [as heard] | Hold | caller was down 60% | Do not sell at current levels; wait for regulatory clarity and a relief rally. | 2026-11-03 | 1 | Hold x1 |
-| Laurus Labs | Hold | about Rs 2,390 after falling from an intraday result peak near Rs 2,440; investor had a 50% profit | Long-term investors need not sell or hurry to book profit. | 2026-11-02 | 22 | Buy x10, Hold x10, Accumulate x1, Watch x1 |
-| E2E Networks | Hold | caller bought 1,000 shares at Rs 690; current price near Rs 495; minor support Rs 460 and major support Rs 397-425 | Wait patiently through the AI-trade reversal and monitor the stated support levels. | 2026-11-02 | 2 | Hold x2 |
 | Trent | Buy | on an intraday decline after a roughly 5.5-6% result-day rise | An intraday pullback could offer a buying opportunity. | 2026-10-30 | 3 | Hold x2, Buy x1 |
 | Titagarh Rail Systems | Sell | exit on a relief rally near Rs 750-800 | Use a relief rally to exit if stuck at a higher purchase price. | 2026-10-30 | 2 | Sell x2 |
 | TempSense Instruments India | Watch | caller bought at Rs 550; stock near Rs 514 | Wait for the September-quarter result before taking a fresh view. | 2026-10-30 | 1 | Watch x1 |
@@ -55,7 +78,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Archean Chemical Industries | Hold | caller cited about Rs 520 | Hold despite the delayed expansion and underperformance. | 2026-10-29 | 1 | Hold x1 |
 | Paytm | Buy | on every dip | Buy on declines after the strong result. | 2026-10-27 | 4 | Buy x3, Hold x1 |
 | Netweb Technologies | Hold | caller referenced about Rs 5,300 | Hold for potential upside of roughly 25-30%. | 2026-10-26 | 6 | Hold x2, Buy x2, Accumulate on dips x1, Watch x1 |
-| Azad Engineering | Accumulate | around Rs 2,400 | Build the desired quantity in stages. | 2026-10-26 | 4 | Hold x2, Watch x1, Accumulate x1 |
 | SCTL | Hold | corrected to about Rs 335 after rising from Rs 150 to Rs 450 | Hold and reassess after the result. | 2026-10-26 | 4 | Hold x2, Watch x1, Buy x1 |
 | NSDL | Hold | IPO allotment | Hold without worry. | 2026-10-26 | 3 | Hold x2, Buy x1 |
 | KRN Heat Exchanger | Accumulate | current corrected levels | Accumulate gradually rather than all at once. | 2026-10-26 | 3 | Hold x1, Watch x1, Accumulate x1 |
@@ -101,7 +123,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | IRCON International | Hold | caller owns 400 shares at Rs 60 | Hold; current valuation remains attractive. | 2026-10-13 | 2 | Sell x1, Hold x1 |
 | Quality Power | Hold | listed near Rs 600; 52-week high near Rs 1,680 | Hold; long-term investors may buy on declines. | 2026-10-13 | 1 | Hold x1 |
 | Shivalik Bimetal Controls | Hold | corrected from about Rs 1,200 to Rs 1,055 | Hold and review the next quarterly result. | 2026-10-13 | 1 | Hold x1 |
-| CDSL | Hold | caller average Rs 1,700; portfolio down up to 35% | Hold patiently for a recovery in market activity. | 2026-10-12 | 8 | Hold x4, Sell x1, Avoid x1, Buy x1, Accumulate x1 |
 | ITC | Hold | caller average Rs 450 | Hold with patience rather than exit at a loss. | 2026-10-12 | 6 | Hold x4, Watch x1, Accumulate x1 |
 | Sai Parenterals | Buy | not stated | Suitable for investors with a long-term view. | 2026-10-09 | 9 | Buy x5, Hold x2, Watch x1, Add x1 |
 | Suzlon Energy | Hold | caller was down 30%; earlier reference near Rs 60-70 | Hold for now, but expect a long recovery period. | 2026-10-09 | 8 | Hold x5, Buy x2, Sell x1 |
@@ -123,11 +144,8 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Ather Energy | Watch | after a strong rally and move into correction | Wait before fresh buying; do not hurry. | 2026-09-30 | 5 | Accumulate x1, Buy x1, Hold x1, Add x1, Watch x1 |
 | Cupid | Avoid | around a P/E of 286 | Do not buy the highly speculative counter. | 2026-09-30 | 4 | Hold x1, Accumulate x1, Watch x1, Avoid x1 |
 | Capstone Services | Buy | current levels for a three-to-five-year horizon | Accumulate for the long term. | 2026-09-30 | 3 | Buy x2, Hold x1 |
-| Shakti Pumps | Sell | exit into a rally around Rs 520-530 | Use a rally to exit and do not expect old highs soon. | 2026-09-30 | 2 | Hold x1, Sell x1 |
 | Lalithaa Jewellery | Watch | do not chase near Rs 393; it was recently available near Rs 280-290 | Wait for second-half results before entering. | 2026-09-30 | 2 | Hold x1, Watch x1 |
-| Suzlon | Accumulate | current levels as a positional trade | Start accumulating gradually. | 2026-09-29 | 13 | Hold x8, Accumulate x3, Add x1, Buy x1 |
 | SBI | Buy | start with about 25% of the intended quantity | Preferred banking choice over Bajaj Finance; build in stages. | 2026-09-29 | 8 | Buy x5, Buy on dips x1, Accumulate x1, Hold x1 |
-| MosChip | Accumulate | current levels as a positional trade | Start accumulating gradually. | 2026-09-29 | 3 | Avoid x1, Watch x1, Accumulate x1 |
 | BHEL | Hold | caller entry Rs 1,896; add on dips | Hold for the long term and add gradually on weakness. | 2026-09-29 | 3 | Watch x2, Hold x1 |
 | RattanIndia Enterprises / RattanIndia Power | Avoid | before quarterly results | Do not average now; reassess only after results. | 2026-09-29 | 1 | Avoid x1 |
 | AU Small Finance Bank | Hold | about Rs 100 below its 52-week high | Hold with a one-year view, while watching drought-related banking risk. | 2026-09-29 | 1 | Hold x1 |
@@ -185,7 +203,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | HPL Electric | Hold | current levels | Hold existing shares but do not add now. | 2026-09-10 | 4 | Hold x3, Watch x1 |
 | Hitachi Energy | Hold | use a distant trailing stop-loss | Retain for the long term. | 2026-09-10 | 3 | Hold x2, Buy x1 |
 | Sansera Engineering | Buy | current levels in stages | Preferred auto-ancillary choice. | 2026-09-10 | 3 | Buy x2, Accumulate x1 |
-| Pricol | Buy | current levels in stages | Preferred auto-ancillary choice. | 2026-09-10 | 2 | Buy x2 |
 | SG Mart | Watch | closer to Rs 720 | Wait after the sharp rally and consider only on further weakness. | 2026-09-10 | 1 | Watch x1 |
 | Zaggle Prepaid Ocean Services | Sell | on a small rally; failed near Rs 260-270 | Shift to a stronger stock unless retaining only a small dark-horse position. | 2026-09-09 | 2 | Avoid x1, Sell x1 |
 | Vikram Solar | Avoid | current levels | Do not treat a weak stock as a contrarian bet merely because it has fallen. | 2026-09-09 | 1 | Avoid x1 |
@@ -201,7 +218,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Goldiam International | Sell | rally exit; prior move roughly 200 to 400 in two months | Use a rally to exit the speculative position. | 2026-09-08 | 1 | Sell x1 |
 | Genesys International | Sell | exit on a rally | Use a recovery to leave the more speculative holding. | 2026-09-08 | 1 | Sell x1 |
 | Deep Industries | Buy | near 52-week high; attractive P/E | Buy only with a trailing stop-loss. | 2026-09-08 | 1 | Buy x1 |
-| GMR Airports | Watch | below 100 | Wait; do not hurry to buy or average. | 2026-09-07 | 6 | Hold x2, Buy x2, Buy / switch into x1, Watch x1 |
 | Adani Power | Hold | caller down 11% | Hold but do not add or average. | 2026-09-07 | 6 | Hold x3, Buy x3 |
 | Reliance Infrastructure | Sell | caller cost 301; prior exit 370; current described about 57 lower than 300 | Exit and consider shifting to a better counter. | 2026-09-07 | 3 | Avoid x2, Sell x1 |
 | LIC Housing Finance | Sell | caller cost 890; current described near 560 | Use a recovery to exit with a smaller loss. | 2026-09-07 | 3 | Hold x1, Buy x1, Sell x1 |
@@ -223,7 +239,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Acutaas Chemicals | Hold | caller cost 3460 | Hold for the long term. | 2026-09-03 | 2 | Accumulate x1, Hold x1 |
 | Kennametal | Buy | current levels; near 52-week high | Buy if very low liquidity and ASM status are acceptable. | 2026-09-03 | 1 | Buy x1 |
 | Bharat Forge | Watch | above 2000; possible 2200-2300 | Watch for a small rally while the stock sustains above Rs 2000. | 2026-09-02 | 2 | Accumulate x1, Watch x1 |
-| Oriana Power | Hold | caller cost 3000; current about 1220 | Hold for a possible partial recovery, but expect it to take time. | 2026-09-02 | 1 | Hold x1 |
 | TBZ | Watch | takeover value about 1000 crore | Watch after GRT's proposed acquisition and open offer. | 2026-09-01 | 1 | Watch x1 |
 | Astra Microwave | Accumulate | on declines | Accumulate only on corrections; do not chase the stock at multi-year highs. | 2026-09-01 | 1 | Accumulate x1 |
 | AXISCADES | Buy | around 220 | Wait for a deeper correction toward Rs 220 before buying. | 2026-09-01 | 1 | Buy x1 |
@@ -285,7 +300,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Union Bank | Avoid | — | Not worth a fresh entry. Banks in sleeping mode. Wait for dividend record dates. | 2026-08-17 | 2 | Sell x1, Avoid x1 |
 | Archean Chemicals | Buy | around 500 | Buy for 1-2 years. Suggested at recent workshops. Multiple support points near 500. | 2026-08-17 | 1 | Buy x1 |
 | Yadarth Hospitals | Buy | — | Priority pick along with KIMS among four hospital stocks. | 2026-08-17 | 1 | Buy x1 |
-| Midwest | Watch | 1286 | Wait and watch for now. | 2026-08-17 | 1 | Watch x1 |
 | Power Sector ETF | Buy | — | Power stocks will perform brilliantly in the next 3-5 years. Any power sector ETF is a good investment. | 2026-08-17 | 1 | Buy x1 |
 | Larsen & Toubro | Buy | — | His large-cap pick when asked for a stock idea for a caller's son's birthday. | 2026-08-13 | 3 | Buy x2, Watch x1 |
 | IRCTC | Sell | — | Sell on rallies. Best of times are over. Stock weak and profit came in weak. | 2026-08-13 | 2 | Hold x1, Sell x1 |
@@ -294,7 +308,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Kwality Wall's (India) | Buy | — | Mid-cap pick for the caller's son. Ice cream company; anchor added valuations are attractive. | 2026-08-13 | 1 | Buy x1 |
 | Container Corporation of India | Hold | caller sitting on a 40-60% loss | Hold. The only one of the caller's three loss-making stocks he said to keep. | 2026-08-13 | 1 | Hold x1 |
 | LIC | Hold | caller holding from the IPO | Hold and wait-and-watch. Returns at least flat after the bonus; good dividends, but no signs of much capital appreciation. | 2026-08-11 | 7 | Hold x4, Accumulate x1, Watch x1, Buy x1 |
-| REC | Hold | caller bought at 400; PFC-REC merger under way | Hold, patience needed. Same answer as PFC -- no specific negative news, flattish results, low disbursements, low PE, high dividend yield. | 2026-08-11 | 3 | Hold x2, Sell x1 |
 | NHPC | Hold | caller bought at 105 | Hold; after it goes ex-dividend, trade it if he has trading capacity, or average once. Hilly-region rains better; green energy demerger expected. | 2026-08-11 | 3 | Hold x3 |
 | Power Finance Corporation (PFC) | Hold | caller bought at 400; consolidated PE 3.5 | Hold, patience needed. No specific negative news despite yesterday's sharp fall; flattish results, low PE, very high dividend yield. | 2026-08-11 | 1 | Hold x1 |
 | Veritas Advertising | Sell | caller bought 3,000 shares in the 10s; now around 34-36 | SME counter with price/trading restrictions and stuck in lower circuits -- try carefully to get out. | 2026-08-11 | 1 | Sell x1 |
@@ -332,7 +345,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Lokesh Machines | Hold | book partial profits at current levels and keep a trailing stop loss (caller at 90% profit) | Book partial profits with a trailing stop - hyper-activity post sanctions relief, but it is in ESM with a 2% range. | 2026-07-24 | 2 | Hold x2 |
 | Vedanta demerged entities | Watch | analyse each demerged stock separately | No blanket verdict - the exit was on listing day (~20% returns); now judge power, aluminium and steel individually. | 2026-07-24 | 1 | Watch x1 |
 | Vedanta | Hold | — | Hold - the commodity cycle turns up again on crude prices, despite the Delhi HC setback. | 2026-07-23 | 10 | Buy x3, Hold x3, Accumulate x1, Avoid x1, Add x1, Watch x1 |
-| VA Tech Wabag | Watch | good entry at 1925-1950 (currently 2048) | Wait for the 1925-1950 zone - the all-time-high breakout point is a good entry. | 2026-07-23 | 5 | Hold x2, Buy x2, Watch x1 |
 | HBL Engineering | Sell | exit on an intermittent rally to 770-780 (bought at 830) | The best of the time is over; the stock is fully priced - exit on rallies. | 2026-07-23 | 4 | Sell x2, Buy x1, Avoid x1 |
 | Nykaa | Hold | book partial profits at current levels; hold rest with a trailing stop (caller at 34% profit) | Book partial profits and hold the rest with a trailing stop - it is performing well. | 2026-07-23 | 2 | Hold x2 |
 | Varun Beverages | Sell | exit a bit when a rally comes; do not average | A seasonal stock, weak as of now - exit on rallies rather than averaging. | 2026-07-23 | 2 | Hold x1, Sell x1 |
@@ -408,7 +420,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Sai Parentals | Buy | — | Good long-term buy; watch results. | 2026-07-09 | 1 | Buy x1 |
 | KSH International | Buy | — | Prominent power-transmission/HVDC-transformer name; momentum high; can buy. | 2026-07-09 | 1 | Buy x1 |
 | Apar Industries | Accumulate | accumulate on dips near 13,000 | Good stock but momentum stock; safer near 13,000; accumulate on dips. | 2026-07-09 | 1 | Accumulate x1 |
-| Shriram Finance | Buy | accumulate on declines | Definitely buy; accumulate on every decline. | 2026-07-09 | 1 | Buy x1 |
 | Graphite India | Sell | exit on rallies | Exit on rallies. | 2026-07-09 | 1 | Sell x1 |
 | Zomato | Sell | exit on rally | Sitting on 50% profit - exit on the rally. | 2026-07-09 | 1 | Sell x1 |
 | HCC | Hold | — | Risky dark-horse contractor with a possible nuclear angle; a rally could recover losses. | 2026-07-09 | 1 | Hold x1 |
@@ -455,7 +466,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Orchid Pharma | Hold | — | Recovery mode; keep a trading stop | 2026-06-23 | 3 | Hold x2, Avoid x1 |
 | Tata Motors | Hold | — | Group doing extremely well; put a trading stop | 2026-06-23 | 3 | Hold x3 |
 | Finolex Cables | Buy | — | Good stock for a 5-10 yr plan; review quarterly | 2026-06-23 | 2 | Hold x1, Buy x1 |
-| TD Power Systems | Hold | trailing stop just below 1000 | Hold with trailing stop; high PE but momentum | 2026-06-23 | 2 | Buy on dips x1, Hold x1 |
 | Goodluck India | Hold | — | Recovery mode; keep a trading stop | 2026-06-23 | 2 | Hold x2 |
 | Viyash Scientific (formerly Sequent Scientific) | Buy | buy closer to 250; target 300+ | Start buying in small quantities after breakout | 2026-06-23 | 1 | Buy x1 |
 | Vedanta (post-demerger) | Sell | — | Book partial profit; exit weak post-demerger entities | 2026-06-23 | 1 | Sell x1 |
@@ -560,7 +570,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Asian Hotels (North) | Sell | 320 to 330 | Exit on rallies; Delhi-centric, litigation | 2026-05-20 | 1 | Sell x1 |
 | Torrent Power | Hold | support ~1450 | Hold; correction likely short, can rebound | 2026-05-20 | 1 | Hold x1 |
 | Inventurus Knowledge Solutions (IKS) | Hold | — | Hold; no fresh buying, exit on rallies | 2026-05-20 | 1 | Hold x1 |
-| HG Infra Engineering | Hold | — | Infra space could rebound; hold | 2026-05-20 | 1 | Hold x1 |
 | Titan Company | Sell | 3600 to 3700 | Exit; jewelry best-of-times over, can fall | 2026-05-20 | 1 | Sell x1 |
 | Steel Strips & Wheels | Hold | — | Hold if held; no fresh buy, fully priced | 2026-05-20 | 1 | Hold x1 |
 | Diamond Power Infrastructure | Avoid | — | Operated counter, PE ~100; would not buy | 2026-05-20 | 1 | Avoid x1 |
@@ -644,7 +653,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Nifty BeES / Bank Nifty BeES | Buy | on dips (e.g. today) | Buy on dips; good attractive broad-market exposure; can attempt buying on a correction day like today. | 2026-04-13 | 1 | Buy x1 |
 | LIC of India | Wait | — | Bonus not confirmed; buyback news (board meeting maybe today). Wait for reports before deciding. | 2026-04-13 | 1 | Wait x1 |
 | Tata Motors (Commercial Vehicle / PV) | Buy on dips | on declines | On a good uptrend; add on declines for the long term. | 2026-04-10 | 1 | Buy on dips x1 |
-| LG Electronics | Buy (long term) | fully priced | Decent but fully-priced; add for long term expecting only ~10-15% CAGR. | 2026-04-10 | 1 | Buy (long term) x1 |
 | Hyundai Motors | Buy (long term) | fully priced | Decent but fully-priced; add for long term expecting only ~10-15% CAGR. | 2026-04-10 | 1 | Buy (long term) x1 |
 | Vishnu Prakash R Punglia | Sell | on rallies | Company has become erratic; results don't tally; exit on rallies. | 2026-04-10 | 1 | Sell x1 |
 | Jio Finance (Jio Financial) | Buy / switch into | — | Better than SJVN/IDFC First; will outperform; good switch. | 2026-04-10 | 1 | Buy / switch into x1 |
@@ -696,14 +704,12 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Protean eGov Technologies | Avoid | — | Speculative, risky bet as of now | 2026-03-24 | 1 | Avoid x1 |
 | Precision Wires | Accumulate | — | Start accumulating at these levels | 2026-03-19 | 1 | Accumulate x1 |
 | L&T Technology Services | Hold | — | Hold; exit on relief rally after Q4 | 2026-03-19 | 1 | Hold x1 |
-| Cams | Watch | — | Wait and watch; not a bad stock but temporarily weak | 2026-03-18 | 1 | Watch x1 |
 | Jindal Saw | Accumulate | bought 314, ~42% down | Long-term holders only can slowly accumulate on promoter buying | 2026-03-16 | 2 | Hold x1, Accumulate x1 |
 | ADSL | Avoid | bought 180, now ~94-95 | Don't average; should have exited in December on weak result | 2026-03-16 | 1 | Avoid x1 |
 | UltraTech Cement | Watch | +3% (lead gainer) | Cement sector firmer on volume; infra boost and pre-monsoon demand | 2026-03-16 | 1 | Watch x1 |
 | Gitanjali Gems / Kingfisher Airlines / Mercator / GVK Power / Lanco / Alliance | Avoid | — | Dead/untradeable stocks with no liquidity | 2026-03-13 | 1 | Avoid x1 |
 | Eternal (Zomato) | Add | — | Can add on dips; now an institutional stock that corrected from highs | 2026-03-10 | 2 | Sell x1, Add x1 |
 | SMS Pharma (Fizility) | Hold | — | Dark-horse bet; hold if already bought, buy as a dark-horse bet if fresh | 2026-03-10 | 1 | Hold x1 |
-| Asian Paints | Avoid | — | Rising crude is a big negative for paints; wait until crude cools | 2026-03-10 | 1 | Avoid x1 |
 | Utkarsh Small Finance Bank | Hold | — | No need to sell at this rate, but stay alert | 2026-03-09 | 1 | Hold x1 |
 | DC Infotech and Communication | Avoid | — | Low-margin distribution/trading company; don't buy | 2026-03-06 | 1 | Avoid x1 |
 | Sam Metalics | Watch | Buy near 700 (52-week low) | Higher-PE stock; buy only on dip to ~700 / 52-week low | 2026-03-06 | 1 | Watch x1 |
@@ -845,4 +851,4 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | IndiGo | Avoid | — | Flight-cancellation chaos; big negative, possible 14-15% correction | 2025-12-05 | 1 | Avoid x1 |
 | Transformers and Rectifiers | Sell | — | Negative news, weak Sept result; exit on rallies | 2025-12-05 | 1 | Sell x1 |
 
-_Total stocks: 839._
+_Total stocks: 845._

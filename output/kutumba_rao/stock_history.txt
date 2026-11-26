@@ -5,7 +5,7 @@ Each stock (alphabetical) lists his full comment for every date he
 discussed it. Action = his stance that day; level = as stated then,
 not a live quote.
 
-839 stocks.
+845 stocks.
 
 24,000 Put Option (Nifty)
 ------------------------------------------------------------------------------
@@ -712,6 +712,10 @@ Asian Paints
       wealth like before and should give only steady returns, not the old
       glory.
 
+  2026-11-26  [Hold]
+      Recent results were extremely good, recovery was visible and the stock
+      was moving toward its 52-week high.
+
 
 ASMS (Bartronics)
 ------------------------------------------------------------------------------
@@ -946,6 +950,10 @@ Azad Engineering
   2026-10-26  [Accumulate]  (level: around Rs 2,400)
       Kutumba Rao described all three caller choices as good and advised
       buying 25 shares at a time rather than 100 in one stroke.
+
+  2026-11-23  [Watch]  (level: Rs 2,000 or below)
+      The aerospace and defence rally had already been strong and the stock
+      was entering correction mode.
 
 
 Bajaj Auto
@@ -1441,6 +1449,12 @@ Borosil Renewables
       accumulation in Deepak Fertilisers.
 
 
+Bosch
+------------------------------------------------------------------------------
+  2026-11-26  [Buy]  (level: after 3:1 bonus and split to Rs 2 face value)
+      He expected the lower post-action price to attract buying.
+
+
 BPCL
 ------------------------------------------------------------------------------
   2026-01-29  [Avoid]
@@ -1554,7 +1568,7 @@ Campus Activewear
       exit.
 
 
-Cams
+CAMS
 ------------------------------------------------------------------------------
   2026-03-18  [Watch]
       On the EMS/financial-infra names, Kutumba Rao said Cams and Dixon are
@@ -1562,6 +1576,10 @@ Cams
       institutional interest has now fallen. He told the caller to stop trying
       to add for now and wait-and-watch, calling them not bad companies but
       going through a temporarily bad phase.
+
+  2026-11-23  [Accumulate]  (level: on declines)
+      He favored market-infrastructure companies such as CDSL and CAMS for
+      long-term accumulation.
 
 
 Cams / Aeons Technology
@@ -1807,6 +1825,10 @@ CDSL
       Kutumba Rao said market-linked businesses such as CDSL and NSDL should
       perform better when large caps and the broader market begin rising
       again.
+
+  2026-11-23  [Accumulate]  (level: on declines)
+      He favored market-infrastructure companies such as CDSL and CAMS for
+      long-term accumulation.
 
 
 CE Info Systems (MapmyIndia)
@@ -2572,6 +2594,10 @@ E2E Networks
       nothing to worry about; he identified minor support near Rs 460 and
       major support around Rs 397-425.
 
+  2026-11-23  [Accumulate]  (level: near Rs 478)
+      Global AI weakness is a risk, but Kutumba Rao cited Indian demand and
+      the company's domestic work.
+
 
 EaseMyTrip
 ------------------------------------------------------------------------------
@@ -3045,6 +3071,10 @@ GMR Airports
       Kutumba Rao cited weakness below Rs 100 and unencouraging passenger-
       traffic numbers.
 
+  2026-11-23  [Hold]  (level: exit above Rs 110)
+      The caller bought near resistance at Rs 110-Rs 115; Kutumba Rao expected
+      Rs 110-plus to return.
+
 
 Goa Carbon
 ------------------------------------------------------------------------------
@@ -3281,6 +3311,14 @@ Happiest Minds
   2026-11-19  [Buy]
       After reading the recent earnings transcript, Kutumba Rao explicitly
       said twice that he is a buyer at current levels.
+
+  2026-11-23  [Hold]
+      He viewed the company as underpriced relative to cash and expected
+      eventual recovery under a large group.
+
+  2026-11-26  [Hold]  (level: near Rs 81)
+      The exact merger timing was not announced, but acquisition and open-
+      offer steps were underway and eventual recovery under ITC was expected.
 
 
 Happiest Minds Technologies
@@ -3640,6 +3678,10 @@ HG Infra Engineering
       Overall the infra space could see a rebound, there is a possibility, so
       he said hold.
 
+  2026-11-26  [Hold]
+      The small rally after results failed to sustain and the trend remained
+      weak.
+
 
 Himadri Speciality Chemical
 ------------------------------------------------------------------------------
@@ -3841,6 +3883,13 @@ HLE Glascoat
       further steam. Prefer Standard Glass (Standard Glass Lining Technology)
       instead — risen well but entry can still be taken; good results likely
       ahead. (His suggested alternative.)
+
+
+HLV
+------------------------------------------------------------------------------
+  2026-11-23  [Sell]  (level: on the 20% upper-circuit rally)
+      Kutumba Rao advised investors who had bought above double digits to use
+      the sudden upper-circuit move as an exit opportunity.
 
 
 HMA Agro
@@ -5629,6 +5678,10 @@ Laurus Labs
       extremely short-term positional trader needed to manage or trade the
       position, while a long-term investor could continue holding.
 
+  2026-11-23  [Buy]  (level: Rs 2,000-Rs 2,100)
+      Earnings and business momentum were strong, but the stock had corrected
+      only Rs 160-Rs 170 from its Rs 2,488 high.
+
 
 Laxmi Organics
 ------------------------------------------------------------------------------
@@ -5702,6 +5755,10 @@ LG Electronics
   2026-04-10  [Buy (long term)]  (level: fully priced)
       Decent stock, can add for the long term, but it's a fully-priced-in
       stock; invest expecting ~10-15% CAGR returns.
+
+  2026-11-26  [Buy]  (level: on weakness)
+      Kutumba Rao highlighted the day's major block deal and advised using
+      weakness to enter.
 
 
 LG Electronics (LG India)
@@ -6077,6 +6134,10 @@ Midwest
       Part of the same question from Saikumar. Kutumba Rao said: 'Midwest --
       wait and watch for now.'
 
+  2026-11-26  [Sell]  (level: stop-loss Rs 920-Rs 930)
+      Kutumba Rao said the listing was overhyped and the stock could weaken
+      further after nearly halving from about Rs 1,800.
+
 
 Mirae Asset Large and Mid Cap Fund
 ------------------------------------------------------------------------------
@@ -6143,6 +6204,10 @@ MosChip
   2026-09-29  [Accumulate]  (level: current levels as a positional trade)
       Kutumba Rao gave it the same positional fair-weather-stock view as
       Suzlon.
+
+  2026-11-23  [Sell]  (level: on rallies)
+      Results were disappointing, there were no fresh triggers, and below Rs
+      160 the stock could revisit its 52-week low.
 
 
 MosChip Technologies
@@ -6590,6 +6655,13 @@ NephroPlus Health Services
       profitable.
 
 
+Netflix
+------------------------------------------------------------------------------
+  2026-11-23  [Sell]  (level: near $66-$67)
+      The business-model changes supported the stock near $57, but Kutumba Rao
+      advised partial profit-booking near $66-$67.
+
+
 Netweb Technologies
 ------------------------------------------------------------------------------
   2026-02-17  [Hold]
@@ -6924,6 +6996,13 @@ Nuvoco Vistas
       potentially better cement demand because of fewer rainy days.
 
 
+Nvidia
+------------------------------------------------------------------------------
+  2026-11-23  [Sell]  (level: near $150)
+      The stock broke $150 and slid toward $120; a sustained recovery requires
+      reclaiming $150.
+
+
 Nykaa
 ------------------------------------------------------------------------------
   2026-07-14  [Hold]
@@ -7116,6 +7195,10 @@ Oriana Power
       Kutumba Rao warned of execution risk across solar companies and
       preferred low-debt businesses whose projects are already in advanced
       execution.
+
+  2026-11-26  [Avoid]  (level: near Rs 180)
+      The speculative SME counter remained weak through lower tops and bottoms
+      and was not cheap even near Rs 180.
 
 
 Orient Technologies
@@ -7705,6 +7788,10 @@ Pricol
       Asked to choose among SJS Enterprises, Sona Comstar, Pricol, and
       Sansera, Kutumba Rao selected Pricol and Sansera.
 
+  2026-11-23  [Hold]  (level: near Rs 620)
+      Kutumba Rao called it a strong auto-component company that looked
+      attractive after falling from about Rs 750.
+
 
 Prime Focus
 ------------------------------------------------------------------------------
@@ -7961,6 +8048,10 @@ REC
       line, bottom line and disbursements over the last two quarters, low PE
       and high dividend yield. He said hold both stocks and that patience is
       needed.
+
+  2026-11-26  [Hold]
+      Despite weaker performance, it remained a safe Government of India
+      power-finance NBFC.
 
 
 Recall
@@ -8566,6 +8657,13 @@ Shakti Pumps
       from Rs 840-850 to about Rs 456 and failed to sustain after flat
       results.
 
+  2026-11-23  [Sell]  (level: on rallies)
+      The caller was down 60% and was told to use rallies to reduce exposure.
+
+  2026-11-26  [Sell]  (level: on rallies)
+      The stock remained in a lower-top/lower-bottom structure and was not
+      suitable for fresh positions.
+
 
 Sharath Industries
 ------------------------------------------------------------------------------
@@ -8656,6 +8754,9 @@ Shriram Finance
       He said definitely buy Shriram Finance here, as one can accumulate on
       every decline. All NBFCs are available on dips and it is too much to
       ignore now.
+
+  2026-11-26  [Hold]
+      The stock was in a strong up-move alongside private banks.
 
 
 Shukra Pharmaceuticals
@@ -8776,6 +8877,10 @@ SJVN
       The caller held 600 shares. Kutumba Rao grouped the weak holdings as
       positions that may remain stuck until a broader rally and did not give a
       fresh-buy call.
+
+  2026-11-26  [Hold]
+      El Nino could affect hydro generation and price performance, though the
+      PSU offered a good dividend yield.
 
 
 SJVN / Suzlon / IRFC
@@ -9298,6 +9403,10 @@ Suzlon
       Kutumba Rao called it a fair-weather stock that could give 15-20% if the
       market improves.
 
+  2026-11-26  [Hold]
+      Increased free float has caused rallies to fade, but Kutumba Rao advised
+      holding for now.
+
 
 Suzlon Energy
 ------------------------------------------------------------------------------
@@ -9651,6 +9760,10 @@ TD Power Systems
       there. Put a trailing stop just below 1000 and hold; there is still
       steam.
 
+  2026-11-23  [Buy]  (level: stop-loss Rs 550-Rs 560)
+      Results did not lift the share much, but it held steady and appeared to
+      be stabilizing.
+
 
 Tech Mahindra
 ------------------------------------------------------------------------------
@@ -9747,6 +9860,13 @@ TempSense Instruments India
       Kutumba Rao called TempSense a good but overhyped company, noted that
       competing thermocouple and specialized cable products exist, and
       preferred reassessing after the result on Monday.
+
+
+Tenneco
+------------------------------------------------------------------------------
+  2026-11-23  [Hold]  (level: support Rs 450-Rs 460)
+      Results improved quarter on quarter but missed high expectations; below
+      Rs 450 it could test its 52-week low.
 
 
 Tenneco Clean Air
@@ -10184,6 +10304,10 @@ VA Tech Wabag
       breakout came from that price point - from 1925, 1915 - so that price
       point is a good entry point.
 
+  2026-11-26  [Accumulate]  (level: around Rs 1,800)
+      A Saudi order cancellation caused weakness, but Kutumba Rao called it
+      one of the best water-segment companies with many patents.
+
 
 Valectra
 ------------------------------------------------------------------------------
@@ -10341,6 +10465,13 @@ Vedanta demerger entities
       Power flat; Oil & Gas 5% down circuit; Aluminium in down circuit.
       (Listing-day prices: Aluminium closed >520, Power ~42, Oil & Gas ~38–39,
       Iron & Steel ~21–22.) Price discovery ongoing — be cautious.
+
+
+Vedanta-related demerged shares
+------------------------------------------------------------------------------
+  2026-11-23  [Sell]  (level: on rallies)
+      The caller was down 60%; Kutumba Rao said special situations move
+      quickly and metal conditions remained weak.
 
 
 Veeto Switchgears

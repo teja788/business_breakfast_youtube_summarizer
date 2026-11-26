@@ -6345,5 +6345,71 @@
     "last_close": 2017.8,
     "currency": "INR",
     "sector": "Financial Services"
+  },
+  "APL Apollo Tubes": {
+    "symbol": "APLAPOLLO.NS",
+    "yahoo_name": "APL APOLLO TUBES LTD",
+    "priceable": true,
+    "last_close": 1481.5,
+    "currency": "INR",
+    "sector": "Basic Materials"
+  },
+  "Aarti Industries": {
+    "symbol": "AARTIIND.NS",
+    "yahoo_name": "AARTI INDUSTRIES LTD",
+    "priceable": true,
+    "last_close": 437.6,
+    "currency": "INR",
+    "sector": "Basic Materials"
+  },
+  "Affordable Robotic & Automation": {
+    "symbol": null,
+    "yahoo_name": null,
+    "priceable": false,
+    "note": "unresolved / no price data"
+  },
+  "Asian Paints": {
+    "symbol": "ASIANPAINT.NS",
+    "yahoo_name": "ASIAN PAINTS LIMITED",
+    "priceable": true,
+    "last_close": 2543.0,
+    "currency": "INR",
+    "sector": "Basic Materials"
+  },
+  "Bosch": {
+    "symbol": "BOSCHLTD.NS",
+    "yahoo_name": "BOSCH LIMITED",
+    "priceable": true,
+    "last_close": 48830.0,
+    "currency": "INR",
+    "sector": "Consumer Cyclical"
+  },
+  "CAMS": {
+    "symbol": "CAMS.NS",
+    "yahoo_name": null,
+    "priceable": true,
+    "last_close": 745.9,
+    "currency": "INR",
+    "sector": "Technology"
+  },
+  "Energy Infrastructure Trust": {
+    "symbol": null,
+    "yahoo_name": null,
+    "priceable": false,
+    "note": "unresolved / no price data"
+  },
+  "STL Networks": {
+    "symbol": "STLNETWORK.NS",
+    "yahoo_name": "STL NETWORKS LIMITED",
+    "priceable": true,
+    "last_close": 41.29,
+    "currency": "INR",
+    "sector": "Communication Services"
+  },
+  "Simcom Formulations": {
+    "symbol": null,
+    "yahoo_name": null,
+    "priceable": false,
+    "note": "unresolved / no price data"
   }
 }

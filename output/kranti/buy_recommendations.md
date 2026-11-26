@@ -5,15 +5,30 @@ _Buy = Buy / Add / Accumulate calls only. Auto-generated from the *.kranti.json 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| CG Power | Add | — | Hold and accumulate slowly on deeper dips for the long term. | 2026-11-26 | 4 | Add x4 |
+| Netweb Technologies | Add | — | High-risk investors may add on dips for the data-centre and AI theme. | 2026-11-26 | 2 | Accumulate x1, Add x1 |
+| Syrma SGS Technology | Add | — | Add on dips rather than chase after its outperformance within a consolidating EMS sector. | 2026-11-26 | 2 | Add x2 |
+| Energy Infrastructure Trust | Buy | — | Suitable for an investor specifically seeking an InvIT with a decent distribution yield. | 2026-11-26 | 1 | Buy x1 |
+| Cochin Shipyard | Accumulate | — | Accumulate slowly for two to three years; order execution is long-cycle and fresh orders are encouraging. | 2026-11-25 | 6 | Add x3, Accumulate x2, Buy x1 |
+| Sai Parenterals | Add | — | Continue holding and add slowly on dips while tracking execution of acquisition and earnings guidance. | 2026-11-25 | 3 | Buy x2, Add x1 |
+| Jio Platforms | Buy | — | Fresh capital may be invested for its stable post-listing performance and potential FII interest. | 2026-11-25 | 3 | Buy x3 |
+| South Indian Bank | Add | — | Add slowly on dips for the long term; shorter-horizon entrants need a strict trailing stop. | 2026-11-25 | 2 | Add x2 |
+| Garden Reach Shipbuilders & Engineers | Buy | — | Use fresh capital for GRSE rather than selling Mazagon Dock to fund the position. | 2026-11-25 | 2 | Buy x2 |
+| Central Bank of India | Accumulate | — | Hold existing shares and accumulate for a possible PSU-bank rally into the budget. | 2026-11-25 | 1 | Accumulate x1 |
+| Tata Elxsi | Add | — | Add on dips for the medium to long term as valuation is attractive and revival is visible. | 2026-11-25 | 1 | Add x1 |
+| NCC | Accumulate | — | Hold and, with patience, accumulate at attractive valuation for a possible pre-budget infra rally. | 2026-11-25 | 1 | Accumulate x1 |
+| Affordable Robotic & Automation | Add | — | Long-term investors may add on dips after the recent 20%-30% rally and new orders. | 2026-11-25 | 1 | Add x1 |
+| HFCL | Accumulate | — | High-risk investors who believe in the data-centre theme may build a medium- to long-term position with a strict stop-loss. | 2026-11-23 | 2 | Add x1, Accumulate x1 |
+| Viyash Scientific | Add | — | Medium- to long-term investors may add on dips despite current speculative activity. | 2026-11-23 | 2 | Buy x1, Add x1 |
+| Sterlite Technologies | Accumulate | — | High-risk investors who believe in the data-centre theme may build a medium- to long-term position with a strict stop-loss. | 2026-11-23 | 1 | Accumulate x1 |
+| STL Networks | Add | — | Buy slowly and add on dips. | 2026-11-23 | 1 | Add x1 |
 | Paytm | Add | — | Add slowly on dips without rushing at the current price; await clarity on MDR and related regulatory overhangs. | 2026-11-20 | 1 | Add x1 |
 | Rubicon Research | Add | — | A long-term investor can add on dips; results were good, while one or two USFDA observations explain the current consolidation around Rs 1,500-1,700. | 2026-11-18 | 1 | Add x1 |
-| CG Power | Add | — | Hold and continue adding regularly on dips. | 2026-11-17 | 3 | Add x3 |
 | Hindustan Copper | Add | — | Hold and add slowly on dips; copper demand should strengthen with data-center and renewable-energy demand. | 2026-11-17 | 2 | Buy x1, Add x1 |
 | Max Healthcare | Add | — | Add only on dips after the 6% rise; quarter-on-quarter results and buying interest were strong, but healthcare-policy risk may cause medium- to short-term consolidation. | 2026-11-17 | 1 | Add x1 |
 | Hindustan Unilever | Buy | — | May be bought at the current price as large caps and FMCG begin to outperform. | 2026-11-17 | 1 | Buy x1 |
 | Deepak Fertilisers | Add | — | A fundamentally decent company in a strong rally; add slowly on dips. | 2026-11-17 | 1 | Add x1 |
 | Aarti Surfactants | Add | — | Fundamentally decent; add slowly on dips after improved quarterly profitability and margins. | 2026-11-17 | 1 | Add x1 |
-| Viyash Scientific | Buy | — | A risk-tolerant investor may build a position for two to three years, but should not expect immediate or next-quarter gains because speculative activity is high. | 2026-11-17 | 1 | Buy x1 |
 | Karur Vysya Bank | Add | — | New investors may slowly add; existing investors should hold because positive momentum and long build-up may continue. | 2026-11-12 | 2 | Add x2 |
 | Coromandel International | Add | — | New investors may slowly add; existing investors should hold because positive momentum and long build-up may continue. | 2026-11-12 | 1 | Add x1 |
 | Navin Fluorine | Add | — | New investors may slowly add; existing investors should hold because positive momentum and long build-up may continue. | 2026-11-12 | 1 | Add x1 |
@@ -26,22 +41,18 @@ _Buy = Buy / Add / Accumulate calls only. Auto-generated from the *.kranti.json 
 | ONGC | Add | — | New investors may slowly add; existing investors should hold because positive momentum and long build-up may continue. | 2026-11-12 | 1 | Add x1 |
 | KRN Heat Exchanger and Refrigeration | Add | — | Add on dips after the correction from nearly Rs 1,500; she saw no need to switch out of the data-center-theme stock. | 2026-11-12 | 1 | Add x1 |
 | Ather Energy | Add | — | Add on dips at current prices with a two-year horizon; she called it an outperforming company. | 2026-11-11 | 5 | Add x5 |
-| Sai Parenterals | Buy | — | Use separate capital if exposure is desired rather than selling Zydus Lifesciences. | 2026-11-09 | 2 | Buy x2 |
 | Indo Farm Equipment | Add | — | Add slowly near the bottom with a one- to two-year horizon; no need to sell. | 2026-11-09 | 2 | Add x2 |
 | GNG Electronics | Add | — | Add slowly on dips; results were good and the listed refurbishing space has few comparable players. | 2026-11-09 | 1 | Add x1 |
 | Sona BLW Precision Forgings | Buy | — | Consider shifting here from Motherson Sumi Wiring if the investor wants to remain in auto ancillaries. | 2026-11-05 | 2 | Add x1, Buy x1 |
 | Uno Minda | Buy | — | Consider shifting here from Motherson Sumi Wiring if the investor wants to remain in auto ancillaries. | 2026-11-05 | 1 | Buy x1 |
 | Apollo Hospitals | Buy | — | One of Kranthi's preferred hospital-sector choices. | 2026-11-05 | 1 | Buy x1 |
 | Aster DM Healthcare | Buy | — | One of Kranthi's preferred hospital-sector choices. | 2026-11-05 | 1 | Buy x1 |
-| Syrma SGS Technology | Add | — | Add slowly on dips; the EMS theme is slowing, but Syrma SGS remains the standout and an outperformer in the pack. | 2026-11-04 | 1 | Add x1 |
-| Cochin Shipyard | Add | — | Add slowly on dips for the long term; results were still pending and the stock was near its low. | 2026-11-03 | 5 | Add x3, Accumulate x1, Buy x1 |
 | Capacit'e Infraprojects | Add | — | Add a little and average the position; Kranthi expected favorable price action around the stock-split record date, likely in the first week of December. | 2026-11-03 | 1 | Add x1 |
 | Bharat Electronics | Accumulate | — | Add gradually and buy on dips around the result; expect a good portfolio compounder rather than a multibagger from the current level. | 2026-10-30 | 2 | Buy x1, Accumulate x1 |
 | BEL | Add | — | A long-term investor can add after the correction toward Rs 360, targeting a measured 10-15% CAGR rather than exceptional compounding. | 2026-10-26 | 2 | Add x2 |
 | Jio Financial Services | Accumulate | — | Hold and accumulate slowly in this range with a one-to-two-year horizon; do not judge it quarter by quarter. | 2026-10-26 | 1 | Accumulate x1 |
 | IT stocks | Add | — | Medium- to long-term investors can add selectively on declines because valuations have become attractive and AI revenue contribution is improving. | 2026-10-26 | 1 | Add x1 |
 | Shilpa Medicare | Add | — | Hold the existing position and add slowly on dips after the decline from about Rs 1,100 to near Rs 830; the June-quarter result was acceptable. | 2026-10-22 | 1 | Add x1 |
-| Jio Platforms | Buy | — | Apply for the IPO and keep it as a core large-cap blue-chip holding; it is a stock to buy and hold rather than a short-term listing-gain trade. | 2026-10-21 | 2 | Buy x2 |
 | TD Power Systems | Buy | — | Create a fresh position if exposure is desired rather than funding it by selling CG Power at a loss. Kranthi described TD Power as an excellent but smaller and different business. | 2026-10-12 | 4 | Buy x4 |
 | Siemens | Buy | — | Buy on dips rather than chase; Kranthi included Siemens among the lower-risk power-equipment choices for a late entrant. | 2026-10-09 | 1 | Buy x1 |
 | GE Vernova T&D India | Buy | — | Buy on dips at a disciplined entry; Kranthi described GE Vernova among the excellent power-equipment companies. | 2026-10-09 | 1 | Buy x1 |
@@ -54,7 +65,6 @@ _Buy = Buy / Add / Accumulate calls only. Auto-generated from the *.kranti.json 
 | HDFC Bank | Buy | — | A fallen-angel long-term buy at current levels, but it will test investor patience. | 2026-09-25 | 3 | Buy x2, Accumulate x1 |
 | Apollo Micro Systems | Add | — | Higher-risk defence exposure that can be accumulated on dips. | 2026-09-25 | 2 | Add x2 |
 | KPIT Technologies | Buy | — | A fallen-angel long-term buy at current levels, with patience required. | 2026-09-25 | 1 | Buy x1 |
-| Garden Reach Shipbuilders & Engineers | Buy | — | Lower-risk defence choice for moderate long-term returns. | 2026-09-25 | 1 | Buy x1 |
 | Mazagon Dock Shipbuilders | Buy | — | Lower-risk defence choice for moderate long-term returns. | 2026-09-25 | 1 | Buy x1 |
 | Avantel | Add | — | Higher-risk defence exposure; add only on dips. | 2026-09-25 | 1 | Add x1 |
 | NSE | Buy | — | Long-term investors can own this strong blue-chip institution in every portfolio, while recognizing that it is fully priced, proprietary derivatives volumes have fallen and listing gains may be only 10-15%. | 2026-09-22 | 1 | Buy x1 |
@@ -89,7 +99,6 @@ _Buy = Buy / Add / Accumulate calls only. Auto-generated from the *.kranti.json 
 | Clean Science | Buy | — | Definitely add for a 2-year horizon. Valuations attractive at this price range. Book partial profit around Rs 900 if aberrations come, then re-enter. | 2026-08-04 | 3 | Buy x2, Add x1 |
 | Reliance Industries | Accumulate | — | Part of the large-cap SIP trio he cleared: SIP can be done slowly, but keep expectations low at about 10-12%, anything above that is a bonus. | 2026-07-27 | 2 | Accumulate x2 |
 | Infosys | Accumulate | — | A two-year SIP can be done slowly; a bit of a disappointment now, but once things settle decent returns are possible - keep expectations low at 10-12%. | 2026-07-27 | 2 | Buy x1, Accumulate x1 |
-| HFCL | Add | — | Speculative activity in it but results are also decent; one of three vertically-moving stocks - add on dips, no need to change these stocks now. | 2026-07-27 | 1 | Add x1 |
 | Aditya Infotech | Add | — | Has risen very vertically; add on dips and don't change the stock, since the best returns already came in the last quarter. | 2026-07-27 | 1 | Add x1 |
 | Welspun Corp | Add | — | Has also risen vertically; add on dips rather than switching out of it. | 2026-07-27 | 1 | Add x1 |
 | Shriram Finance | Add | — | Can be added - the numbers came in very strong. | 2026-07-27 | 1 | Add x1 |
@@ -99,7 +108,6 @@ _Buy = Buy / Add / Accumulate calls only. Auto-generated from the *.kranti.json 
 | Narayana Hrudayalaya | Add | — | Vaishali from Chennai asked which of Narayana Hrudayalaya and Acutaas Chemical is the better buy; the anchor asked Kranthi for his choice. Kranthi said if you want to be without risk you can add Narayana Hrudayalaya on dips - by and large the risk is very low and it is a business insulated from global crude oil prices. The whole healthcare sector has been in an uptrend since the day Trump announced tariffs and is still in an uptrend. | 2026-07-24 | 1 | Add x1 |
 | Acutaas Chemical | Add | — | Same mail. Kranthi said if you have a risk appetite you can add Acutaas Chemical. But he cautioned that Acutaas has results today, so watch the results carefully and take the decision after seeing them. | 2026-07-24 | 1 | Add x1 |
 | Schneider Electric | Add | — | Kalpana (Nerella) asked by mail whether Schneider Electric can be bought on dips; the anchor put the question to Kranthi by name. Kranthi said it is a stock that has risen a lot and has given multibagger returns over the last few years, and one can add on dips. Asked whether the same kind of multibagger return will come from here, he said it can be a compounder - from this level one can expect 15 to 20% compounded returns. | 2026-07-22 | 1 | Add x1 |
-| South Indian Bank | Add | — | From the same mail. Kranthi said South Indian Bank is also a decent bank and it does outperform; one can add on dips, only for a long-term perspective. | 2026-07-22 | 1 | Add x1 |
 | SBI Funds Management | Buy | — | Listing day. Buy on dips for the long term; book short-term gains if a listing pop comes. They have given value to investors, unlike the unlisted space where speculative activity ran without liquidity or price discovery - the listed market is where the price-discovery mechanism works on a longer-term basis. Given the assets under management plus a strong SBI brand and distribution reach, it looks like it will give investors some profit. AMC businesses must be looked at long term, not short term (cf. listed peers such as UTI AMC); watch how the AUM grows. In the middle-to-short term one can book profit if gains come, given market uncertainty, but definitely it is a stock to buy on dips because valuations are attractive, the AMC business is strong with no NPA pressure, and there is recurring income. He added that core State Bank of India is also not a bank to ignore in the long term - a long-term outperformer, with occasional consolidations and government pressure as the largest public sector bank. | 2026-07-21 | 1 | Buy x1 |
 | Inox India | Add | — | Caller Srinivasa Rao asked about buying for one to two years. Inox India has recently gone from the 1,000 level to almost 2,000 and is at 1,980. A decent company if he has patience; the stock has risen a lot, so add on dips. | 2026-07-20 | 2 | Accumulate x1, Add x1 |
 | Rossell Techsys | Add | — | Part of the same one-to-two-year question (name as heard). It is one of three stocks that have all risen a lot, so add on dips rather than chasing here. | 2026-07-20 | 1 | Add x1 |
@@ -140,7 +148,6 @@ _Buy = Buy / Add / Accumulate calls only. Auto-generated from the *.kranti.json 
 | Mahindra & Mahindra (M&M) | Add | — | Viewer holds at 340; definitely add, add M&M on every dip. | 2026-05-29 | 1 | Add x1 |
 | Blue Star | Add | — | Add slowly on dips; good last-quarter and full-year results; new demand from data centres beyond retail/corporate. | 2026-05-19 | 1 | Add x1 |
 | MTAR Technologies | Accumulate | — | Top pick among four 'Technologies' stocks; accumulate nicely on every dip. | 2026-05-19 | 1 | Accumulate x1 |
-| Netweb Technologies | Accumulate | — | Second pick among the four; accumulate nicely on every dip. | 2026-05-19 | 1 | Accumulate x1 |
 | Bandhan Small Cap Fund | Accumulate | — | Segment leader among small-cap schemes; told caller to start investing in it (also liked Nippon India Small Cap, Invesco Small Cap). | 2026-04-21 | 1 | Accumulate x1 |
 | TCS | Add | — | Long-term investors can slowly add; capital-preservation/growth stock, 10-12% yearly return, not a multibagger from here | 2026-04-10 | 1 | Add x1 |
 | IGIL | Add | — | Highest-tier margins, decent stock, BlackRock-held but Indian promoter/CEO runs it; can slowly add on dips | 2026-04-10 | 1 | Add x1 |
@@ -160,4 +167,4 @@ _Buy = Buy / Add / Accumulate calls only. Auto-generated from the *.kranti.json 
 | ITC Hotels | Accumulate | — | Accumulate slowly for the long term. | 2025-12-15 | 1 | Accumulate x1 |
 | Penar Industries | Add | — | Good pedigree, conveyor-belts engineering, ~20 PE, decent company; add on dips if long-term view. | 2025-12-15 | 1 | Add x1 |
 
-_Total stocks: 154._
+_Total stocks: 161._

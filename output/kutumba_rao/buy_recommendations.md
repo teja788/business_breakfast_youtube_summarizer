@@ -5,6 +5,14 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| VA Tech Wabag | Accumulate | around Rs 1,800 | Accumulate slowly in tranches with an extremely long-term view. | 2026-11-26 | 3 | Buy x2, Accumulate x1 |
+| LG Electronics | Buy | on weakness | Buy on weakness for the medium to long term. | 2026-11-26 | 2 | Buy (long term) x1, Buy x1 |
+| Bosch | Buy | after 3:1 bonus and split to Rs 2 face value | Buy only after it trades ex-bonus and ex-split. | 2026-11-26 | 1 | Buy x1 |
+| Laurus Labs | Buy | Rs 2,000-Rs 2,100 | Buy if a market correction brings it into the preferred band. | 2026-11-23 | 12 | Buy x11, Accumulate x1 |
+| CDSL | Accumulate | on declines | Buy on declines for the long term. | 2026-11-23 | 3 | Accumulate x2, Buy x1 |
+| TD Power Systems | Buy | stop-loss Rs 550-Rs 560 | Accumulate slowly with a stop-loss. | 2026-11-23 | 2 | Buy on dips x1, Buy x1 |
+| E2E Networks | Accumulate | near Rs 478 | Hold and add slowly, not aggressively. | 2026-11-23 | 1 | Accumulate x1 |
+| CAMS | Accumulate | on declines | Buy on declines for the long term. | 2026-11-23 | 1 | Accumulate x1 |
 | Poonawalla Fincorp | Accumulate | — | Prefer larger NBFCs and remain invested. | 2026-11-20 | 3 | Accumulate x2, Buy x1 |
 | Kotak Mahindra Bank | Buy | — | A good bet among stronger banks. | 2026-11-20 | 2 | Buy x2 |
 | Jio Financial Services | Accumulate | — | Prefer larger NBFCs and remain invested. | 2026-11-20 | 2 | Buy x1, Accumulate x1 |
@@ -36,7 +44,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Gold | Buy | near $4,000 per ounce with stop-loss near $3,900 | Buy speculatively only if $4,000 holds. | 2026-10-26 | 1 | Buy x1 |
 | Persistent Systems | Buy | current levels; bought by caller at Rs 6,123 | Hold existing shares and consider buying at current levels. | 2026-10-23 | 1 | Buy x1 |
 | Aeroflex Industries | Buy | Rs 400-420 | Wait for the Rs 400-420 band; do not buy at current levels. | 2026-10-23 | 1 | Buy x1 |
-| Laurus Labs | Buy | near Rs 1,980-2,000; buy near Rs 1,900 or the prior-result low | Use a further decline as a buying opportunity. | 2026-10-22 | 11 | Buy x10, Accumulate x1 |
 | Infosys | Buy | — | Hold existing shares and buy/add. | 2026-10-22 | 5 | Buy x4, Accumulate x1 |
 | HDFC Bank | Buy | — | Buy. | 2026-10-22 | 3 | Buy x2, Accumulate x1 |
 | Jio Platforms | Buy | IPO discussed near Rs 1,100 for a fully paid Rs 10 face-value share | Invest based on valuation and hold for two to three years. | 2026-10-21 | 1 | Buy x1 |
@@ -131,8 +138,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Capson | Buy | with fresh money only | A consistently performing stock; buy with fresh money, not by selling Avantel. | 2026-07-17 | 1 | Buy x1 |
 | Pace Digitek | Buy | — | A possible dark-horse bet; can attempt it. | 2026-07-17 | 1 | Buy x1 |
 | Recall | Buy | on declines | Definitely buyable on declines; there is a demerger now. | 2026-07-17 | 1 | Buy x1 |
-| VA Tech Wabag | Buy | on every decline | No doubt at all - buy on every decline; water management theme is strong. | 2026-07-16 | 2 | Buy x2 |
-| CDSL | Accumulate | — | Start accumulating; duopoly sector and likely to outperform NSDL. | 2026-07-16 | 2 | Buy x1, Accumulate x1 |
 | Valectra | Buy | — | Certainly can buy; capacity expansion will show up in the numbers. | 2026-07-16 | 1 | Buy x1 |
 | Force Motors | Accumulate | start accumulating close to 17,000 (now 18,380) | Fully priced this month; wait for a significant correction, accumulate near 17,000. | 2026-07-16 | 1 | Accumulate x1 |
 | Ather Energy | Add | near record high | EV two-wheeler leader; shaping up nicely, can be added. | 2026-07-15 | 3 | Accumulate x1, Buy x1, Add x1 |
@@ -188,7 +193,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | ITC | Accumulate | — | Only for extreme long term; accumulate staggered. Has disappointed/corrected over decades. | 2026-05-22 | 1 | Accumulate x1 |
 | Adani Ports | Buy/Add | on declines | Looks good on every decline; good company, add. | 2026-05-22 | 1 | Buy/Add x1 |
 | Info Edge (Naukri) | Buy on dips | on cool-off | Good company; buy when it cools off, good breakouts/run-ups. | 2026-05-22 | 1 | Buy on dips x1 |
-| TD Power Systems | Buy on dips | on cool-off | Good company; buy when it cools off, good breakouts/run-ups. | 2026-05-22 | 1 | Buy on dips x1 |
 | Varun Beverages (VBL) | Accumulate | on dips | Strong business but stretched valuations; add only on dips/sharp declines, slowly. | 2026-05-21 | 1 | Accumulate x1 |
 | Ujjivan Small Finance Bank | Add | — | Good bank-space stock; add carefully, no hurry | 2026-05-20 | 1 | Add x1 |
 | Mahindra & Mahindra | Buy | current levels | Buy immediately, at least a 1-year view. | 2026-05-19 | 3 | Buy x2, Accumulate x1 |
@@ -230,7 +234,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Ashok Leyland | Buy on dips | on declines | On a good uptrend; add on declines, not in the run-up; shows strength when market settles. | 2026-04-10 | 2 | Buy x1, Buy on dips x1 |
 | Ola Electric | Buy on dips | buy on dip (good buy was 28-29) | His dark-horse pick but already ran up ~25-30%; buy on dips, not in the run-up. | 2026-04-10 | 2 | Buy (medium-term, small/risky) x1, Buy on dips x1 |
 | Tata Motors (Commercial Vehicle / PV) | Buy on dips | on declines | On a good uptrend; add on declines for the long term. | 2026-04-10 | 1 | Buy on dips x1 |
-| LG Electronics | Buy (long term) | fully priced | Decent but fully-priced; add for long term expecting only ~10-15% CAGR. | 2026-04-10 | 1 | Buy (long term) x1 |
 | Hyundai Motors | Buy (long term) | fully priced | Decent but fully-priced; add for long term expecting only ~10-15% CAGR. | 2026-04-10 | 1 | Buy (long term) x1 |
 | Jio Finance (Jio Financial) | Buy / switch into | — | Better than SJVN/IDFC First; will outperform; good switch. | 2026-04-10 | 1 | Buy / switch into x1 |
 | Canara Robeco | Buy | long-term, ~25,000 | Underperformed from listing but worth buying for the long term. | 2026-04-09 | 1 | Buy x1 |
@@ -306,4 +309,4 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Anantaraj | Buy | ~500, stop loss 460-470 | Risky buy after recent fall/spike and correction | 2025-12-09 | 1 | Buy x1 |
 | Poonawalla | Buy | ~450 | NBFC strength; medium-term view, no big short-term gains | 2025-12-09 | 1 | Buy x1 |
 
-_Total stocks: 300._
+_Total stocks: 303._
