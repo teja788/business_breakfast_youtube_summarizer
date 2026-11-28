@@ -6411,5 +6411,45 @@
     "yahoo_name": null,
     "priceable": false,
     "note": "unresolved / no price data"
+  },
+  "Bajaj Hindusthan Sugar": {
+    "symbol": "BAJAJHIND.NS",
+    "yahoo_name": "BAJAJ HINDUSTHAN SUGAR LT",
+    "priceable": true,
+    "last_close": 17.43,
+    "currency": "INR",
+    "sector": "Consumer Defensive"
+  },
+  "HEG Advanced Materials": {
+    "symbol": "HEGAM.NS",
+    "yahoo_name": "HEG ADVANCED MATERIAL LTD",
+    "priceable": true,
+    "last_close": 285.79,
+    "currency": "INR",
+    "sector": "Industrials"
+  },
+  "INOX India": {
+    "symbol": "INOXINDIA.NS",
+    "yahoo_name": "INOX INDIA LIMITED",
+    "priceable": true,
+    "last_close": 1994.4,
+    "currency": "INR",
+    "sector": "Industrials"
+  },
+  "Newgen Software": {
+    "symbol": "NEWGEN.NS",
+    "yahoo_name": "NEWGEN SOFTWARE TECH LTD",
+    "priceable": true,
+    "last_close": 419.65,
+    "currency": "INR",
+    "sector": "Technology"
+  },
+  "Supriya Lifescience": {
+    "symbol": "SUPRIYA.NS",
+    "yahoo_name": "SUPRIYA LIFESCIENCE LTD",
+    "priceable": true,
+    "last_close": 651.2,
+    "currency": "INR",
+    "sector": "Healthcare"
   }
 }

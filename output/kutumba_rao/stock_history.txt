@@ -5,7 +5,7 @@ Each stock (alphabetical) lists his full comment for every date he
 discussed it. Action = his stance that day; level = as stated then,
 not a live quote.
 
-845 stocks.
+847 stocks.
 
 24,000 Put Option (Nifty)
 ------------------------------------------------------------------------------
@@ -987,6 +987,11 @@ Bajaj Hindusthan Sugar
       are better counters in sugar) and treats sugar as a sector to trade in
       and out of, not hold.
 
+  2026-11-27  [Watch]  (level: strict stop-loss required)
+      Debt remained very large; better third-quarter realizations could help,
+      but a position was suitable only for investors accepting the cyclical
+      risk.
+
 
 Bajaj Holdings
 ------------------------------------------------------------------------------
@@ -1870,6 +1875,10 @@ Central Bank of India
 
   2026-05-27  [Hold]
       HOLD. Subdued, but PSU banks should get a short-term rally.
+
+  2026-11-27  [Hold]  (level: average Rs 32; book profit above Rs 40)
+      A future Government of India divestment in smaller banks could create a
+      better exit opportunity.
 
 
 CFF Fluid Control
@@ -2968,6 +2977,13 @@ Garden Reach Shipbuilders
       the wrong framing and advised putting the amount equally in both.
 
 
+Garden Reach Shipbuilders & Engineers
+------------------------------------------------------------------------------
+  2026-11-27  [Hold]  (level: average Rs 2,200)
+      The order book was increasing following new Government of India ship
+      orders.
+
+
 Garden Reach Shipbuilders (GRSE)
 ------------------------------------------------------------------------------
   2026-05-19  [Add on dips]  (level: ~2,500 (staggered))
@@ -3762,6 +3778,10 @@ Hindustan Copper
       Kutumba Rao included Hindustan Copper among the caller's good stocks
       that should be held.
 
+  2026-11-27  [Hold]  (level: average Rs 530)
+      Base-metal prices were near multi-month lows, but copper remains
+      essential for renewable energy and can perform better over time.
+
 
 Hindustan Petroleum (HPCL)
 ------------------------------------------------------------------------------
@@ -3776,6 +3796,10 @@ Hindustan Unilever
       For an investor with experience deploying about 1 lakh amid the current
       volatility and weakness, HUL is a frontline name that looks extremely
       good. He suggested either HUL or L&T for the amount.
+
+  2026-11-27  [Hold]  (level: average Rs 2,100)
+      Kutumba Rao expected the stock's uptrend and new leadership to support
+      decent returns after the Supreme Court-related reaction is absorbed.
 
 
 Hindustan Zinc
@@ -5490,6 +5514,10 @@ Lalithaa Jewellery
       Kutumba Rao said patience was warranted after the rapid post-listing
       recovery and new high.
 
+  2026-11-27  [Hold]  (level: previous idea near Rs 280-Rs 290)
+      Precious-metal volatility and high-cost inventory could affect results
+      despite festival and marriage-season demand.
+
 
 Lalithaa Jewellery Mart
 ------------------------------------------------------------------------------
@@ -6429,6 +6457,10 @@ Natco Pharma
       Kutumba Rao expected patience to pay and saw scope to sell at a good
       profit next year, while noting that management also needed to focus on
       the share price.
+
+  2026-11-27  [Hold]
+      Pharma remained a defensive bet and the South African acquisition could
+      support longer-term value despite recent underperformance.
 
 
 National Aluminium (NALCO)
@@ -7544,6 +7576,9 @@ Piramal Pharma
       Viewer Saikumar asked about Piramal Pharma at Rs 268 and Midwest at Rs
       1,286. Kutumba Rao said: 'Piramal Pharma, definitely buy. No fear at
       all. Signs of breakout from consolidation are visible. Definitely buy.'
+
+  2026-11-27  [Accumulate]  (level: Rs 210-Rs 225)
+      Kutumba Rao favored the company as a CDMO-space opportunity.
 
 
 Piramal Pharma (PPL Pharma)
@@ -8740,6 +8775,10 @@ Shree Renuka Sugars
       based sugar names was bubble-like and big returns are unlikely now.
       Sugar is a trading-only sector, not wealth-creating.
 
+  2026-11-27  [Watch]  (level: strict stop-loss required)
+      Large capacity and potentially better third-quarter realizations were
+      positives, but debt and sector underperformance required caution.
+
 
 Shreeji Shipping Global
 ------------------------------------------------------------------------------
@@ -8942,6 +8981,10 @@ SMS Pharmaceuticals
       He paired SMS Pharmaceuticals with Laurus Labs as the two pharma
       favourites to which he would stick.
 
+  2026-11-27  [Buy]  (level: near Rs 484; breakout above Rs 535)
+      After consolidation, a move above Rs 535 could create potential toward
+      Rs 625-Rs 630.
+
 
 Solar Industries
 ------------------------------------------------------------------------------
@@ -9022,6 +9065,9 @@ Sonata Software
 
   2026-09-16  [Watch]  (level: current levels)
       Kutumba Rao expected Sonata Software to be active during the session.
+
+  2026-11-27  [Sell]  (level: on rallies)
+      Kutumba Rao described Sonata as one of the weaker software-space stocks.
 
 
 South Indian Bank
@@ -9313,6 +9359,12 @@ Sun Pharma
       Kutumba Rao said Sun Pharma had returned to action after a prolonged
       dull period and could be bought if intraday weakness brought it closer
       to Rs 1,750-1,760.
+
+
+Supriya Lifescience
+------------------------------------------------------------------------------
+  2026-11-27  [Watch]  (level: after roughly 5% morning gain)
+      Kutumba Rao said sustained levels could allow the stock to move higher.
 
 
 Suraksha Diagnostics
@@ -9646,6 +9698,10 @@ Tata Power
       long term, as a low-hype counter. He also mentioned Tata Power earlier
       as a suggestion for a viewer exiting Tech Mahindra to rotate into
       energy.
+
+  2026-11-27  [Hold]  (level: average Rs 347)
+      Kutumba Rao called it one of the better power stocks but warned against
+      expecting surprising short-term returns.
 
 
 Tata Small Cap Fund
@@ -10133,6 +10189,10 @@ UCO Bank
       Hold for now (dividend season starting); at least wait for dividends,
       then take dividend and come out; not much excitement yet.
 
+  2026-11-27  [Sell]  (level: Rs 26-Rs 28 on a rally)
+      Possible divestment or restructuring could create a rally, but Kutumba
+      Rao advised using that rally to sell.
+
 
 Ujjivan Small Finance Bank
 ------------------------------------------------------------------------------
@@ -10150,6 +10210,10 @@ Ujjivan Small Finance Bank
       a stop around 65-66, he says hold the stock, as it looks all set for a
       three-figure price and the possibility of touching 100 is clearly
       visible. The result too was extremely good, so: hold.
+
+  2026-11-27  [Hold]  (level: near Rs 59)
+      Kutumba Rao grouped the caller's small-finance-bank holding with Central
+      Bank and advised holding both.
 
 
 UltraTech Cement

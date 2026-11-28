@@ -1,0 +1,182 @@
+# Business Breakfast | Stock/Share Market News | November 27, 2026 || TV5 Money
+# Uploaded: 2026-11-27
+# https://youtu.be/hOlePR9sq6w
+# Telugu -> English translation by Codex
+
+[Anchor:] Let us look at the market trend. After an uptrend, markets underwent profit-booking yesterday and traded with some volatility through the day. Crude-oil prices rose for a second consecutive session, fresh US-tariff worries affected Indian markets, and the rupee weakened. Investors therefore booked profit at higher levels.
+
+Supply-chain worries also increased after Yemen's Houthis said they had attacked a Saudi Arabian oil refinery. InterGlobe Aviation corrected by about 1%. Brent crude futures traded near a multi-month high and were up about 4.5% for the week. The rupee fell 24 paise and settled at 92.45 to the US dollar, while the dollar was trading at a 22-month high today.
+
+Markets recovered well from afternoon losses, led mainly by IT. As Kutumba Rao said in the morning, IT stocks led from the start and maintained momentum through the day. HCL Technologies, TCS, Wipro and Infosys all moved well. Financials, particularly PSU banks and some mid-sized banks, underperformed.
+
+Metals performed well after three down sessions because commodity prices recovered overnight. The metal index gained about 1%, with Hindalco, Vedanta and Tata Steel trading higher. Realty also saw good buying and, after IT, was the second-best performer; its index rose about 3%. HDFC Bank led among banks.
+
+Sugar shares rallied strongly. Dhampur Sugar, Shree Renuka Sugars, Dwarikesh Sugar, Balrampur Chini, Dalmia Bharat Sugar, Bajaj Hindusthan Sugar and Sakthi Sugars all moved higher. Coforge fell about 6% on stake-sale news. US-tariff concerns affected textile exporters: Gokaldas Exports fell about 4%, Kitex Garments about 3% and Sanathan Textiles about 3%. The effect was also visible in chemicals and other export-linked sectors.
+
+Capital-market stocks saw strong buying. NSE, BSE and KFin Technologies gained about 3%-8%, while MCX gained about 8% and tested a record high. Nifty traded range-bound, tested an intraday high of 25,975 and a low of 25,734, and closed at 25,885. It formed a doji on the daily chart. India VIX fell 4.8% to 16.84.
+
+Bank Nifty underperformed and remained in a narrow range for a second day. It moved within about 770 points during the session. Midcap performance was not very encouraging, but Smallcap did somewhat better and gained 0.69%. Buying was still concentrated in large-caps. FIIs had continued buying for 12 sessions, supporting the market.
+
+The captioned gainers-and-losers rundown named TCS, Infosys, Bajaj Finserv and Nestle among gainers and Bajaj Finance and Asian Paints among losers, although Bajaj Finserv and Nestle were then repeated in the losers list. The clearer point was that Infosys, TCS, HCL Technologies and BSE led the uptrend in IT and capital-market names.
+
+Asian cues were positive for a second day. Japan's Nikkei gained about 0.7% and Kospi traded about 1.5% higher. SEBI took action against a company whose name was unclear in the captions, rendered approximately as "Layla Vier": its chairman Ashok Dilip Kumar Jain and 14 others faced market restrictions, and the chairman was barred from participating in market activity. The impact on that stock must be watched.
+
+The dispute over the APL Apollo-Tata Steel deal continued, with minority-shareholder concerns keeping APL Apollo Tubes under correction. Gift Nifty was down more than 60 points, indicating a likely negative opening for Indian markets.
+
+[Anchor:] Good morning, Kutumba Rao. FIIs continue to buy strongly. To what extent did the market absorb the tariff impact yesterday, and what can guide markets today?
+
+[Kutumba Rao:] By and large, yesterday's market ignored the US tariffs. Earlier, every Trump tariff headline produced much more volatility. Volatility was low yesterday, which means the market digested the news and treated it as routine: the deal can be considered when it happens. There are no signs that an India-US deal will happen immediately, and there are doubts whether it will happen even by February. The issue is therefore not very important to the broad market now.
+
+There can still be an impact on selected sectors such as aquaculture, shrimp exports, fluorochemicals such as Navin Fluorine, and a few other chemical companies, but the wider market has ignored it.
+
+Domestic macro factors are becoming more important. After ISMA, the Indian Sugar Manufacturers Association, indicated lower output, and with the government also said to be allowing sugar imports, firm prices prompted sugar stocks to jump. Sugar is a cyclical sector, however. Such rallies do not continue indefinitely and often fizzle out, so aggressive positions should not be taken immediately.
+
+One development that could dominate today is the Tata Sons-versus-Tata Trusts issue reaching the Bombay High Court. The court developments may determine whether Tata Sons goes for an IPO and whether Chandrasekaran remains, so the impact on Tata group companies should be watched carefully.
+
+Kharif output is also expected to be 5% lower, according to central-government estimates. If that keeps inflation firm, RBI may have to raise interest rates. A 25-basis-point increase may be manageable, but a 50-basis-point increase could make the market react negatively.
+
+JPMorgan expects Indian markets to remain firm next year and has given Nifty a 29,000 target. That implies that, despite volatility, Nifty could gain roughly 15% from here over the next year.
+
+After a long time, yesterday's advance-decline ratio was clearly positive: about 1,991 stocks advanced and only 1,596 declined. Midcap gained 0.3% and Smallcap 0.74%. The market is digesting recent large-cap gains and has started hunting again for mid- and small-cap opportunities. Investors should carefully buy companies that reported good Q2 results and have good earnings visibility. The near-term market outlook remains constructive despite volatility.
+
+NSE illustrates this well. At listing, people worried whether it would even hold above its IPO price; it has now given decent returns, trades firmly above 2,200 and has become the world's third-largest listed exchange. Indian market-infrastructure companies should continue to perform well.
+
+HDFC Bank, which was ignored after delivering negative returns for two or three years, rose about 25% in one month and became the second-largest company by market capitalization after Reliance, with roughly Rs 13.3 lakh crore. This is why selected large-caps are called blue chips: blue chips remain blue chips.
+
+There is still a 50-50 doubt about whether the current foreign investment is long-term. Participatory notes, which often represent short-term money, have risen to a two-year high. More than Rs 15,000 crore of P-note exposure is said to have been added since the West Asia war began. We must watch whether this short-term foreign money stays or leaves. If FII buying reverses into selling, markets could become volatile and correct.
+
+The rupee weakened slightly yesterday but remains comfortably below 93, so it is not a major problem. The weakness came mainly from crude oil, which reached nearly $96. If crude crosses back above the three-figure $100 mark, it will definitely become a negative for markets.
+
+Tariff fears and the anti-AI move remain in place, but market breadth is the key measure. In options, maximum call interest is at 26,000 and then 26,500; most call writing is also at 26,000. Traders should be cautious if Nifty cannot cross that level and closes below the previous day's close. Maximum put interest developed at 25,600, which should be lower-side support.
+
+Bank Nifty began weak yesterday but recovered and, along with IT, held the market up. Calls are concentrated near 65,000. The broader market can remain stable only if Bank Nifty and bank shares participate. PCR is steady near 1.09. VIX fell about 5% to 16.84 but remains uncomfortable for bulls; 13-14 would be a more comfortable range.
+
+Speculative longs appeared in Acutaas, a stock name unclear in the captions, Coromandel and KFin Technologies. Speculative shorts appeared in Apar Industries, City Union Bank, Bank of Maharashtra and Dabur. High-conviction delivery activity appeared in Alkem, Delhivery, GMR Airports and Torrent Pharma.
+
+The Supreme Court's position on disclosures could affect FMCG shares, especially MNCs. The court said sugar and other contents should be disclosed prominently, so those moves should be watched. APL Apollo and Manappuram Finance remain on the ban list.
+
+US futures, including Dow and Nasdaq futures, were strong, but the US Thanksgiving holiday and the weekend factor can make Indian trading cautious. This is still a buy-on-dips market, not a sell-on-rallies market.
+
+[Anchor:] Let us take a break before hearing Kranthi and Ramakrishna.
+
+[Anchor:] Welcome back. Good morning, Kranthi. Large-caps are seeing strong buying while mid- and small-caps are not performing as well. How do you see the market?
+
+[Kranthi:] Large-caps that consolidated for three or four quarters have unexpectedly outperformed in just the last month. NSE, HDFC Bank and even stocks such as Apollo Hospitals have delivered around 20% in one month. The current action is in large-caps.
+
+It is rare for every capitalization segment-large-cap, mid-cap, small-cap and micro-cap-to outperform at the same time. Investors and traders may expect every segment and sector to rise together, but that occurs only briefly. Mid- and small-caps outperformed over the previous three or four quarters; in the last month they underperformed while large-caps took the lead.
+
+Most portfolios contain substantial mid- and small-cap exposure, so investors naturally ask when those holdings will outperform. Nifty is facing strong resistance around 26,000 even while large-caps lead, and selling pressure is appearing in that range.
+
+The market has two medium- to short-term challenges. First, crude has reached about $96 per barrel and may move toward $100. If it rises above $100, renewed selling pressure could appear. Second is RBI monetary policy. Bank Nifty and bank shares have outperformed and Bank Nifty reached an all-time high in the last 15-20 days. A 25-basis-point baby step, as Kutumba Rao suggested, may be possible, but an aggressive move could bring selling back.
+
+The current Monetary Policy Committee is pro-growth and also considers the Chief Economic Adviser's views. The CEA's commentary indicates that current inflation is supply-side rather than demand-led, so raising rates alone has a low probability of controlling it. That is positive for the market. The RBI MPC's eventual decision remains a major factor.
+
+For mid- and small-caps to outperform, Nifty must steadily hold above 26,000. Once large-caps overheat, money normally rotates toward quality mid- and small-caps where value remains. Leadership rotates. Yesterday, long-ignored IT shares supported Nifty, but the medium-term approach should remain stock-specific.
+
+FPIs bought Rs 5,843 crore yesterday, helping the rupee remain steady near 92 to the dollar. Even at the end of November and during the US Thanksgiving holiday, foreign activity remained strong, supporting the major indices. In December, global markets enter a holiday mood, so we must see whether those investors continue deploying money in India.
+
+Kutumba Rao raised an important question: is this long-only money, or hot money linked to global-index adjustments? If FII flows continue, Nifty can remain positive. Investors should stay calm and selective. Any dip should currently be viewed as a good buying opportunity because India's macro position is sound and upcoming quarterly results have a clear chance of being good.
+
+[Anchor:] Ramakrishna, what is your market view?
+
+[Ramakrishna:] Most indices closed positive yesterday, except Bank Nifty and Nifty Next 50. Capital markets, IT, sugar and realty performed well. NBFCs and banks experienced some profit-booking.
+
+Nifty formed a small-bodied candle with wicks on both sides. Buying arrives immediately on every dip, while some profit-booking appears near 26,000. If the market crosses and closes above 26,000, the all-time high is only about 1% away. JPMorgan's statement that the market can reach 29,000 by the end of 2027 is positive. The Eighth Pay Commission can increase employees' surplus income and consumption, supporting Indian growth.
+
+The clearer resistance is the all-time-high area near 26,370; 26,000 is a smaller resistance. Some consolidation is possible until it is crossed. Momentum indicators remain intact: RSI is 71.82, MACD is above its reference line, though the histogram bars are continuously contracting. The broader trend is positive, but the histogram and candle behavior indicate consolidation.
+
+The highest Nifty call open interest is at 26,000 and the highest put open interest at 25,900, a very narrow range that suggests serious consolidation. Once 26,000 is crossed, writing could shift to 26,200 and 26,400. The caption rendered the support through next Tuesday as 29,500, although the surrounding levels were 25,700-26,000. A pullback toward 25,700 followed by a recovery is possible, so remain cautious and treat declines as buying opportunities.
+
+For Bank Nifty, both call and put open interest are highest at 64,000, so some immediate positive movement is possible. Its candle resembled Nifty's but closed negative. India VIX weakening 4.87% to 16.84 is positive for bulls.
+
+[Caller:] I hold Hindustan Copper at an average of Rs 530, Hindustan Unilever at Rs 2,100, Ujjivan Small Finance Bank at about Rs 59, and Central Bank of India at Rs 32. My horizon is one to two years.
+
+[Kutumba Rao:] Hold Hindustan Copper for now. It is a good company, though base-metal prices are at multi-month lows and only recently showed recovery from lower levels. Copper is essential for renewable energy, so it can perform better over the long term.
+
+Definitely hold Hindustan Unilever. Price action is just beginning to appear in FMCG. We should see the reaction after the Supreme Court judgment, but HUL is in a good uptrend. A new woman CEO has been leading the company for the last few months, and the stock can perform unexpectedly well and give decent returns.
+
+Hold both banks-the small-finance bank and Central Bank-for now. The Government of India could eventually divest a stake in Central Bank. Watch the pricing at that time; if it trades above Rs 40, definitely book profit. The government is expected to divest smaller banks.
+
+[Caller:] I bought UCO Bank at Rs 35 and Sonata Software at Rs 300.
+
+[Kutumba Rao:] UCO Bank is similar to Central Bank: it is a low-priced bank where the government may eventually pursue divestment. It is unclear whether it will be acquired or restructured like Bank of Maharashtra, but there is strong resistance at Rs 26-Rs 28. Sell when it reaches that zone.
+
+Sonata is one of the weaker software stocks. Exit on rallies.
+
+[Caller:] I bought Newgen Software at Rs 1,400. Should I add or exit for the long term? Please also suggest a mid- or small-cap pharma stock and an auto-components stock.
+
+[Kranthi:] The mid-cap IT space, including Newgen, has underperformed. Even large-cap IT has not produced sustained constructive rallies. Because your horizon is long-term, hold Newgen, but do not average now. Last quarter was one of its weakest. Average only if positive IT-sector news or company-specific news revives the stock.
+
+For pharma, consider Rubicon Research. It outperformed yesterday and can be added slowly on dips for the medium to long term. The transcript did not contain an answer to the auto-components request.
+
+[Caller:] I want to invest in Lalithaa Jewellery. At what price can I enter, and should it be bought at all?
+
+[Kutumba Rao:] We recommended Lalithaa Jewellery as an investment idea around Rs 280-Rs 290, after which it unexpectedly reached about Rs 400. Compare the gold price then with the price now and note how volatility has increased across precious metals. It is not advisable to buy Lalithaa Jewellery until the next quarterly results.
+
+If already invested, hold. If not, wait until the December quarter. Jewellery companies with high-priced inventory may report weaker results despite the festival and marriage season; if they sold lower-cost inventory, results could be better. There is no need to hurry.
+
+[Caller:] Infibeam Avenues demerged Odigma Consultancy and allotted the shares.
+
+[Kranthi:] Odigma Consultancy listed around Rs 100, but its valuation slowly fizzled out and it is now near Rs 20. No major revival has appeared. Management's commentary over the last two or three years has not translated into delivery, and Infibeam also recently reduced its equity exposure. Wait one or two quarters and exit Odigma on any rally. Fresh positions are not advisable.
+
+[Caller:] I am down 50% in REC. I bought around Rs 640. Can I average?
+
+[Ramakrishna:] REC's stock performance is very weak, though it consistently pays dividends every quarter or within a couple of quarters. It now trades near Rs 297. Average only if you can hold for at least two or three years; otherwise do not average.
+
+[Caller:] I own 1,200 Natco Pharma shares and have a profit of Rs 2 lakh. Should I move to a market-infrastructure company such as BSE or NSE?
+
+[Kutumba Rao:] These are entirely different sectors, so the comparison is difficult. Put money in a market-infrastructure company only if you have fresh cash. Pharma remains a firm defensive bet. Natco has underperformed compared with Laurus and Divi's, but it still has good potential. Its South African acquisition may pay off in 2027. Hold Natco for now.
+
+[Anchor:] Markets have opened negatively. Nifty is near 25,830, Sensex near 83,995 and Bank Nifty around 63,400. A small consolidation phase appears likely. Small-caps are showing some positive movement. Kutumba Rao, what is your opening comment?
+
+[Kutumba Rao:] The opening is flat. On NSE, advances and declines are nearly equal, with 380 advances and 311 declines. The exact ratio will become clearer as more shares participate. Metals are strong at the start: JSW Steel, Hindalco and Tata Steel are up around 1%-2%. Titan is also doing slightly better after the recent correction, up about 2.5% on news-driven activity.
+
+IT stocks that jumped yesterday are correcting today. TCS and Infosys are down about or more than 2%. Investors must watch these rapid sector rotations from one session to the next.
+
+Among individual names, small-cap Balkrishna Paper rose more than 13%. International Gemmological Institute, IGIL, gained over 5%, and Ratnaveer Precision Engineering gained about 6.5%-7%. Zydus Lifesciences traded about 1% lower despite volume. The broader market is flat and may become clearer after another half-hour to one hour.
+
+Watch Supriya Lifescience: it has jumped about 5% in the morning. If it sustains these levels, it can move higher.
+
+[Caller:] I am down 11% in CCL Products. Should I hold or average?
+
+[Ramakrishna:] CCL Products trades near Rs 927 after correcting from around Rs 1,200-Rs 1,250. Last quarter's results were somewhat disappointing and the technical picture is weak. Hold for now, but exit only if Rs 900-Rs 890 breaks decisively.
+
+[Caller:] Please give a dark-horse sugar-stock idea. Can Bajaj Hindusthan be bought? I also asked about Bajaj Housing Finance.
+
+[Kutumba Rao:] Bajaj Hindusthan is a dark-horse bet because its debt remains huge. Both Bajaj Hindusthan and Renuka Sugars have large capacity, but they should be treated only as dark-horse bets; the stocks can perform only when debt falls. Sugar companies may report better third-quarter results because realizations are higher.
+
+Attempt Bajaj Hindusthan or Renuka only if you will use a strict stop-loss, accept that the sector has underperformed and believe a revival is beginning. No answer to Bajaj Housing Finance followed in the transcript.
+
+[Email to Kranthi:] Can the aerospace/defence company whose name was unclear in the captions, INOX India, HDFC Bank and Eternal be bought for the medium term?
+
+[Kranthi:] The first company name was unclear but sounded like "Investment Precision." It has already rallied strongly and is up another 5% today. A high-risk investor can add it slowly on dips because it is connected with defence and aerospace.
+
+INOX India also rallied strongly over the last year and now trades around Rs 2,000. Add only on dips and only with a long-term view; these stocks need not rise today or tomorrow. The transcript did not contain explicit calls on HDFC Bank or Eternal.
+
+[Caller:] I am down 47% in IRCTC and also hold Tejas Networks. Should I book the loss or hold?
+
+[Ramakrishna:] IRCTC has fallen one-way for years, but it consolidated during the last month and price erosion appears to have stopped. Exiting after such large losses would be difficult, so hold for now. Tejas Networks' rallies have also fizzled, but its price has held around Rs 400 for a month. Hold and reassess after next quarter's results.
+
+[Email to Kutumba Rao:] I hold Tata Power at Rs 347 and Garden Reach Shipbuilders at Rs 2,200. Should I hold or accumulate?
+
+[Kutumba Rao:] Hold both. Tata Power is one of the better power stocks, and Garden Reach's order book is increasing after the Government of India released new ship orders. Both are good only for the long term; do not expect surprising short-term returns.
+
+[Email to Kranthi:] I hold Siemens Energy India at Rs 3,750, Atlanta Electricals at Rs 1,720 and Oriana Power at Rs 400. I have large losses. Should I average or exit?
+
+[Kranthi:] Hold Siemens Energy India. Power stocks are consolidating after rising strongly over the last two quarters. Atlanta Electricals and Oriana Power saw substantial speculative activity and are now consolidating. Exit both if a medium- to short-term rally appears.
+
+[Email to Ramakrishna:] I am down 50% in IRB Infrastructure. Hold or sell?
+
+[Ramakrishna:] IRB and many infrastructure companies are weak. It trades near Rs 17 and pays an occasional dividend with roughly a 5% yield. Exit on a rally near Rs 20.
+
+[Email:] Can fresh positions be taken in Piramal Pharma and SMS Pharmaceuticals?
+
+[Kutumba Rao:] Both can be bought, but watch the levels carefully. SMS Pharmaceuticals is consolidating after its recent rally. It is near Rs 484 after testing Rs 535. If it crosses Rs 535 again, it can move toward Rs 625-Rs 630.
+
+Start accumulating Piramal Pharma between Rs 210 and Rs 225. It is a CDMO-space opportunity, so I would definitely accumulate it.
+
+[Email to Kranthi:] HEG Graphite is listing today. Between it and HEG Advanced Materials, which is better for the long term?
+
+[Kranthi:] Graphite is cyclical. Demand appears when steel prices and steel demand rise. The pure HEG graphite business should therefore be handled as a cyclical stock. HEG Advanced Materials has value and can be added on dips. Let HEG Graphite list and then examine its standalone results and cyclicality; avoid it for now. Add HEG Advanced Materials on dips.
+
+[Anchor:] Thank you, Kutumba Rao, Kranthi and Ramakrishna, for the useful suggestions to traders and investors.

@@ -5,6 +5,8 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| Piramal Pharma | Accumulate | Rs 210-Rs 225 | Start accumulating in the Rs 210-Rs 225 range. | 2026-11-27 | 2 | Buy x1, Accumulate x1 |
+| SMS Pharmaceuticals | Buy | near Rs 484; breakout above Rs 535 | Fresh buying is acceptable with careful attention to levels. | 2026-11-27 | 2 | Buy x2 |
 | VA Tech Wabag | Accumulate | around Rs 1,800 | Accumulate slowly in tranches with an extremely long-term view. | 2026-11-26 | 3 | Buy x2, Accumulate x1 |
 | LG Electronics | Buy | on weakness | Buy on weakness for the medium to long term. | 2026-11-26 | 2 | Buy (long term) x1, Buy x1 |
 | Bosch | Buy | after 3:1 bonus and split to Rs 2 face value | Buy only after it trades ex-bonus and ex-split. | 2026-11-26 | 1 | Buy x1 |
@@ -52,7 +54,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | State Bank of India | Buy | — | Prefer SBI over Yes Bank. | 2026-10-16 | 4 | Buy x3, Accumulate x1 |
 | Kross | Buy | after a 10% move on strong volume | Consider it on declines. | 2026-10-15 | 1 | Buy x1 |
 | Sai Parenterals | Buy | not stated | Suitable for investors with a long-term view. | 2026-10-09 | 6 | Buy x5, Add x1 |
-| SMS Pharmaceuticals | Buy | not stated | One of Kutumba Rao's two preferred pharma stocks. | 2026-10-09 | 1 | Buy x1 |
 | Fedbank Financial Services | Accumulate | not stated | Accumulate slowly; activity may take time to develop. | 2026-10-09 | 1 | Accumulate x1 |
 | Jagsonpal Pharmaceuticals | Accumulate | about 10% below its 52-week high | Accumulate slowly after corporate restructuring. | 2026-10-09 | 1 | Accumulate x1 |
 | Natco Pharma | Add | caller held 700 shares at Rs 860 | Apply for the rights issue to lower the average cost, then wait. | 2026-10-08 | 6 | Accumulate x3, Buy x2, Add x1 |
@@ -114,7 +115,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Krishna Institute of Medical Sciences (KIMS) | Buy | — | Top priority among four hospital stocks asked about (KIMS, Apollo, Yadarth, Narayana). | 2026-08-17 | 2 | Buy x2 |
 | Archean Chemicals | Buy | around 500 | Buy for 1-2 years. Suggested at recent workshops. Multiple support points near 500. | 2026-08-17 | 1 | Buy x1 |
 | Yadarth Hospitals | Buy | — | Priority pick along with KIMS among four hospital stocks. | 2026-08-17 | 1 | Buy x1 |
-| Piramal Pharma | Buy | 268 | Definite buy. No fear at all. Signs of breakout from consolidation visible. | 2026-08-17 | 1 | Buy x1 |
 | Power Sector ETF | Buy | — | Power stocks will perform brilliantly in the next 3-5 years. Any power sector ETF is a good investment. | 2026-08-17 | 1 | Buy x1 |
 | Larsen & Toubro | Buy | — | His large-cap pick when asked for a stock idea for a caller's son's birthday. | 2026-08-13 | 2 | Buy x2 |
 | Kwality Wall's (India) | Buy | — | Mid-cap pick for the caller's son. Ice cream company; anchor added valuations are attractive. | 2026-08-13 | 1 | Buy x1 |
