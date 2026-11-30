@@ -1,421 +1,421 @@
 analyst,stock,symbol,call_date,last_buy_date,exit_date,position,actions,entry,current,return_pct,nifty_pct,alpha_pct,status
 Kutumba Rao,AB Capital,,2026-05-27,2026-05-27,,open,Buy,,,,,,no-price
-Kutumba Rao,Acutaas Chemicals,ACUTAAS.NS,2026-08-11,2026-08-11,,open,Accumulate,3243.57,4075.0,25.6,4.6,21.0,ok
-Kutumba Rao,Adani Enterprises,ADANIENT.NS,2026-04-17,2026-04-17,,open,Buy,2217.31,2640.4,19.1,5.1,13.9,ok
-Kutumba Rao,Adani Ports,ADANIPORTS.NS,2026-05-22,2026-05-22,,open,Buy/Add,1779.4,1880.0,5.7,8.0,-2.3,ok
-Kutumba Rao,Adani Power,ADANIPOWER.NS,2026-04-29,2026-07-15,,open,Buy,219.28,205.25,-6.4,5.9,-12.3,ok
-Kutumba Rao,Aditya Birla Money,BIRLAMONEY.NS,2026-04-20,2026-04-20,,open,Buy,150.81,114.26,-24.2,5.1,-29.3,ok
-Kutumba Rao,Aegis Vopak Terminals,AEGISVOPAK.NS,2026-09-08,2026-09-08,,open,Buy,290.65,284.47,-2.1,8.3,-10.5,ok
-Kutumba Rao,Aeroflex Industries,AEROFLEX.NS,2026-10-23,2026-10-23,,open,Buy,451.3,484.65,7.4,13.3,-5.9,ok
-Kutumba Rao,AGI Greenpac,AGI.NS,2026-05-07,2026-07-03,,open,Buy,628.68,649.1,3.2,5.3,-2.0,ok
-Kutumba Rao,AGS Transact Technologies,AGSTRA.NS,2026-06-24,2026-06-24,,open,Buy,2.69,2.06,-23.4,6.6,-30.0,ok
-Kutumba Rao,Amara Raja Energy & Mobility,ARE&M.NS,2026-05-26,2026-06-16,,open,Add/Buy,878.84,728.8,-17.1,7.1,-24.2,ok
-Kutumba Rao,Amber Enterprises,AMBER.NS,2026-07-03,2026-07-03,,open,Buy,7484.5,6769.0,-9.6,5.5,-15.1,ok
-Kutumba Rao,Ambuja Cements,AMBUJACEM.NS,2026-04-28,2026-07-17,,open,Buy,456.54,385.3,-15.6,6.7,-22.3,ok
+Kutumba Rao,Acutaas Chemicals,ACUTAAS.NS,2026-08-11,2026-11-30,,open,Accumulate/Buy,3243.57,4085.0,25.9,6.9,19.1,ok
+Kutumba Rao,Adani Enterprises,ADANIENT.NS,2026-04-17,2026-04-17,,open,Buy,2217.31,2639.1,19.0,7.4,11.6,ok
+Kutumba Rao,Adani Ports,ADANIPORTS.NS,2026-05-22,2026-05-22,,open,Buy/Add,1779.4,1854.0,4.2,10.3,-6.1,ok
+Kutumba Rao,Adani Power,ADANIPOWER.NS,2026-04-29,2026-07-15,,open,Buy,219.28,201.2,-8.2,8.2,-16.4,ok
+Kutumba Rao,Aditya Birla Money,BIRLAMONEY.NS,2026-04-20,2026-04-20,,open,Buy,150.81,111.97,-25.8,7.3,-33.1,ok
+Kutumba Rao,Aegis Vopak Terminals,AEGISVOPAK.NS,2026-09-08,2026-09-08,,open,Buy,290.65,286.64,-1.4,10.6,-12.0,ok
+Kutumba Rao,Aeroflex Industries,AEROFLEX.NS,2026-10-23,2026-10-23,,open,Buy,451.3,489.65,8.5,15.7,-7.2,ok
+Kutumba Rao,AGI Greenpac,AGI.NS,2026-05-07,2026-07-03,,open,Buy,628.68,644.85,2.6,7.5,-4.9,ok
+Kutumba Rao,AGS Transact Technologies,AGSTRA.NS,2026-06-24,2026-06-24,,open,Buy,2.69,2.06,-23.4,8.9,-32.3,ok
+Kutumba Rao,Amara Raja Energy & Mobility,ARE&M.NS,2026-05-26,2026-06-16,,open,Add/Buy,878.84,725.6,-17.4,9.4,-26.8,ok
+Kutumba Rao,Amber Enterprises,AMBER.NS,2026-07-03,2026-07-03,,open,Buy,7484.5,6810.0,-9.0,7.7,-16.8,ok
+Kutumba Rao,Ambuja Cements,AMBUJACEM.NS,2026-04-28,2026-07-17,,open,Buy,456.54,393.0,-13.9,9.0,-22.9,ok
 Kutumba Rao,Anantaraj,,2025-12-09,2025-12-09,,open,Buy,,,,,,no-price
-Kutumba Rao,Anantraj,ANANTRAJ.NS,2026-02-23,2026-02-23,,open,Buy,546.75,447.25,-18.2,-0.4,-17.8,ok
-Kutumba Rao,Anoop Engineering,ANUP.NS,2026-06-17,2026-06-17,,open,Buy,2118.65,1721.7,-18.7,6.3,-25.1,ok
-Kutumba Rao,Apar Industries,APARINDS.NS,2026-07-09,2026-07-09,,open,Accumulate,14021.32,14160.0,1.0,6.9,-5.9,ok
-Kutumba Rao,Apcotex Industries,APCOTEXIND.NS,2026-08-06,2026-08-06,,open,Accumulate,620.6,494.05,-20.4,3.9,-24.3,ok
-Kutumba Rao,Apollo Hospitals,APOLLOHOSP.NS,2026-11-05,2026-11-05,,open,Buy,8371.0,9128.0,9.0,4.4,4.7,ok
-Kutumba Rao,Apollo Micro Systems,APOLLO.NS,2026-11-05,2026-11-05,,open,Add,434.65,435.5,0.2,4.4,-4.2,ok
+Kutumba Rao,Anantraj,ANANTRAJ.NS,2026-02-23,2026-02-23,,open,Buy,546.75,447.15,-18.2,1.7,-19.9,ok
+Kutumba Rao,Anoop Engineering,ANUP.NS,2026-06-17,2026-06-17,,open,Buy,2118.65,1739.5,-17.9,8.6,-26.5,ok
+Kutumba Rao,Apar Industries,APARINDS.NS,2026-07-09,2026-07-09,,open,Accumulate,14021.32,14001.0,-0.1,9.1,-9.3,ok
+Kutumba Rao,Apcotex Industries,APCOTEXIND.NS,2026-08-06,2026-08-06,,open,Accumulate,620.6,484.4,-21.9,6.1,-28.1,ok
+Kutumba Rao,Apollo Hospitals,APOLLOHOSP.NS,2026-11-05,2026-11-05,,open,Buy,8371.0,9094.0,8.6,6.6,2.1,ok
+Kutumba Rao,Apollo Micro Systems,APOLLO.NS,2026-11-05,2026-11-05,,open,Add,434.65,440.05,1.2,6.6,-5.3,ok
 Kutumba Rao,Archean Chemicals,,2026-08-17,2026-08-17,,open,Buy,,,,,,no-price
-Kutumba Rao,Arvind,ARVINDFASN.NS,2026-08-20,2026-08-20,,open,Buy,428.3,349.15,-18.5,5.7,-24.2,ok
-Kutumba Rao,Ashok Leyland,ASHOKLEY.NS,2025-12-23,2026-04-10,,open,Buy/Buy on dips,173.92,151.42,-12.9,-2.2,-10.8,ok
+Kutumba Rao,Arvind,ARVINDFASN.NS,2026-08-20,2026-08-20,,open,Buy,428.3,355.3,-17.0,7.9,-25.0,ok
+Kutumba Rao,Ashok Leyland,ASHOKLEY.NS,2025-12-23,2026-04-10,,open,Buy/Buy on dips,173.92,152.22,-12.5,-0.1,-12.4,ok
 Kutumba Rao,"Asset Management Companies (AMCs, e.g. Nippon Life AMC)",,2026-04-06,2026-04-06,,open,Buy,,,,,,no-price
-Kutumba Rao,Astra Microwave Products,ASTRAMICRO.NS,2026-07-13,2026-09-01,,open,Accumulate/Buy,1717.27,1666.9,-2.9,5.8,-8.7,ok
-Kutumba Rao,Ather Energy,ATHERENERG.NS,2026-04-07,2026-07-15,,open,Accumulate/Add/Buy,761.0,1888.4,148.1,10.7,137.4,ok
+Kutumba Rao,Astra Microwave Products,ASTRAMICRO.NS,2026-07-13,2026-09-01,,open,Accumulate/Buy,1717.27,1742.3,1.5,8.0,-6.6,ok
+Kutumba Rao,Ather Energy,ATHERENERG.NS,2026-04-07,2026-07-15,,open,Accumulate/Add/Buy,761.0,2002.8,163.2,13.1,150.1,ok
 Kutumba Rao,Avantel,AVANTEL.NS,2025-12-09,2025-12-09,2026-02-10,closed,Accumulate,142.36,150.15,5.5,0.4,5.1,ok
-Kutumba Rao,Avanti Feeds,AVANTIFEED.NS,2026-02-13,2026-11-05,,open,Accumulate/Add/Buy,1408.38,710.8,-49.5,0.5,-50.1,ok
-Kutumba Rao,AXISCADES,AXISCADES.NS,2026-09-01,2026-09-01,,open,Buy,1644.2,1899.0,15.5,6.4,9.0,ok
-Kutumba Rao,Azad Engineering,AZAD.NS,2026-10-26,2026-10-26,,open,Accumulate,2547.8,2405.6,-5.6,12.5,-18.1,ok
-Kutumba Rao,Bajaj Finance,BAJFINANCE.NS,2026-06-23,2026-06-23,,open,Buy,956.52,1080.0,12.9,7.5,5.4,ok
-Kutumba Rao,Bajaj Holdings,BAJAJHLDNG.NS,2026-04-02,2026-04-02,,open,Buy,8830.96,11703.0,32.5,12.7,19.8,ok
+Kutumba Rao,Avanti Feeds,AVANTIFEED.NS,2026-02-13,2026-11-05,,open,Accumulate/Add/Buy,1408.38,692.35,-50.8,2.7,-53.5,ok
+Kutumba Rao,AXISCADES,AXISCADES.NS,2026-09-01,2026-09-01,,open,Buy,1644.2,1921.2,16.8,8.7,8.1,ok
+Kutumba Rao,Azad Engineering,AZAD.NS,2026-10-26,2026-10-26,,open,Accumulate,2547.8,2439.6,-4.2,14.9,-19.2,ok
+Kutumba Rao,Bajaj Finance,BAJFINANCE.NS,2026-06-23,2026-06-23,,open,Buy,956.52,1097.45,14.7,9.8,5.0,ok
+Kutumba Rao,Bajaj Holdings,BAJAJHLDNG.NS,2026-04-02,2026-04-02,,open,Buy,8830.96,12558.0,42.2,15.1,27.1,ok
 Kutumba Rao,Bajaj Housing Finance,BAJAJHFL.NS,2026-03-25,2026-03-25,2026-06-16,closed,Accumulate/Add/Buy,79.13,85.9,8.6,2.9,5.6,ok
 Kutumba Rao,Bandhan Small Cap Fund,,2026-04-15,2026-04-21,,open,Buy,,,,,,no-price
 Kutumba Rao,"Bank Nifty 52,000 Put",,2026-03-27,2026-03-27,,open,Buy,,,,,,no-price
 Kutumba Rao,Bank of Baroda,BANKBARODA.NS,2026-07-28,2026-07-28,2026-09-28,closed,Accumulate,239.2,227.5,-4.9,-5.0,0.1,ok
-Kutumba Rao,Bank of India,BANKINDIA.NS,2026-03-19,2026-03-19,,open,Buy,141.16,162.5,15.1,11.3,3.8,ok
+Kutumba Rao,Bank of India,BANKINDIA.NS,2026-03-19,2026-03-19,,open,Buy,141.16,163.78,16.0,13.7,2.3,ok
 Kutumba Rao,Bans (Bansal Wire / Bans),,2026-05-25,2026-05-25,,open,Accumulate,,,,,,no-price
-Kutumba Rao,Bharat Electronics (BEL),BEL.NS,2026-04-06,2026-06-25,,open,Add/Buy on dips,426.57,411.45,-3.5,11.5,-15.0,ok
-Kutumba Rao,Bharat Forge,BHARATFORG.NS,2025-12-17,2025-12-17,,open,Accumulate,1407.42,1771.0,25.8,-0.8,26.7,ok
-Kutumba Rao,Bharti Airtel,BHARTIARTL.NS,2026-02-27,2026-02-27,,open,Buy,1855.94,2067.9,11.4,1.7,9.7,ok
-Kutumba Rao,Biocon,BIOCON.NS,2025-12-09,2026-08-27,,open,Accumulate/Add/Buy,383.19,362.0,-5.5,-0.9,-4.6,ok
-Kutumba Rao,Blue Star,BLUESTARCO.NS,2026-05-19,2026-05-19,,open,Add on dips,1673.79,1735.0,3.7,8.4,-4.8,ok
-Kutumba Rao,Bosch,BOSCHLTD.NS,2026-11-26,2026-11-26,,open,Buy,48830.0,49170.0,0.7,-1.1,1.8,ok
+Kutumba Rao,Bharat Electronics (BEL),BEL.NS,2026-04-06,2026-06-25,,open,Add/Buy on dips,426.57,410.65,-3.7,13.9,-17.6,ok
+Kutumba Rao,Bharat Forge,BHARATFORG.NS,2025-12-17,2025-12-17,,open,Accumulate,1407.42,1832.3,30.2,1.3,28.9,ok
+Kutumba Rao,Bharti Airtel,BHARTIARTL.NS,2026-02-27,2026-02-27,,open,Buy,1855.94,2146.3,15.6,3.9,11.8,ok
+Kutumba Rao,Biocon,BIOCON.NS,2025-12-09,2026-08-27,,open,Accumulate/Add/Buy,383.19,365.2,-4.7,1.2,-5.9,ok
+Kutumba Rao,Blue Star,BLUESTARCO.NS,2026-05-19,2026-05-19,,open,Add on dips,1673.79,1756.0,4.9,10.7,-5.8,ok
+Kutumba Rao,Bosch,BOSCHLTD.NS,2026-11-26,2026-11-26,,open,Buy,48830.0,53100.0,8.7,1.0,7.7,ok
 Kutumba Rao,BSE,BSE.NS,2026-02-12,2026-02-12,2026-03-05,closed,Buy,3134.94,2754.14,-12.1,-4.0,-8.1,ok
-Kutumba Rao,CAMS,CAMS.NS,2026-11-23,2026-11-23,,open,Accumulate,722.15,740.0,2.5,1.0,1.5,ok
-Kutumba Rao,Canara Bank,CANBK.NS,2026-02-11,2026-06-01,,open,Accumulate/Add/Buy on dips,140.86,131.11,-6.9,-1.3,-5.6,ok
-Kutumba Rao,Canara Robeco,CRAMC.NS,2026-04-09,2026-04-09,,open,Buy,250.11,228.55,-8.6,7.7,-16.3,ok
+Kutumba Rao,CAMS,CAMS.NS,2026-11-23,2026-11-23,,open,Accumulate,722.15,735.45,1.8,3.2,-1.3,ok
+Kutumba Rao,Canara Bank,CANBK.NS,2026-02-11,2026-06-01,,open,Accumulate/Add/Buy on dips,140.86,133.99,-4.9,0.8,-5.6,ok
+Kutumba Rao,Canara Robeco,CRAMC.NS,2026-04-09,2026-04-09,,open,Buy,250.11,227.89,-8.9,10.0,-18.9,ok
 Kutumba Rao,Capital Infra Trust,CAPINVIT-IV.NS,2026-06-30,2026-06-30,,open,Accumulate,,,,,,no-data
 Kutumba Rao,Capson,,2026-07-17,2026-07-17,,open,Buy,,,,,,no-price
 Kutumba Rao,Capston,,2026-07-21,2026-07-21,,open,Buy,,,,,,no-price
 Kutumba Rao,Capstone,,2026-07-03,2026-09-03,,open,Accumulate/Buy,,,,,,no-price
 Kutumba Rao,Capstone Services,,2026-09-28,2026-09-30,,open,Buy,,,,,,no-price
-Kutumba Rao,Carborundum Universal,CARBORUNIV.NS,2026-05-07,2026-05-07,,open,Buy,1001.01,1001.2,0.0,5.3,-5.2,ok
-Kutumba Rao,CCL Products,CCL.NS,2026-02-12,2026-02-12,,open,Accumulate,991.39,922.0,-7.0,-0.8,-6.2,ok
-Kutumba Rao,CDSL,CDSL.NS,2026-05-25,2026-11-23,,open,Accumulate/Buy,1206.4,1453.0,20.4,6.6,13.9,ok
+Kutumba Rao,Carborundum Universal,CARBORUNIV.NS,2026-05-07,2026-05-07,,open,Buy,1001.01,1031.6,3.1,7.5,-4.4,ok
+Kutumba Rao,CCL Products,CCL.NS,2026-02-12,2026-02-12,,open,Accumulate,991.39,918.9,-7.3,1.3,-8.6,ok
+Kutumba Rao,CDSL,CDSL.NS,2026-05-25,2026-11-23,,open,Accumulate/Buy,1206.4,1478.0,22.5,8.8,13.7,ok
 Kutumba Rao,CFF Fluid Control,,2026-09-25,2026-09-25,,open,Buy,,,,,,no-price
-Kutumba Rao,CG Power,CGPOWER.NS,2026-02-11,2026-06-23,,open,Accumulate/Add/Buy,685.6,793.0,15.7,-1.3,17.0,ok
-Kutumba Rao,Coal India,COALINDIA.NS,2026-02-17,2026-11-03,,open,Accumulate/Buy,395.25,388.85,-1.6,-0.5,-1.2,ok
-Kutumba Rao,Cummins India,CUMMINSIND.NS,2026-05-26,2026-05-26,,open,Add,5373.93,4205.5,-21.7,7.1,-28.8,ok
+Kutumba Rao,CG Power,CGPOWER.NS,2026-02-11,2026-06-23,,open,Accumulate/Add/Buy,685.6,815.0,18.9,0.8,18.1,ok
+Kutumba Rao,Coal India,COALINDIA.NS,2026-02-17,2026-11-03,,open,Accumulate/Buy,395.25,390.95,-1.1,1.7,-2.7,ok
+Kutumba Rao,Cummins India,CUMMINSIND.NS,2026-05-26,2026-05-26,,open,Add,5373.93,4283.8,-20.3,9.4,-29.6,ok
 Kutumba Rao,Cupid,CUPID.NS,2026-04-02,2026-06-16,2026-09-30,closed,Accumulate,87.54,311.65,256.0,-0.4,256.4,ok
-Kutumba Rao,Dalmia Bharat,DALMIASUG.NS,2025-12-23,2025-12-23,,open,Accumulate,293.53,486.05,65.6,-2.2,67.8,ok
-Kutumba Rao,DCB Bank,DCBBANK.NS,2026-02-26,2026-04-15,,open,Buy,186.32,223.66,20.0,0.4,19.6,ok
-Kutumba Rao,Deepak Fertilisers,DEEPAKFERT.NS,2026-09-09,2026-09-09,,open,Accumulate,1357.8,1446.9,6.6,9.3,-2.7,ok
-Kutumba Rao,Deepak Nitrite,DEEPAKNTR.NS,2026-08-20,2026-08-20,,open,Buy,1750.4,1539.0,-12.1,5.7,-17.8,ok
-Kutumba Rao,Deep Industries,DEEPINDS.NS,2026-09-08,2026-09-08,,open,Buy,818.7,618.3,-24.5,8.3,-32.8,ok
-Kutumba Rao,Delhivery,DELHIVERY.NS,2026-10-06,2026-10-06,,open,Accumulate,407.5,458.6,12.5,12.4,0.1,ok
+Kutumba Rao,Dalmia Bharat,DALMIASUG.NS,2025-12-23,2025-12-23,,open,Accumulate,293.53,486.7,65.8,-0.1,65.9,ok
+Kutumba Rao,DCB Bank,DCBBANK.NS,2026-02-26,2026-04-15,,open,Buy,186.32,221.0,18.6,2.6,16.0,ok
+Kutumba Rao,Deepak Fertilisers,DEEPAKFERT.NS,2026-09-09,2026-09-09,,open,Accumulate,1357.8,1485.9,9.4,11.6,-2.2,ok
+Kutumba Rao,Deepak Nitrite,DEEPAKNTR.NS,2026-08-20,2026-08-20,,open,Buy,1750.4,1534.1,-12.4,7.9,-20.3,ok
+Kutumba Rao,Deep Industries,DEEPINDS.NS,2026-09-08,2026-09-08,,open,Buy,818.7,627.95,-23.3,10.6,-33.9,ok
+Kutumba Rao,Delhivery,DELHIVERY.NS,2026-10-06,2026-10-06,,open,Accumulate,407.5,464.8,14.1,14.8,-0.8,ok
 Kutumba Rao,DigiLogic,,2026-08-04,2026-09-25,,open,Buy,,,,,,no-price
 Kutumba Rao,Dixon Technologies,DIXON.NS,2025-12-09,2025-12-09,2025-12-23,closed,Accumulate/Buy,13506.61,12822.13,-5.1,1.3,-6.4,ok
-Kutumba Rao,Dr. Reddy's Laboratories,DRREDDY.NS,2026-02-26,2026-07-22,,open,Accumulate/Buy,1310.99,1381.7,5.4,0.4,5.0,ok
-Kutumba Rao,E2E Networks,E2E.NS,2026-11-23,2026-11-23,,open,Accumulate,452.45,498.75,10.2,1.0,9.2,ok
-Kutumba Rao,Endurance Technologies,ENDURANCE.NS,2026-08-20,2026-08-20,,open,Buy,3001.7,2587.4,-13.8,5.7,-19.5,ok
-Kutumba Rao,Engineers India,ENGINERSIN.NS,2026-06-24,2026-06-24,,open,Accumulate,250.36,300.75,20.1,6.6,13.5,ok
+Kutumba Rao,Dr. Reddy's Laboratories,DRREDDY.NS,2026-02-26,2026-07-22,,open,Accumulate/Buy,1310.99,1366.9,4.3,2.6,1.7,ok
+Kutumba Rao,E2E Networks,E2E.NS,2026-11-23,2026-11-23,,open,Accumulate,452.45,523.65,15.7,3.2,12.6,ok
+Kutumba Rao,Endurance Technologies,ENDURANCE.NS,2026-08-20,2026-08-20,,open,Buy,3001.7,2617.5,-12.8,7.9,-20.7,ok
+Kutumba Rao,Engineers India,ENGINERSIN.NS,2026-06-24,2026-06-24,,open,Accumulate,250.36,300.15,19.9,8.9,11.0,ok
 Kutumba Rao,Enter Technologies,,2026-06-30,2026-06-30,,open,Add,,,,,,no-price
-Kutumba Rao,Eris Lifesciences,ERIS.NS,2026-02-25,2026-02-25,,open,Buy,1372.83,1300.9,-5.2,0.5,-5.7,ok
-Kutumba Rao,Escorts Kubota,ESCORTS.NS,2026-08-20,2026-08-20,,open,Buy,3092.1,2576.3,-16.7,5.7,-22.4,ok
+Kutumba Rao,Eris Lifesciences,ERIS.NS,2026-02-25,2026-02-25,,open,Buy,1372.83,1310.4,-4.5,2.6,-7.2,ok
+Kutumba Rao,Escorts Kubota,ESCORTS.NS,2026-08-20,2026-08-20,,open,Buy,3092.1,2602.2,-15.8,7.9,-23.8,ok
 Kutumba Rao,Eternal (Zomato),ETERNAL.NS,2026-03-10,2026-03-10,2026-07-09,closed,Add,226.62,292.45,29.0,-1.2,30.3,ok
-Kutumba Rao,Fairchem Organics,FAIRCHEMOR.NS,2026-06-25,2026-06-25,,open,Buy,633.5,648.45,2.4,6.4,-4.1,ok
-Kutumba Rao,Fedbank Financial Services,FEDFINA.NS,2026-10-09,2026-10-09,,open,Accumulate,146.39,138.6,-5.3,13.7,-19.0,ok
-Kutumba Rao,Finolex Cables,FINCABLES.NS,2026-06-23,2026-06-23,,open,Buy,1149.02,1183.5,3.0,7.5,-4.5,ok
+Kutumba Rao,Fairchem Organics,FAIRCHEMOR.NS,2026-06-25,2026-06-25,,open,Buy,633.5,644.3,1.7,8.7,-7.0,ok
+Kutumba Rao,Fedbank Financial Services,FEDFINA.NS,2026-10-09,2026-10-09,,open,Accumulate,146.39,137.29,-6.2,16.1,-22.3,ok
+Kutumba Rao,Finolex Cables,FINCABLES.NS,2026-06-23,2026-06-23,,open,Buy,1149.02,1207.1,5.1,9.8,-4.7,ok
 Kutumba Rao,Finotex Chemicals,,2026-05-19,2026-05-19,,open,Buy on dips,,,,,,no-price
-Kutumba Rao,Force Motors,FORCEMOT.NS,2026-07-16,2026-07-16,,open,Accumulate,18452.5,20179.0,9.4,6.4,3.0,ok
-Kutumba Rao,Fractal Analytics,FRACTAL.NS,2026-07-09,2026-07-09,,open,Buy,841.25,809.35,-3.8,6.9,-10.7,ok
-Kutumba Rao,Gandhar Oil Refinery,GANDHAR.NS,2026-07-31,2026-07-31,,open,Accumulate,223.25,251.9,12.8,5.0,7.8,ok
-Kutumba Rao,Garden Reach Shipbuilders,GRSE.NS,2026-04-29,2026-05-19,,open,Add on dips/Buy,3063.9,2144.0,-30.0,5.9,-35.9,ok
-Kutumba Rao,GE Vernova T&D India,GVT&D.NS,2026-10-22,2026-10-26,,open,Accumulate,3740.0,4263.0,14.0,12.9,1.1,ok
-Kutumba Rao,GMR Airports,GMRAIRPORT.NS,2026-04-10,2026-07-21,,open,Buy/Buy / switch into,95.25,99.26,4.2,6.5,-2.3,ok
-Kutumba Rao,Godrej Properties,GODREJPROP.NS,2025-12-17,2025-12-17,,open,Buy,2005.21,1943.0,-3.1,-0.8,-2.3,ok
+Kutumba Rao,Force Motors,FORCEMOT.NS,2026-07-16,2026-07-16,,open,Accumulate,18452.5,21137.0,14.5,8.6,5.9,ok
+Kutumba Rao,Fractal Analytics,FRACTAL.NS,2026-07-09,2026-07-09,,open,Buy,841.25,812.65,-3.4,9.1,-12.5,ok
+Kutumba Rao,Gandhar Oil Refinery,GANDHAR.NS,2026-07-31,2026-07-31,,open,Accumulate,223.25,242.01,8.4,7.2,1.2,ok
+Kutumba Rao,Garden Reach Shipbuilders,GRSE.NS,2026-04-29,2026-05-19,,open,Add on dips/Buy,3063.9,2192.1,-28.5,8.2,-36.6,ok
+Kutumba Rao,GE Vernova T&D India,GVT&D.NS,2026-10-22,2026-10-26,,open,Accumulate,3740.0,4431.0,18.5,15.3,3.2,ok
+Kutumba Rao,GMR Airports,GMRAIRPORT.NS,2026-04-10,2026-07-21,,open,Buy/Buy / switch into,95.25,102.95,8.1,8.7,-0.6,ok
+Kutumba Rao,Godrej Properties,GODREJPROP.NS,2025-12-17,2025-12-17,,open,Buy,2005.21,1929.2,-3.8,1.3,-5.1,ok
 Kutumba Rao,Gold,,2026-10-26,2026-10-26,,open,Buy,,,,,,no-price
 Kutumba Rao,Gold ETF (Tata Gold ETF / Nippon Gold BeES / ICICI Pru Gold),,2026-01-28,2026-01-28,,open,Accumulate,,,,,,no-price
-Kutumba Rao,Granules India,GRANULES.NS,2026-05-07,2026-05-07,,open,Buy,741.95,825.55,11.3,5.3,6.0,ok
-Kutumba Rao,Groww,GROWW.NS,2026-02-09,2026-10-05,,open,Buy,166.18,222.41,33.8,-1.0,34.8,ok
-Kutumba Rao,Happiest Minds Technologies,HAPPSTMNDS.NS,2026-08-18,2026-11-19,,open,Accumulate/Buy,415.91,290.5,-30.2,6.0,-36.2,ok
-Kutumba Rao,Havells,HAVELLS.NS,2026-05-07,2026-05-07,,open,Buy,1262.61,1142.4,-9.5,5.3,-14.8,ok
+Kutumba Rao,Granules India,GRANULES.NS,2026-05-07,2026-05-07,,open,Buy,741.95,812.4,9.5,7.5,2.0,ok
+Kutumba Rao,Groww,GROWW.NS,2026-02-09,2026-10-05,,open,Buy,166.18,224.44,35.1,1.1,34.0,ok
+Kutumba Rao,Happiest Minds Technologies,HAPPSTMNDS.NS,2026-08-18,2026-11-19,,open,Accumulate/Buy,415.91,281.65,-32.3,8.3,-40.5,ok
+Kutumba Rao,Havells,HAVELLS.NS,2026-05-07,2026-05-07,,open,Buy,1262.61,1110.1,-12.1,7.5,-19.6,ok
 Kutumba Rao,HBL Engineering,HBLENGINE.NS,2026-02-09,2026-02-09,2026-02-27,closed,Buy,770.24,683.8,-11.2,-2.7,-8.6,ok
-Kutumba Rao,HDFC Bank,HDFCBANK.NS,2026-03-19,2026-10-22,,open,Accumulate/Buy,785.21,857.25,9.2,11.3,-2.2,ok
+Kutumba Rao,HDFC Bank,HDFCBANK.NS,2026-03-19,2026-10-22,,open,Accumulate/Buy,785.21,874.3,11.3,13.7,-2.3,ok
 Kutumba Rao,HDFC Large and Mid Cap Fund,,2026-02-10,2026-02-10,,open,Buy,,,,,,no-price
-Kutumba Rao,Healthcare Global Enterprises,HCG.NS,2026-02-11,2026-02-11,,open,Buy,611.45,639.4,4.6,-1.3,5.9,ok
+Kutumba Rao,Healthcare Global Enterprises,HCG.NS,2026-02-11,2026-02-11,,open,Buy,611.45,628.2,2.7,0.8,2.0,ok
 Kutumba Rao,HEG,HEG.NS,2026-09-08,2026-09-08,,open,Buy,258.6,285.79,10.5,8.3,2.2,ok
-Kutumba Rao,Heritage Foods,HERITGFOOD.NS,2026-02-16,2026-07-17,,open,Accumulate/Buy,347.48,370.3,6.6,-0.3,6.9,ok
-Kutumba Rao,HFCL,HFCL.NS,2026-10-21,2026-10-21,,open,Buy,264.78,172.48,-34.9,12.3,-47.1,ok
-Kutumba Rao,Himadri Speciality Chemical,HSCL.NS,2026-06-25,2026-10-21,,open,Accumulate/Buy,678.1,549.25,-19.0,6.4,-25.4,ok
-Kutumba Rao,Hindalco,HINDALCO.NS,2026-03-16,2026-03-16,,open,Buy,916.37,923.0,0.7,9.4,-8.7,ok
-Kutumba Rao,Hindustan Unilever,HINDUNILVR.NS,2025-12-09,2025-12-09,,open,Buy,2261.82,2117.2,-6.4,-0.9,-5.5,ok
-Kutumba Rao,Hitachi Energy,POWERINDIA.NS,2026-02-06,2026-10-26,,open,Accumulate/Buy,21865.78,31120.0,42.3,-0.3,42.7,ok
+Kutumba Rao,Heritage Foods,HERITGFOOD.NS,2026-02-16,2026-07-17,,open,Accumulate/Buy,347.48,366.9,5.6,1.8,3.8,ok
+Kutumba Rao,HFCL,HFCL.NS,2026-10-21,2026-10-21,,open,Buy,264.78,180.74,-31.7,14.6,-46.4,ok
+Kutumba Rao,Himadri Speciality Chemical,HSCL.NS,2026-06-25,2026-10-21,,open,Accumulate/Buy,678.1,544.5,-19.7,8.7,-28.4,ok
+Kutumba Rao,Hindalco,HINDALCO.NS,2026-03-16,2026-03-16,,open,Buy,916.37,927.3,1.2,11.7,-10.5,ok
+Kutumba Rao,Hindustan Unilever,HINDUNILVR.NS,2025-12-09,2025-12-09,,open,Buy,2261.82,2146.7,-5.1,1.2,-6.3,ok
+Kutumba Rao,Hitachi Energy,POWERINDIA.NS,2026-02-06,2026-10-26,,open,Accumulate/Buy,21865.78,32035.0,46.5,1.8,44.7,ok
 Kutumba Rao,Hospital sector (KIMS / Fortis / Apollo Hospitals),,2026-05-07,2026-05-07,,open,Buy,,,,,,no-price
 Kutumba Rao,Hyundai Motors,HYUNDAI.NS,2026-04-10,2026-04-10,2026-05-27,closed,Accumulate/Buy (long term),1779.41,1895.5,6.5,-0.6,7.1,ok
-Kutumba Rao,ICICI Bank,ICICIBANK.NS,2026-08-18,2026-11-20,,open,Buy,1412.0,1593.4,12.8,6.0,6.8,ok
-Kutumba Rao,IDBI Bank,IDBI.NS,2026-05-22,2026-06-16,,open,Add/Add/Average,72.65,77.34,6.5,8.0,-1.5,ok
-Kutumba Rao,IDFC First Bank,IDFCFIRSTB.NS,2026-08-10,2026-11-20,,open,Buy,85.1,86.8,2.0,4.2,-2.2,ok
-Kutumba Rao,IL&FS Investment Managers,IVC.NS,2026-09-04,2026-09-04,,open,Buy,9.45,7.96,-15.8,7.2,-22.9,ok
-Kutumba Rao,IndiaMART,INDIAMART.NS,2026-08-20,2026-08-20,,open,Buy,1749.2,1540.7,-11.9,5.7,-17.6,ok
-Kutumba Rao,Indian Hotels,INDHOTEL.NS,2026-09-28,2026-09-28,,open,Buy,711.0,884.8,24.4,12.4,12.0,ok
-Kutumba Rao,Indo Farm Equipment,INDOFARM.NS,2026-01-30,2026-01-30,,open,Accumulate,179.68,119.0,-33.8,1.1,-34.9,ok
-Kutumba Rao,Info Edge (Naukri),NAUKRI.NS,2026-05-22,2026-06-24,,open,Accumulate/Buy on dips,955.63,1203.8,26.0,8.0,18.0,ok
+Kutumba Rao,ICICI Bank,ICICIBANK.NS,2026-08-18,2026-11-20,,open,Buy,1412.0,1685.1,19.3,8.3,11.1,ok
+Kutumba Rao,IDBI Bank,IDBI.NS,2026-05-22,2026-06-16,,open,Add/Add/Average,72.65,77.18,6.2,10.3,-4.0,ok
+Kutumba Rao,IDFC First Bank,IDFCFIRSTB.NS,2026-08-10,2026-11-20,,open,Buy,85.1,88.97,4.5,6.4,-1.8,ok
+Kutumba Rao,IL&FS Investment Managers,IVC.NS,2026-09-04,2026-09-04,,open,Buy,9.45,7.9,-16.4,9.4,-25.9,ok
+Kutumba Rao,IndiaMART,INDIAMART.NS,2026-08-20,2026-08-20,,open,Buy,1749.2,1540.9,-11.9,7.9,-19.8,ok
+Kutumba Rao,Indian Hotels,INDHOTEL.NS,2026-09-28,2026-09-28,,open,Buy,711.0,894.3,25.8,14.8,11.0,ok
+Kutumba Rao,Indo Farm Equipment,INDOFARM.NS,2026-01-30,2026-01-30,,open,Accumulate,179.68,119.21,-33.7,3.3,-36.9,ok
+Kutumba Rao,Info Edge (Naukri),NAUKRI.NS,2026-05-22,2026-06-24,,open,Accumulate/Buy on dips,955.63,1211.1,26.7,10.3,16.5,ok
 Kutumba Rao,Infosys,INFY.NS,2026-02-17,2026-04-13,2026-05-13,closed,Accumulate/Buy,1331.24,1074.69,-19.3,-9.0,-10.3,ok
 Kutumba Rao,Invesco Small Cap Fund,,2026-04-15,2026-04-15,,open,Buy,,,,,,no-price
 Kutumba Rao,IRB InvIT,IRBINVIT-IV.NS,2026-02-10,2026-02-10,,open,Buy,,,,,,no-data
 Kutumba Rao,IRFC,IRFC.NS,2026-02-25,2026-02-25,2026-08-06,closed,Buy,101.92,87.96,-13.7,-3.3,-10.4,ok
-Kutumba Rao,ITC,ITC.NS,2026-05-22,2026-05-22,,open,Accumulate,293.7,304.7,3.7,8.0,-4.2,ok
-Kutumba Rao,ITC Hotels,ITCHOTELS.NS,2025-12-05,2026-09-04,,open,Accumulate/Buy,204.57,184.66,-9.7,-2.2,-7.5,ok
+Kutumba Rao,ITC,ITC.NS,2026-05-22,2026-05-22,,open,Accumulate,293.7,310.55,5.7,10.3,-4.5,ok
+Kutumba Rao,ITC Hotels,ITCHOTELS.NS,2025-12-05,2026-09-04,,open,Accumulate/Buy,204.57,196.23,-4.1,-0.1,-3.9,ok
 Kutumba Rao,"IT sector (TCS, Infosys, HCL Tech)",,2026-07-14,2026-07-14,,open,Accumulate,,,,,,no-price
 Kutumba Rao,"IT / tech stocks (TCS, Infosys)",,2026-02-16,2026-02-16,,open,Accumulate,,,,,,no-price
-Kutumba Rao,Jagsonpal Pharmaceuticals,JAGSNPHARM.NS,2026-10-09,2026-10-09,,open,Accumulate,225.6,212.63,-5.7,13.7,-19.5,ok
-Kutumba Rao,Jindal Saw,JINDALSAW.NS,2026-03-16,2026-03-16,,open,Accumulate,194.87,239.0,22.6,9.4,13.3,ok
-Kutumba Rao,Jio Financial Services,JIOFIN.NS,2026-02-26,2026-11-20,,open,Accumulate/Buy/Buy / switch into,255.55,222.6,-12.9,0.4,-13.3,ok
-Kutumba Rao,Jio Platforms,JPL.NS,2026-10-21,2026-10-21,,open,Buy,1417.5,1371.4,-3.3,12.8,-16.1,ok
-Kutumba Rao,JSW Energy,JSWENERGY.NS,2026-02-12,2026-02-12,,open,Add,477.87,485.0,1.5,-0.8,2.3,ok
-Kutumba Rao,JSW Infrastructure,JSWINFRA.NS,2026-04-13,2026-04-13,,open,Accumulate,260.77,355.5,36.3,7.4,28.9,ok
-Kutumba Rao,Jupiter Wagons,JWL.NS,2026-05-19,2026-05-19,,open,Accumulate,270.9,224.84,-17.0,8.4,-25.4,ok
+Kutumba Rao,Jagsonpal Pharmaceuticals,JAGSNPHARM.NS,2026-10-09,2026-10-09,,open,Accumulate,225.6,214.7,-4.8,16.1,-21.0,ok
+Kutumba Rao,Jindal Saw,JINDALSAW.NS,2026-03-16,2026-03-16,,open,Accumulate,194.87,240.01,23.2,11.7,11.4,ok
+Kutumba Rao,Jio Financial Services,JIOFIN.NS,2026-02-26,2026-11-20,,open,Accumulate/Buy/Buy / switch into,255.55,224.55,-12.1,2.6,-14.7,ok
+Kutumba Rao,Jio Platforms,JPL.NS,2026-10-21,2026-10-21,,open,Buy,1417.5,1407.0,-0.7,15.2,-15.9,ok
+Kutumba Rao,JSW Energy,JSWENERGY.NS,2026-02-12,2026-02-12,,open,Add,477.87,478.2,0.1,1.3,-1.3,ok
+Kutumba Rao,JSW Infrastructure,JSWINFRA.NS,2026-04-13,2026-04-13,,open,Accumulate,260.77,356.5,36.7,9.7,27.0,ok
+Kutumba Rao,Jupiter Wagons,JWL.NS,2026-05-19,2026-05-19,,open,Accumulate,270.9,213.12,-21.3,10.7,-32.1,ok
 Kutumba Rao,Kalyan Jewellers,KALYANKJIL.NS,2026-04-07,2026-04-07,2026-05-18,closed,Accumulate,412.67,344.69,-16.5,2.3,-18.7,ok
-Kutumba Rao,Kanohar Electricals,KANOHAR.NS,2026-11-18,2026-11-18,,open,Buy,1039.85,1028.05,-1.1,1.5,-2.6,ok
-Kutumba Rao,Karur Vysya Bank,KARURVYSYA.NS,2026-10-26,2026-10-26,,open,Accumulate,337.7,371.1,9.9,12.5,-2.7,ok
-Kutumba Rao,Kennametal,KENNAMET.NS,2026-09-03,2026-09-03,,open,Buy,4532.2,3548.3,-21.7,7.3,-29.0,ok
-Kutumba Rao,KIMS (Krishna Institute of Medical Sciences),KIMS.NS,2025-12-11,2026-11-05,,open,Buy,658.2,785.5,19.3,-1.1,20.5,ok
+Kutumba Rao,Kanohar Electricals,KANOHAR.NS,2026-11-18,2026-11-30,,open,Buy,1039.85,1013.3,-2.6,3.7,-6.2,ok
+Kutumba Rao,Karur Vysya Bank,KARURVYSYA.NS,2026-10-26,2026-10-26,,open,Accumulate,337.7,351.5,4.1,14.9,-10.8,ok
+Kutumba Rao,Kennametal,KENNAMET.NS,2026-09-03,2026-09-03,,open,Buy,4532.2,3543.5,-21.8,9.5,-31.4,ok
+Kutumba Rao,KIMS (Krishna Institute of Medical Sciences),KIMS.NS,2025-12-11,2026-11-05,,open,Buy,658.2,779.5,18.4,1.0,17.5,ok
 Kutumba Rao,KIMS Hospitals,,2026-09-21,2026-09-21,,open,Buy,,,,,,no-price
-Kutumba Rao,Kirloskar Oil Engines,KIRLOSENG.NS,2026-04-20,2026-04-20,,open,Buy,1636.44,1771.1,8.2,5.1,3.1,ok
+Kutumba Rao,Kirloskar Oil Engines,KIRLOSENG.NS,2026-04-20,2026-04-20,,open,Buy,1636.44,1725.1,5.4,7.3,-1.9,ok
 Kutumba Rao,Kotak Flexi Cap Fund,,2026-02-10,2026-02-10,,open,Buy,,,,,,no-price
-Kutumba Rao,Kotak Mahindra Bank,KOTAKBANK.NS,2026-02-20,2026-11-20,,open,Buy,420.62,500.0,18.9,0.1,18.7,ok
+Kutumba Rao,Kotak Mahindra Bank,KOTAKBANK.NS,2026-02-20,2026-11-20,,open,Buy,420.62,511.55,21.6,2.3,19.4,ok
 Kutumba Rao,KP Energy,KPEL.NS,2026-07-13,2026-07-13,2026-08-20,closed,Accumulate/Buy,329.4,256.37,-22.2,0.1,-22.3,ok
-Kutumba Rao,KPI Green Energy,KPIGREEN.NS,2026-02-09,2026-02-09,,open,Add,418.38,316.15,-24.4,-1.0,-23.4,ok
-Kutumba Rao,Krishna Defence,KRISHNADEF.NS,2026-09-25,2026-09-25,,open,Buy,1006.2,1284.6,27.7,10.7,17.0,ok
-Kutumba Rao,KRN Heat Exchanger,KRN.NS,2026-10-26,2026-10-26,,open,Accumulate,1069.4,979.3,-8.4,12.5,-21.0,ok
-Kutumba Rao,Kross,KROSS.NS,2026-10-15,2026-10-15,,open,Buy,271.0,273.75,1.0,11.3,-10.3,ok
-Kutumba Rao,KSH International,KSHINTL.NS,2026-07-09,2026-07-09,,open,Buy,848.2,1018.6,20.1,6.9,13.2,ok
-Kutumba Rao,Kwality Wall's (India),KWIL.NS,2026-08-13,2026-08-13,,open,Buy,36.94,41.49,12.3,5.0,7.4,ok
-Kutumba Rao,L&T,LT.NS,2025-12-09,2026-08-13,,open,Buy,3958.83,4108.5,3.8,-0.9,4.7,ok
-Kutumba Rao,Laser Power,LASERPOWER.NS,2026-08-19,2026-08-19,,open,Accumulate,322.5,190.03,-41.1,6.3,-47.4,ok
-Kutumba Rao,Laurus Labs,LAURUSLABS.NS,2025-12-11,2026-11-23,,open,Accumulate/Buy,1017.85,2504.4,146.0,-1.1,147.2,ok
-Kutumba Rao,LG Electronics,LGEINDIA.NS,2026-04-10,2026-11-26,,open,Buy/Buy (long term),1477.7,1770.9,19.8,6.5,13.4,ok
-Kutumba Rao,LIC,LICI.NS,2026-05-22,2026-08-05,,open,Accumulate/Buy,397.16,405.4,2.1,8.0,-5.9,ok
+Kutumba Rao,KPI Green Energy,KPIGREEN.NS,2026-02-09,2026-02-09,,open,Add,418.38,305.8,-26.9,1.1,-28.0,ok
+Kutumba Rao,Krishna Defence,KRISHNADEF.NS,2026-09-25,2026-09-25,,open,Buy,1006.2,1325.6,31.7,13.0,18.7,ok
+Kutumba Rao,KRN Heat Exchanger,KRN.NS,2026-10-26,2026-10-26,,open,Accumulate,1069.4,971.0,-9.2,14.9,-24.1,ok
+Kutumba Rao,Kross,KROSS.NS,2026-10-15,2026-10-15,,open,Buy,271.0,279.15,3.0,13.7,-10.7,ok
+Kutumba Rao,KSH International,KSHINTL.NS,2026-07-09,2026-07-09,,open,Buy,848.2,1022.25,20.5,9.1,11.4,ok
+Kutumba Rao,Kwality Wall's (India),KWIL.NS,2026-08-13,2026-08-13,,open,Buy,36.94,41.72,12.9,7.2,5.7,ok
+Kutumba Rao,L&T,LT.NS,2025-12-09,2026-08-13,,open,Buy,3958.83,4200.0,6.1,1.2,4.9,ok
+Kutumba Rao,Laser Power,LASERPOWER.NS,2026-08-19,2026-08-19,,open,Accumulate,322.5,181.56,-43.7,8.6,-52.3,ok
+Kutumba Rao,Laurus Labs,LAURUSLABS.NS,2025-12-11,2026-11-23,,open,Accumulate/Buy,1017.85,2573.7,152.9,1.0,151.9,ok
+Kutumba Rao,LG Electronics,LGEINDIA.NS,2026-04-10,2026-11-26,,open,Buy/Buy (long term),1477.7,1760.5,19.1,8.7,10.4,ok
+Kutumba Rao,LIC,LICI.NS,2026-05-22,2026-08-05,,open,Accumulate/Buy,397.16,410.0,3.2,10.3,-7.0,ok
 Kutumba Rao,LIC Housing Finance,LICHSGFIN.NS,2026-07-09,2026-07-09,2026-09-07,closed,Buy,529.18,552.0,4.3,-0.8,5.1,ok
 Kutumba Rao,L&T Finance,LTF.NS,2026-02-24,2026-02-24,2026-02-27,closed,Add,294.42,281.06,-4.5,-1.0,-3.6,ok
-Kutumba Rao,Mahindra & Mahindra,M&M.NS,2025-12-23,2026-08-04,,open,Accumulate/Buy,3587.43,3450.0,-3.8,-2.2,-1.7,ok
+Kutumba Rao,Mahindra & Mahindra,M&M.NS,2025-12-23,2026-08-04,,open,Accumulate/Buy,3587.43,3500.0,-2.4,-0.1,-2.3,ok
 Kutumba Rao,Manipal Hospitals,,2026-11-11,2026-11-11,,open,Accumulate,,,,,,no-price
-Kutumba Rao,Manorama Industries,MANORAMA.NS,2026-03-19,2026-10-26,,open,Accumulate/Buy,1271.01,1864.0,46.7,11.3,35.3,ok
-Kutumba Rao,Maruti Suzuki,MARUTI.NS,2026-02-11,2026-02-11,,open,Accumulate,15258.76,13765.0,-9.8,-1.3,-8.5,ok
-Kutumba Rao,Mazagon Dock,MAZDOCK.NS,2026-03-25,2026-09-17,,open,Accumulate/Add/Buy,2245.35,1890.0,-15.8,9.9,-25.7,ok
-Kutumba Rao,MCX,MCX.NS,2026-04-17,2026-04-17,,open,Buy on dips,2849.12,3900.0,36.9,5.1,31.7,ok
+Kutumba Rao,Manorama Industries,MANORAMA.NS,2026-03-19,2026-10-26,,open,Accumulate/Buy,1271.01,1884.8,48.3,13.7,34.6,ok
+Kutumba Rao,Maruti Suzuki,MARUTI.NS,2026-02-11,2026-02-11,,open,Accumulate,15258.76,13880.0,-9.0,0.8,-9.8,ok
+Kutumba Rao,Mazagon Dock,MAZDOCK.NS,2026-03-25,2026-09-17,,open,Accumulate/Add/Buy,2245.35,1930.0,-14.0,12.2,-26.2,ok
+Kutumba Rao,MCX,MCX.NS,2026-04-17,2026-04-17,,open,Buy on dips,2849.12,4100.7,43.9,7.4,36.5,ok
 Kutumba Rao,Micron,,2026-05-07,2026-05-07,2026-07-31,closed,Buy,,,,,,no-price
 Kutumba Rao,Mirae Asset Large and Mid Cap Fund,,2026-02-10,2026-02-10,,open,Buy,,,,,,no-price
-Kutumba Rao,Mold-Tek Packaging,MOLDTKPAC.NS,2026-09-23,2026-09-23,,open,Buy,339.98,330.3,-2.8,9.2,-12.1,ok
+Kutumba Rao,Mold-Tek Packaging,MOLDTKPAC.NS,2026-09-23,2026-09-23,,open,Buy,339.98,336.95,-0.9,11.5,-12.4,ok
 Kutumba Rao,MosChip,MOSCHIP.NS,2026-09-29,2026-09-29,2026-11-23,closed,Accumulate,198.47,161.09,-18.8,11.6,-30.4,ok
-Kutumba Rao,Motilal Oswal Financial Services,MOTILALOFS.NS,2026-02-17,2026-02-17,,open,Buy,782.6,1222.15,56.2,-0.5,56.6,ok
-Kutumba Rao,MTAR Technologies,MTARTECH.NS,2026-04-08,2026-09-15,,open,Buy/Buy on dips,4140.4,5800.5,40.1,6.7,33.4,ok
-Kutumba Rao,Narayana Hrudayalaya,NH.NS,2026-02-12,2026-02-12,,open,Buy,1860.78,1962.2,5.5,-0.8,6.2,ok
-Kutumba Rao,Natco Pharma,NATCOPHARM.NS,2026-03-19,2026-10-08,,open,Accumulate/Add/Buy,935.05,799.75,-14.5,11.3,-25.8,ok
-Kutumba Rao,Nava,NAVA.NS,2026-04-15,2026-09-10,,open,Accumulate,617.48,538.6,-12.8,5.7,-18.5,ok
-Kutumba Rao,NCC,NCC.NS,2025-12-23,2026-04-29,,open,Accumulate/Add/Buy,158.36,130.0,-17.9,-2.2,-15.7,ok
+Kutumba Rao,Motilal Oswal Financial Services,MOTILALOFS.NS,2026-02-17,2026-02-17,,open,Buy,782.6,1219.2,55.8,1.7,54.1,ok
+Kutumba Rao,MTAR Technologies,MTARTECH.NS,2026-04-08,2026-09-15,,open,Buy/Buy on dips,4140.4,5873.0,41.8,9.0,32.9,ok
+Kutumba Rao,Narayana Hrudayalaya,NH.NS,2026-02-12,2026-02-12,,open,Buy,1860.78,1998.0,7.4,1.3,6.0,ok
+Kutumba Rao,Natco Pharma,NATCOPHARM.NS,2026-03-19,2026-10-08,,open,Accumulate/Add/Buy,935.05,805.35,-13.9,13.7,-27.6,ok
+Kutumba Rao,Nava,NAVA.NS,2026-04-15,2026-09-10,,open,Accumulate,617.48,528.25,-14.5,7.9,-22.4,ok
+Kutumba Rao,NCC,NCC.NS,2025-12-23,2026-04-29,,open,Accumulate/Add/Buy,158.36,128.45,-18.9,-0.1,-18.8,ok
 Kutumba Rao,NephroPlus Health Services,,2025-12-11,2025-12-11,,open,Buy,,,,,,no-price
-Kutumba Rao,NetWeb Technologies,NETWEB.NS,2026-02-27,2026-05-19,,open,Accumulate on dips/Buy,3858.99,4131.6,7.1,1.7,5.4,ok
-Kutumba Rao,Nifty BeES / Bank Nifty BeES,NIFTYBEES.NS,2026-04-13,2026-09-08,,open,Buy,269.52,295.33,9.6,8.6,1.0,ok
+Kutumba Rao,NetWeb Technologies,NETWEB.NS,2026-02-27,2026-05-19,,open,Accumulate on dips/Buy,3858.99,4227.7,9.6,3.9,5.7,ok
+Kutumba Rao,Nifty BeES / Bank Nifty BeES,NIFTYBEES.NS,2026-04-13,2026-09-08,,open,Buy,269.52,296.04,9.8,9.7,0.2,ok
 Kutumba Rao,"Nifty 23,000 Put (next series)",,2026-03-27,2026-03-27,,open,Buy,,,,,,no-price
-Kutumba Rao,Nifty ETF,IVZINNIFTY.NS,2026-02-10,2026-02-10,,open,Buy,2962.5,297.07,-90.0,-0.2,-89.8,ok
+Kutumba Rao,Nifty ETF,IVZINNIFTY.NS,2026-02-10,2026-02-10,,open,Buy,2962.5,296.23,-90.0,0.8,-90.8,ok
 Kutumba Rao,Nifty Top 10 Equal Weight Index,,2026-03-27,2026-03-27,,open,Buy,,,,,,no-price
 Kutumba Rao,Nippon India Small Cap Fund,,2026-02-10,2026-02-10,,open,Buy,,,,,,no-price
-Kutumba Rao,NLC India,NLCINDIA.NS,2026-04-08,2026-04-08,,open,Buy,267.67,236.51,-11.6,6.7,-18.4,ok
+Kutumba Rao,NLC India,NLCINDIA.NS,2026-04-08,2026-04-08,,open,Buy,267.67,234.17,-12.5,9.0,-21.5,ok
 Kutumba Rao,NSDL,,2026-02-19,2026-02-19,,open,Buy,,,,,,no-price
 Kutumba Rao,NSE,,2026-11-11,2026-11-11,,open,Accumulate,,,,,,no-price
-Kutumba Rao,NTPC,NTPC.NS,2026-02-20,2026-08-19,,open,Accumulate/Buy,365.47,319.75,-12.5,0.1,-12.7,ok
+Kutumba Rao,NTPC,NTPC.NS,2026-02-20,2026-08-19,,open,Accumulate/Buy,365.47,335.35,-8.2,2.3,-10.5,ok
 Kutumba Rao,Ola Electric,OLAELEC.NS,2026-04-06,2026-04-10,2026-09-09,closed,"Buy (medium-term, small/risky)/Buy on dips",29.19,37.31,27.8,2.0,25.8,ok
-Kutumba Rao,Olectra Greentech,OLECTRA.NS,2026-05-11,2026-07-22,,open,Buy,1369.31,1019.6,-25.5,7.5,-33.1,ok
+Kutumba Rao,Olectra Greentech,OLECTRA.NS,2026-05-11,2026-07-22,,open,Buy,1369.31,984.65,-28.1,9.8,-37.9,ok
 Kutumba Rao,Pace Digitech,,2026-06-24,2026-06-24,,open,Buy,,,,,,no-price
-Kutumba Rao,Pace Digitek,PACEDIGITK.NS,2026-07-17,2026-07-17,,open,Buy,201.98,168.22,-16.7,5.2,-21.9,ok
-Kutumba Rao,Paradeep Phosphates,PARADEEP.NS,2026-09-03,2026-09-03,,open,Accumulate,152.03,141.5,-6.9,7.3,-14.2,ok
-Kutumba Rao,Patanjali Foods,PATANJALI.NS,2026-05-27,2026-05-27,,open,Buy,451.78,400.35,-11.4,7.1,-18.5,ok
+Kutumba Rao,Pace Digitek,PACEDIGITK.NS,2026-07-17,2026-07-17,,open,Buy,201.98,170.93,-15.4,7.5,-22.8,ok
+Kutumba Rao,Paradeep Phosphates,PARADEEP.NS,2026-09-03,2026-09-03,,open,Accumulate,152.03,139.01,-8.6,9.5,-18.1,ok
+Kutumba Rao,Patanjali Foods,PATANJALI.NS,2026-05-27,2026-05-27,,open,Buy,451.78,393.5,-12.9,9.4,-22.3,ok
 Kutumba Rao,Paytm,,2026-07-14,2026-10-27,,open,Buy,,,,,,no-price
-Kutumba Rao,PB Fintech,POLICYBZR.NS,2026-09-25,2026-09-25,,open,Buy,1166.0,1186.5,1.8,10.7,-8.9,ok
-Kutumba Rao,Persistent Systems,PERSISTENT.NS,2026-10-23,2026-10-23,,open,Buy,5727.5,6320.0,10.3,13.3,-3.0,ok
-Kutumba Rao,PFC (Power Finance Corporation),PFC.NS,2026-02-18,2026-02-20,,open,Accumulate/Buy,399.87,327.8,-18.0,-0.8,-17.2,ok
-Kutumba Rao,PG Electroplast,PGEL.NS,2026-04-06,2026-04-06,,open,Buy (medium/long-term only),451.44,571.0,26.5,11.5,15.0,ok
+Kutumba Rao,PB Fintech,POLICYBZR.NS,2026-09-25,2026-09-25,,open,Buy,1166.0,1150.0,-1.4,13.0,-14.4,ok
+Kutumba Rao,Persistent Systems,PERSISTENT.NS,2026-10-23,2026-10-23,,open,Buy,5727.5,6441.5,12.5,15.7,-3.2,ok
+Kutumba Rao,PFC (Power Finance Corporation),PFC.NS,2026-02-18,2026-02-20,,open,Accumulate/Buy,399.87,339.35,-15.1,1.3,-16.4,ok
+Kutumba Rao,PG Electroplast,PGEL.NS,2026-04-06,2026-04-06,,open,Buy (medium/long-term only),451.44,569.0,26.0,13.9,12.2,ok
 Kutumba Rao,PG InvIT,,2026-06-30,2026-06-30,,open,Buy,,,,,,no-price
-Kutumba Rao,Phillips Carbon Black (PCBL),PCBL.NS,2026-07-03,2026-07-03,,open,Buy,316.73,262.5,-17.1,5.5,-22.6,ok
-Kutumba Rao,Pidilite,PIDILITIND.NS,2026-04-07,2026-04-07,,open,Buy,1285.84,1594.8,24.0,10.7,13.3,ok
-Kutumba Rao,Piramal Finance,PIRAMALFIN.NS,2026-11-20,2026-11-20,,open,Accumulate,2017.8,1937.6,-4.0,-0.7,-3.2,ok
-Kutumba Rao,Piramal Pharma (PPL Pharma),PPLPHARMA.NS,2026-07-13,2026-11-27,,open,Accumulate/Buy,173.63,231.0,33.0,5.8,27.3,ok
-Kutumba Rao,PNB,PNB.NS,2026-02-20,2026-02-20,,open,Add,125.93,146.5,16.3,0.1,16.2,ok
-Kutumba Rao,Polycab,POLYCAB.NS,2026-02-27,2026-02-27,,open,Buy,8569.84,7429.0,-13.3,1.7,-15.0,ok
-Kutumba Rao,Poonawalla,POONAWALLA.NS,2025-12-09,2026-11-20,,open,Accumulate/Buy,455.3,494.9,8.7,-0.9,9.6,ok
-Kutumba Rao,Power Mech Projects,POWERMECH.NS,2026-02-27,2026-09-04,,open,Buy,2075.62,2414.6,16.3,1.7,14.6,ok
+Kutumba Rao,Phillips Carbon Black (PCBL),PCBL.NS,2026-07-03,2026-07-03,,open,Buy,316.73,259.05,-18.2,7.7,-26.0,ok
+Kutumba Rao,Pidilite,PIDILITIND.NS,2026-04-07,2026-04-07,,open,Buy,1285.84,1573.0,22.3,13.1,9.2,ok
+Kutumba Rao,Piramal Finance,PIRAMALFIN.NS,2026-11-20,2026-11-20,,open,Accumulate,2017.8,1896.0,-6.0,1.4,-7.4,ok
+Kutumba Rao,Piramal Pharma (PPL Pharma),PPLPHARMA.NS,2026-07-13,2026-11-27,,open,Accumulate/Buy,173.63,239.93,38.2,8.0,30.2,ok
+Kutumba Rao,PNB,PNB.NS,2026-02-20,2026-02-20,,open,Add,125.93,149.5,18.7,2.3,16.5,ok
+Kutumba Rao,Polycab,POLYCAB.NS,2026-02-27,2026-02-27,,open,Buy,8569.84,7591.0,-11.4,3.9,-15.3,ok
+Kutumba Rao,Poonawalla,POONAWALLA.NS,2025-12-09,2026-11-20,,open,Accumulate/Buy,455.3,503.9,10.7,1.2,9.5,ok
+Kutumba Rao,Power Mech Projects,POWERMECH.NS,2026-02-27,2026-09-04,,open,Buy,2075.62,2444.7,17.8,3.9,13.9,ok
 Kutumba Rao,Power Sector ETF,,2026-08-17,2026-08-17,,open,Buy,,,,,,no-price
 Kutumba Rao,Praj Industries,PRAJIND.NS,2026-04-20,2026-04-20,2026-06-18,closed,Buy,352.46,339.26,-3.7,-0.8,-2.9,ok
-Kutumba Rao,Precision Wires,PRECWIRE.NS,2026-03-19,2026-03-19,,open,Accumulate,298.82,396.9,32.8,11.3,21.5,ok
-Kutumba Rao,Pricol,PRICOLLTD.NS,2026-09-03,2026-09-10,,open,Buy,768.4,603.35,-21.5,7.3,-28.7,ok
+Kutumba Rao,Precision Wires,PRECWIRE.NS,2026-03-19,2026-03-19,,open,Accumulate,298.82,385.05,28.9,13.7,15.2,ok
+Kutumba Rao,Pricol,PRICOLLTD.NS,2026-09-03,2026-09-10,,open,Buy,768.4,619.75,-19.3,9.5,-28.9,ok
 Kutumba Rao,Quality Walls,,2026-02-18,2026-02-18,,open,Buy,,,,,,no-price
-Kutumba Rao,Radico Khaitan,RADICO.NS,2025-12-11,2026-05-25,,open,Accumulate/Buy,3192.62,4646.6,45.5,-1.1,46.7,ok
-Kutumba Rao,Rainbow Hospitals,RAINBOW.NS,2026-04-08,2026-06-30,,open,Accumulate/Buy,1268.12,1272.8,0.4,6.7,-6.3,ok
-Kutumba Rao,Ratnaveer Precision,RATNAVEER.NS,2026-07-28,2026-07-28,,open,Buy,186.17,398.3,113.9,6.8,107.2,ok
+Kutumba Rao,Radico Khaitan,RADICO.NS,2025-12-11,2026-05-25,,open,Accumulate/Buy,3192.62,4808.6,50.6,1.0,49.6,ok
+Kutumba Rao,Rainbow Hospitals,RAINBOW.NS,2026-04-08,2026-06-30,,open,Accumulate/Buy,1268.12,1261.4,-0.5,9.0,-9.5,ok
+Kutumba Rao,Ratnaveer Precision,RATNAVEER.NS,2026-07-28,2026-07-28,,open,Buy,186.17,388.1,108.5,9.0,99.4,ok
 Kutumba Rao,Recall,,2026-07-17,2026-07-17,,open,Buy,,,,,,no-price
-Kutumba Rao,Reliance Industries,RELIANCE.NS,2026-02-02,2026-03-13,,open,Accumulate/Add,1384.0,1382.6,-0.1,2.1,-2.2,ok
-Kutumba Rao,Rolex Rings,ROLEXRINGS.NS,2026-02-09,2026-02-09,,open,Buy,128.25,188.9,47.3,-1.0,48.3,ok
+Kutumba Rao,Reliance Industries,RELIANCE.NS,2026-02-02,2026-03-13,,open,Accumulate/Add,1384.0,1383.4,-0.0,4.2,-4.3,ok
+Kutumba Rao,Rolex Rings,ROLEXRINGS.NS,2026-02-09,2026-02-09,,open,Buy,128.25,196.46,53.2,1.1,52.1,ok
 Kutumba Rao,RR Kabel,,2026-03-02,2026-03-02,,open,Buy,,,,,,no-price
 Kutumba Rao,RVNL,RVNL.NS,2026-04-06,2026-04-06,2026-06-09,closed,Buy (medium/long-term only),260.74,233.16,-10.6,1.2,-11.8,ok
 Kutumba Rao,Sai Parentals,,2026-07-09,2026-07-09,,open,Buy,,,,,,no-price
-Kutumba Rao,Sai Parenterals,SAIPARENT.NS,2026-05-12,2026-10-09,,open,Add/Buy,473.25,468.85,-0.9,9.5,-10.5,ok
-Kutumba Rao,Samvardhana Motherson International,MOTHERSON.NS,2026-05-26,2026-05-26,,open,Add,135.58,161.5,19.1,7.1,12.0,ok
-Kutumba Rao,Sandhar Technologies,SANDHAR.NS,2026-08-07,2026-08-07,,open,Buy,662.4,496.35,-25.1,4.2,-29.3,ok
-Kutumba Rao,Sanofi India,SANOFI.NS,2026-11-11,2026-11-11,,open,Accumulate,3306.8,3249.6,-1.7,1.4,-3.1,ok
-Kutumba Rao,Sansera Engineering,SANSERA.NS,2026-04-15,2026-09-10,,open,Accumulate/Buy,2338.44,4742.2,102.8,5.7,97.1,ok
-Kutumba Rao,Satin Creditcare,SATIN.NS,2026-05-12,2026-05-12,,open,Buy,225.08,255.72,13.6,9.5,4.1,ok
+Kutumba Rao,Sai Parenterals,SAIPARENT.NS,2026-05-12,2026-10-09,,open,Add/Buy,473.25,471.45,-0.4,11.9,-12.2,ok
+Kutumba Rao,Samvardhana Motherson International,MOTHERSON.NS,2026-05-26,2026-05-26,,open,Add,135.58,172.93,27.5,9.4,18.2,ok
+Kutumba Rao,Sandhar Technologies,SANDHAR.NS,2026-08-07,2026-08-07,,open,Buy,662.4,495.6,-25.2,6.4,-31.6,ok
+Kutumba Rao,Sanofi India,SANOFI.NS,2026-11-11,2026-11-11,,open,Accumulate,3306.8,3255.5,-1.6,3.5,-5.1,ok
+Kutumba Rao,Sansera Engineering,SANSERA.NS,2026-04-15,2026-09-10,,open,Accumulate/Buy,2338.44,4871.1,108.3,7.9,100.4,ok
+Kutumba Rao,Satin Creditcare,SATIN.NS,2026-05-12,2026-05-12,,open,Buy,225.08,241.09,7.1,11.9,-4.7,ok
 Kutumba Rao,SBFC Finance,SBFC.NS,2026-02-09,2026-02-09,2026-07-15,closed,Buy,97.39,93.17,-4.3,-6.9,2.6,ok
-Kutumba Rao,State Bank of India,SBIN.NS,2026-02-09,2026-10-16,,open,Accumulate/Buy/Buy on dips,1125.71,1123.9,-0.2,-1.0,0.8,ok
-Kutumba Rao,SBI Life,SBILIFE.NS,2026-07-09,2026-07-09,,open,Buy,1821.7,1856.0,1.9,6.9,-5.0,ok
+Kutumba Rao,State Bank of India,SBIN.NS,2026-02-09,2026-10-16,,open,Accumulate/Buy/Buy on dips,1125.71,1164.5,3.4,1.1,2.4,ok
+Kutumba Rao,SBI Life,SBILIFE.NS,2026-07-09,2026-07-09,,open,Buy,1821.7,1887.0,3.6,9.1,-5.5,ok
 Kutumba Rao,Schneider Electric / Techno Electric / GE Vernova,,2026-04-28,2026-04-28,,open,Add,,,,,,no-price
 Kutumba Rao,SCTL,,2026-09-28,2026-09-28,,open,Buy,,,,,,no-price
 Kutumba Rao,Sezzle India,,2026-02-20,2026-02-20,,open,Accumulate,,,,,,no-price
-Kutumba Rao,Shadowfax,SHADOWFAX.NS,2026-10-06,2026-10-06,,open,Buy,288.0,312.95,8.7,12.4,-3.8,ok
-Kutumba Rao,Shilchar Technologies,SHILCTECH.NS,2026-04-15,2026-04-15,,open,Buy,4775.08,3126.4,-34.5,5.7,-40.2,ok
-Kutumba Rao,Shilpa Medicare,SHILPAMED.NS,2026-08-17,2026-08-20,,open,Buy,808.79,846.25,4.6,5.4,-0.8,ok
-Kutumba Rao,Shriram Finance,SHRIRAMFIN.NS,2026-07-09,2026-07-09,,open,Buy,1023.65,923.5,-9.8,6.9,-16.6,ok
-Kutumba Rao,Siemens Energy,ENRIN.NS,2026-04-29,2026-06-01,,open,Add/Buy,3310.0,3102.0,-6.3,5.9,-12.2,ok
-Kutumba Rao,SMS Pharma,SMSPHARMA.NS,2026-02-12,2026-11-27,,open,Accumulate/Add/Buy,350.5,480.5,37.1,-0.8,37.9,ok
-Kutumba Rao,Sona BLW,SONACOMS.NS,2026-08-07,2026-09-03,,open,Accumulate/Buy,818.05,879.0,7.5,4.2,3.2,ok
+Kutumba Rao,Shadowfax,SHADOWFAX.NS,2026-10-06,2026-10-06,,open,Buy,288.0,310.75,7.9,14.8,-6.9,ok
+Kutumba Rao,Shilchar Technologies,SHILCTECH.NS,2026-04-15,2026-04-15,,open,Buy,4775.08,3233.2,-32.3,7.9,-40.2,ok
+Kutumba Rao,Shilpa Medicare,SHILPAMED.NS,2026-08-17,2026-08-20,,open,Buy,808.79,890.85,10.1,7.7,2.5,ok
+Kutumba Rao,Shriram Finance,SHRIRAMFIN.NS,2026-07-09,2026-07-09,,open,Buy,1023.65,939.4,-8.2,9.1,-17.4,ok
+Kutumba Rao,Siemens Energy,ENRIN.NS,2026-04-29,2026-11-30,,open,Accumulate/Add/Buy,3310.0,3332.1,0.7,8.2,-7.5,ok
+Kutumba Rao,SMS Pharma,SMSPHARMA.NS,2026-02-12,2026-11-27,,open,Accumulate/Add/Buy,350.5,481.95,37.5,1.3,36.2,ok
+Kutumba Rao,Sona BLW,SONACOMS.NS,2026-08-07,2026-09-03,,open,Accumulate/Buy,818.05,918.9,12.3,6.4,5.9,ok
 Kutumba Rao,Sona Comstar,,2026-09-15,2026-09-15,,open,Buy,,,,,,no-price
-Kutumba Rao,South Indian Bank,SOUTHBANK.NS,2026-11-05,2026-11-05,,open,Buy,56.32,58.12,3.2,4.4,-1.2,ok
+Kutumba Rao,South Indian Bank,SOUTHBANK.NS,2026-11-05,2026-11-05,,open,Buy,56.32,57.97,2.9,6.6,-3.6,ok
 Kutumba Rao,SP Apparels,,2026-08-20,2026-08-20,,open,Buy,,,,,,no-price
-Kutumba Rao,Spic,SPIC.NS,2025-12-09,2025-12-09,,open,Buy,78.06,60.65,-22.3,-0.9,-21.4,ok
+Kutumba Rao,Spic,SPIC.NS,2025-12-09,2025-12-09,,open,Buy,78.06,59.47,-23.8,1.2,-25.0,ok
 Kutumba Rao,Standard Glass Lining,,2026-06-16,2026-06-16,,open,Buy,,,,,,no-price
-Kutumba Rao,Steel Exchange India,STEELXIND.NS,2026-04-24,2026-04-24,,open,Buy,9.99,9.82,-1.7,7.2,-8.9,ok
+Kutumba Rao,Steel Exchange India,STEELXIND.NS,2026-04-24,2026-04-24,,open,Buy,9.99,9.78,-2.1,9.4,-11.5,ok
 Kutumba Rao,"Steel / TMT companies (good, strong names)",,2026-04-24,2026-04-24,,open,Buy,,,,,,no-price
-Kutumba Rao,Sun Pharma,SUNPHARMA.NS,2026-10-30,2026-10-30,,open,Buy,1777.7,1899.9,6.9,11.1,-4.2,ok
+Kutumba Rao,Sun Pharma,SUNPHARMA.NS,2026-10-30,2026-10-30,,open,Buy,1777.7,1970.0,10.8,13.4,-2.6,ok
 Kutumba Rao,Suzlon,SUZLON.NS,2025-12-05,2026-04-20,2026-08-19,closed,Accumulate/Add/Buy,51.74,46.77,-9.6,-8.1,-1.6,ok
-Kutumba Rao,Syrma SGS,SYRMA.NS,2026-04-21,2026-04-21,,open,Buy on dip,984.94,1502.0,52.5,4.2,48.3,ok
-Kutumba Rao,Tata Capital,TATACAP.NS,2026-02-09,2026-02-09,,open,Accumulate,350.56,340.1,-3.0,-1.0,-2.0,ok
-Kutumba Rao,Tata Elxsi,TATAELXSI.NS,2026-11-05,2026-11-05,,open,Buy,3920.0,3877.3,-1.1,4.4,-5.5,ok
+Kutumba Rao,Syrma SGS,SYRMA.NS,2026-04-21,2026-04-21,,open,Buy on dip,984.94,1610.9,63.6,6.4,57.1,ok
+Kutumba Rao,Tata Capital,TATACAP.NS,2026-02-09,2026-02-09,,open,Accumulate,350.56,338.85,-3.3,1.1,-4.4,ok
+Kutumba Rao,Tata Elxsi,TATAELXSI.NS,2026-11-05,2026-11-05,,open,Buy,3920.0,3905.2,-0.4,6.6,-7.0,ok
 Kutumba Rao,Tata Motors (Commercial Vehicle / PV),,2026-04-10,2026-04-10,,open,Buy on dips,,,,,,no-price
 Kutumba Rao,Tata Motors Passenger Vehicles,TATAMOTORS.NS,2026-09-08,2026-09-21,,open,Accumulate/Add,,,,,,no-price
-Kutumba Rao,Tata Power,TATAPOWER.NS,2026-04-29,2026-04-29,,open,Buy,448.72,320.05,-28.7,5.9,-34.6,ok
-Kutumba Rao,TCS,TCS.NS,2026-04-13,2026-04-20,,open,Buy,2413.39,2572.5,6.6,7.4,-0.8,ok
-Kutumba Rao,TD Power Systems,TDPOWERSYS.NS,2026-05-22,2026-11-23,,open,Buy/Buy on dips,646.19,617.65,-4.4,8.0,-12.4,ok
-Kutumba Rao,Transformers and Rectifiers (TARIL),TARIL.NS,2026-04-20,2026-04-20,,open,Buy,321.06,291.5,-9.2,5.1,-14.3,ok
-Kutumba Rao,Trent,TRENT.NS,2026-10-30,2026-10-30,,open,Buy,3017.3,3273.0,8.5,11.1,-2.6,ok
-Kutumba Rao,Triveni Engineering,TRIVENI.NS,2026-07-22,2026-07-22,,open,Buy,274.29,238.18,-13.2,6.7,-19.9,ok
-Kutumba Rao,Triveni Turbine,TRITURBINE.NS,2026-08-27,2026-08-27,,open,Add,581.43,455.2,-21.7,6.3,-28.0,ok
-Kutumba Rao,Turtlemint Fintech,TURTLEMINT.NS,2026-08-18,2026-09-28,,open,Buy,145.75,67.76,-53.5,6.0,-59.5,ok
-Kutumba Rao,TVS Motors,TVSMOTOR.NS,2026-04-17,2026-07-15,,open,Add/Buy,3735.8,4526.5,21.2,5.1,16.0,ok
-Kutumba Rao,TVS Supply Chain Solutions,TVSSCS.NS,2026-02-17,2026-02-17,,open,Buy,126.77,126.42,-0.3,-0.5,0.2,ok
-Kutumba Rao,Ujjivan Small Finance Bank,UJJIVANSFB.NS,2026-05-20,2026-05-20,,open,Add,53.53,57.37,7.2,8.2,-1.1,ok
-Kutumba Rao,UPL,UPL.NS,2025-12-09,2025-12-09,,open,Accumulate,732.61,564.4,-23.0,-0.9,-22.1,ok
+Kutumba Rao,Tata Power,TATAPOWER.NS,2026-04-29,2026-04-29,,open,Buy,448.72,323.05,-28.0,8.2,-36.2,ok
+Kutumba Rao,TCS,TCS.NS,2026-04-13,2026-04-20,,open,Buy,2413.39,2600.2,7.7,9.7,-1.9,ok
+Kutumba Rao,TD Power Systems,TDPOWERSYS.NS,2026-05-22,2026-11-23,,open,Buy/Buy on dips,646.19,651.75,0.9,10.3,-9.4,ok
+Kutumba Rao,Transformers and Rectifiers (TARIL),TARIL.NS,2026-04-20,2026-04-20,,open,Buy,321.06,298.95,-6.9,7.3,-14.2,ok
+Kutumba Rao,Trent,TRENT.NS,2026-10-30,2026-10-30,,open,Buy,3017.3,3309.0,9.7,13.4,-3.8,ok
+Kutumba Rao,Triveni Engineering,TRIVENI.NS,2026-07-22,2026-07-22,,open,Buy,274.29,233.44,-14.9,9.0,-23.9,ok
+Kutumba Rao,Triveni Turbine,TRITURBINE.NS,2026-08-27,2026-08-27,,open,Add,581.43,458.65,-21.1,8.5,-29.7,ok
+Kutumba Rao,Turtlemint Fintech,TURTLEMINT.NS,2026-08-18,2026-09-28,,open,Buy,145.75,67.6,-53.6,8.3,-61.9,ok
+Kutumba Rao,TVS Motors,TVSMOTOR.NS,2026-04-17,2026-07-15,,open,Add/Buy,3735.8,4613.9,23.5,7.4,16.1,ok
+Kutumba Rao,TVS Supply Chain Solutions,TVSSCS.NS,2026-02-17,2026-02-17,,open,Buy,126.77,125.02,-1.4,1.7,-3.0,ok
+Kutumba Rao,Ujjivan Small Finance Bank,UJJIVANSFB.NS,2026-05-20,2026-05-20,,open,Add,53.53,56.29,5.2,10.5,-5.4,ok
+Kutumba Rao,UPL,UPL.NS,2025-12-09,2025-12-09,,open,Accumulate,732.61,569.05,-22.3,1.2,-23.5,ok
 Kutumba Rao,Valectra,,2026-07-16,2026-07-16,,open,Buy,,,,,,no-price
 Kutumba Rao,Varun Beverages (VBL),VBL.NS,2026-05-21,2026-05-21,2026-07-23,closed,Accumulate,518.66,458.0,-11.7,0.9,-12.6,ok
-Kutumba Rao,VA Tech Wabag,WABAG.NS,2026-02-25,2026-11-26,,open,Accumulate/Buy,1253.74,1801.5,43.7,0.5,43.2,ok
+Kutumba Rao,VA Tech Wabag,WABAG.NS,2026-02-25,2026-11-26,,open,Accumulate/Buy,1253.74,1793.5,43.1,2.6,40.4,ok
 Kutumba Rao,Vedanta,VEDL.NS,2025-12-17,2026-02-02,2026-02-20,closed,Accumulate/Add/Buy,549.51,658.14,19.8,-1.0,20.7,ok
-Kutumba Rao,Vimta Labs,VIMTALABS.NS,2026-03-18,2026-08-31,,open,Accumulate/Add/Buy,430.11,496.6,15.5,7.7,7.8,ok
-Kutumba Rao,Vinati Organics,VINATIORGA.NS,2026-07-13,2026-07-13,,open,Buy,1325.61,1142.8,-13.8,5.8,-19.6,ok
+Kutumba Rao,Vimta Labs,VIMTALABS.NS,2026-03-18,2026-08-31,,open,Accumulate/Add/Buy,430.11,480.35,11.7,10.0,1.7,ok
+Kutumba Rao,Vinati Organics,VINATIORGA.NS,2026-07-13,2026-07-13,,open,Buy,1325.61,1155.3,-12.8,8.0,-20.9,ok
 Kutumba Rao,Vishal Mega Mart,VMM.NS,2026-03-25,2026-04-07,2026-07-13,closed,Accumulate,107.81,116.21,7.8,3.9,3.9,ok
-Kutumba Rao,Viyash Scientific (formerly Sequent Scientific),VIYASH.NS,2026-06-23,2026-06-23,,open,Buy,265.9,228.37,-14.1,7.5,-21.6,ok
+Kutumba Rao,Viyash Scientific (formerly Sequent Scientific),VIYASH.NS,2026-06-23,2026-06-23,,open,Buy,265.9,229.15,-13.8,9.8,-23.6,ok
 Kutumba Rao,Waaree Energies,WAAREEENER.NS,2026-02-26,2026-05-25,2026-08-19,closed,Buy,2715.57,2676.9,-1.4,-5.6,4.1,ok
 Kutumba Rao,Waaree Scientific,,2026-09-15,2026-09-15,,open,Buy,,,,,,no-price
-Kutumba Rao,Windlas Biotech,WINDLAS.NS,2026-02-02,2026-02-02,,open,Buy,848.69,931.7,9.8,2.1,7.7,ok
+Kutumba Rao,Windlas Biotech,WINDLAS.NS,2026-02-02,2026-02-02,,open,Buy,848.69,941.9,11.0,4.2,6.7,ok
 Kutumba Rao,Yadarth Hospitals,,2026-08-17,2026-08-17,,open,Buy,,,,,,no-price
 Kutumba Rao,Yatharth Hospitals,YATHARTH.NS,2026-06-16,2026-06-16,2026-09-28,closed,Buy,827.66,1100.4,33.0,-5.0,38.0,ok
-Kranthi,Aarti Surfactants,AARTISURF.NS,2026-11-17,2026-11-17,,open,Add,561.7,541.3,-3.6,0.9,-4.5,ok
-Kranthi,Acutaas Chemical,ACUTAAS.NS,2026-07-24,2026-07-24,,open,Add,3257.06,4075.0,25.1,7.7,17.4,ok
-Kranthi,Aditya Infotech,CPPLUS.NS,2026-07-27,2026-07-27,,open,Add,3557.8,4307.2,21.1,6.7,14.3,ok
+Kranthi,Aarti Surfactants,AARTISURF.NS,2026-11-17,2026-11-17,,open,Add,561.7,534.85,-4.8,3.0,-7.8,ok
+Kranthi,Acutaas Chemical,ACUTAAS.NS,2026-07-24,2026-07-24,,open,Add,3257.06,4085.0,25.4,10.0,15.4,ok
+Kranthi,Aditya Infotech,CPPLUS.NS,2026-07-27,2026-07-27,,open,Add,3557.8,4312.0,21.2,9.0,12.2,ok
 Kranthi,Affordable Robotic & Automation,,2026-11-25,2026-11-25,,open,Add,,,,,,no-price
-Kranthi,Amara Raja,ARE&M.NS,2026-07-02,2026-07-02,,open,Add,852.6,728.8,-14.5,5.9,-20.4,ok
-Kranthi,Anoop Engineering,ANUP.NS,2026-06-17,2026-06-17,,open,Accumulate,2118.65,1721.7,-18.7,6.3,-25.1,ok
-Kranthi,Apollo Hospitals,APOLLOHOSP.NS,2026-11-05,2026-11-05,,open,Buy,8371.0,9128.0,9.0,4.4,4.7,ok
-Kranthi,Apollo Micro Systems,APOLLO.NS,2026-09-08,2026-09-25,,open,Add,417.64,435.5,4.3,8.3,-4.1,ok
-Kranthi,Aster DM Healthcare,ASTERDM.NS,2026-11-05,2026-11-05,,open,Buy,719.55,756.85,5.2,4.4,0.8,ok
-Kranthi,Ather Energy,ATHERENERG.NS,2026-04-01,2026-11-11,,open,Add,771.05,1888.4,144.9,12.9,132.0,ok
+Kranthi,Amara Raja,ARE&M.NS,2026-07-02,2026-07-02,,open,Add,852.6,725.6,-14.9,8.2,-23.1,ok
+Kranthi,Anoop Engineering,ANUP.NS,2026-06-17,2026-06-17,,open,Accumulate,2118.65,1739.5,-17.9,8.6,-26.5,ok
+Kranthi,Apollo Hospitals,APOLLOHOSP.NS,2026-11-05,2026-11-05,,open,Buy,8371.0,9094.0,8.6,6.6,2.1,ok
+Kranthi,Apollo Micro Systems,APOLLO.NS,2026-09-08,2026-09-25,,open,Add,417.64,440.05,5.4,10.6,-5.3,ok
+Kranthi,Aster DM Healthcare,ASTERDM.NS,2026-11-05,2026-11-05,,open,Buy,719.55,764.6,6.3,6.6,-0.3,ok
+Kranthi,Ather Energy,ATHERENERG.NS,2026-04-01,2026-11-11,,open,Add,771.05,2002.8,159.7,15.3,144.4,ok
 Kranthi,Atlanta Electricals,ATLANTAELE.NS,2026-10-09,2026-10-09,2026-11-27,closed,Buy,1769.5,1474.9,-16.6,13.7,-30.4,ok
-Kranthi,Avantel,AVANTEL.NS,2026-09-25,2026-09-25,,open,Add,155.94,152.54,-2.2,10.7,-12.8,ok
+Kranthi,Avantel,AVANTEL.NS,2026-09-25,2026-09-25,,open,Add,155.94,150.14,-3.7,13.0,-16.7,ok
 Kranthi,Bandhan Small Cap Fund,,2026-04-21,2026-04-21,,open,Accumulate,,,,,,no-price
-Kranthi,Bank of Maharashtra,MAHABANK.NS,2026-11-12,2026-11-12,,open,Add,91.79,95.73,4.3,1.2,3.1,ok
-Kranthi,Bharat Electronics,BEL.NS,2025-12-29,2026-10-30,,open,Accumulate/Add/Buy,391.05,411.45,5.2,-1.3,6.5,ok
-Kranthi,Belrise Industries,BELRISE.NS,2026-01-07,2026-01-07,,open,Add,183.09,241.04,31.7,-2.0,33.7,ok
-Kranthi,Bharat Dynamics (BDL),BDL.NS,2026-06-22,2026-09-29,,open,Add/Buy,1406.23,1077.5,-23.4,6.2,-29.6,ok
-Kranthi,Blue Jet Healthcare,BLUEJET.NS,2026-07-02,2026-07-02,,open,Add,567.01,516.8,-8.9,5.9,-14.8,ok
-Kranthi,Blue Star,BLUESTARCO.NS,2026-05-19,2026-05-19,,open,Add,1673.79,1735.0,3.7,8.4,-4.8,ok
-Kranthi,Canara Bank,CANBK.NS,2026-04-07,2026-04-07,,open,Buy,125.37,131.11,4.6,10.7,-6.2,ok
-Kranthi,Capacit'e Infraprojects,CAPACITE.NS,2026-11-03,2026-11-03,,open,Add,150.96,162.67,7.8,7.5,0.2,ok
-Kranthi,Central Bank of India,CENTRALBK.NS,2026-11-25,2026-11-25,,open,Accumulate,33.31,32.99,-1.0,-0.8,-0.1,ok
-Kranthi,Centum Electronics,CENTUM.NS,2026-09-21,2026-09-21,,open,Add,4739.2,3991.5,-15.8,9.4,-25.1,ok
+Kranthi,Bank of Maharashtra,MAHABANK.NS,2026-11-12,2026-11-12,,open,Add,91.79,98.9,7.7,3.4,4.4,ok
+Kranthi,Bharat Electronics,BEL.NS,2025-12-29,2026-10-30,,open,Accumulate/Add/Buy,391.05,410.65,5.0,0.8,4.2,ok
+Kranthi,Belrise Industries,BELRISE.NS,2026-01-07,2026-01-07,,open,Add,183.09,246.08,34.4,0.0,34.4,ok
+Kranthi,Bharat Dynamics (BDL),BDL.NS,2026-06-22,2026-09-29,,open,Add/Buy,1406.23,1119.55,-20.4,8.5,-28.9,ok
+Kranthi,Blue Jet Healthcare,BLUEJET.NS,2026-07-02,2026-07-02,,open,Add,567.01,510.55,-10.0,8.2,-18.1,ok
+Kranthi,Blue Star,BLUESTARCO.NS,2026-05-19,2026-05-19,,open,Add,1673.79,1756.0,4.9,10.7,-5.8,ok
+Kranthi,Canara Bank,CANBK.NS,2026-04-07,2026-04-07,,open,Buy,125.37,133.99,6.9,13.1,-6.2,ok
+Kranthi,Capacit'e Infraprojects,CAPACITE.NS,2026-11-03,2026-11-03,,open,Add,150.96,163.42,8.3,9.8,-1.6,ok
+Kranthi,Central Bank of India,CENTRALBK.NS,2026-11-25,2026-11-25,,open,Accumulate,33.31,33.69,1.1,1.3,-0.1,ok
+Kranthi,Centum Electronics,CENTUM.NS,2026-09-21,2026-09-21,,open,Add,4739.2,4019.6,-15.2,11.7,-26.9,ok
 Kranthi,CFF Fluid Control,,2026-09-17,2026-09-17,,open,Add,,,,,,no-price
-Kranthi,CG Power,CGPOWER.NS,2026-06-22,2026-11-26,,open,Add,962.55,793.0,-17.6,6.2,-23.9,ok
-Kranthi,CIE Automotive,CIEINDIA.NS,2026-08-07,2026-08-07,,open,Add,410.5,373.25,-9.1,4.2,-13.3,ok
-Kranthi,City Union Bank,CUB.NS,2026-11-12,2026-11-12,,open,Add,235.89,233.1,-1.2,1.2,-2.4,ok
-Kranthi,Clean Science,CLEAN.NS,2026-06-25,2026-08-04,,open,Add/Buy,775.4,685.15,-11.6,6.4,-18.1,ok
-Kranthi,Cochin Shipyard,COCHINSHIP.NS,2026-06-22,2026-11-25,,open,Accumulate/Add/Buy,1470.98,1126.0,-23.5,6.2,-29.7,ok
-Kranthi,Coforge,COFORGE.NS,2026-06-02,2026-06-02,,open,Buy,1515.97,2071.0,36.6,9.0,27.6,ok
-Kranthi,Concord Biotech,CONCORDBIO.NS,2026-07-13,2026-07-13,,open,Buy,671.83,549.4,-18.2,5.8,-24.0,ok
-Kranthi,Coromandel International,COROMANDEL.NS,2026-11-12,2026-11-12,,open,Add,1992.0,1959.8,-1.6,1.2,-2.8,ok
+Kranthi,CG Power,CGPOWER.NS,2026-06-22,2026-11-26,,open,Add,962.55,815.0,-15.3,8.5,-23.8,ok
+Kranthi,CIE Automotive,CIEINDIA.NS,2026-08-07,2026-08-07,,open,Add,410.5,392.55,-4.4,6.4,-10.8,ok
+Kranthi,City Union Bank,CUB.NS,2026-11-12,2026-11-12,,open,Add,235.89,230.0,-2.5,3.4,-5.9,ok
+Kranthi,Clean Science,CLEAN.NS,2026-06-25,2026-08-04,,open,Add/Buy,775.4,670.75,-13.5,8.7,-22.2,ok
+Kranthi,Cochin Shipyard,COCHINSHIP.NS,2026-06-22,2026-11-25,,open,Accumulate/Add/Buy,1470.98,1140.0,-22.5,8.5,-31.0,ok
+Kranthi,Coforge,COFORGE.NS,2026-06-02,2026-06-02,,open,Buy,1515.97,2099.9,38.5,11.4,27.2,ok
+Kranthi,Concord Biotech,CONCORDBIO.NS,2026-07-13,2026-07-13,,open,Buy,671.83,547.5,-18.5,8.0,-26.5,ok
+Kranthi,Coromandel International,COROMANDEL.NS,2026-11-12,2026-11-12,,open,Add,1992.0,1990.0,-0.1,3.4,-3.5,ok
 Kranthi,CSB Bank (Catholic Syrian Bank),,2026-07-20,2026-07-20,,open,Add,,,,,,no-price
-Kranthi,Data Patterns,DATAPATTNS.NS,2026-11-12,2026-11-12,,open,Add,4231.0,4336.9,2.5,1.2,1.3,ok
-Kranthi,Deepak Fertilisers,DEEPAKFERT.NS,2026-11-17,2026-11-17,,open,Add,1443.7,1446.9,0.2,0.9,-0.6,ok
+Kranthi,Data Patterns,DATAPATTNS.NS,2026-11-12,2026-11-12,,open,Add,4231.0,4295.2,1.5,3.4,-1.8,ok
+Kranthi,Deepak Fertilisers,DEEPAKFERT.NS,2026-11-17,2026-11-17,,open,Add,1443.7,1485.9,2.9,3.0,-0.1,ok
 Kranthi,Energy Infrastructure Trust,,2026-11-26,2026-11-26,,open,Buy,,,,,,no-price
-Kranthi,Eternal,ETERNAL.NS,2026-07-27,2026-07-27,,open,Add,295.85,363.0,22.7,6.7,16.0,ok
+Kranthi,Eternal,ETERNAL.NS,2026-07-27,2026-07-27,,open,Add,295.85,381.8,29.1,9.0,20.1,ok
 Kranthi,Fineotex Chemicals,,2026-07-24,2026-07-24,,open,Add,,,,,,no-price
-Kranthi,Force Motors,FORCEMOT.NS,2026-11-12,2026-11-12,,open,Add,19836.0,20179.0,1.7,1.2,0.5,ok
-Kranthi,Garden Reach Shipbuilders & Engineers,GRSE.NS,2026-09-25,2026-11-25,,open,Buy,2319.0,2144.0,-7.5,10.7,-18.2,ok
-Kranthi,GE Vernova,GVT&D.NS,2026-07-01,2026-10-09,,open,Add/Buy,4883.61,4263.0,-12.7,6.7,-19.4,ok
-Kranthi,GNG Electronics,EBGNG.NS,2026-11-09,2026-11-09,,open,Add,551.2,521.35,-5.4,2.2,-7.7,ok
-Kranthi,Godavari Biorefineries,GODAVARIB.NS,2026-07-21,2026-09-21,,open,Accumulate/Buy,280.15,202.41,-27.7,5.9,-33.6,ok
-Kranthi,Godfrey Phillips,GODFRYPHLP.NS,2026-07-01,2026-07-01,,open,Accumulate,2116.77,1797.0,-15.1,6.7,-21.8,ok
-Kranthi,GRM Overseas,GRMOVER.NS,2026-06-05,2026-06-05,,open,Accumulate,152.18,76.72,-49.6,9.6,-59.2,ok
-Kranthi,Groww,GROWW.NS,2026-08-10,2026-08-10,,open,Buy,193.34,222.41,15.0,4.2,10.9,ok
-Kranthi,HCL Technologies,HCLTECH.NS,2026-07-14,2026-07-14,,open,Accumulate,1144.72,1424.1,24.4,6.5,17.9,ok
-Kranthi,HDFC,HDFCBANK.NS,2026-06-19,2026-09-25,,open,Accumulate/Add/Buy,779.8,857.25,9.9,6.6,3.3,ok
-Kranthi,HEG Advanced Materials,HEGAM.NS,2026-11-27,2026-11-27,,open,Add,,,,,,no-data
-Kranthi,Heritage Foods,HERITGFOOD.NS,2026-07-17,2026-07-17,,open,Add,331.3,370.3,11.8,5.2,6.5,ok
-Kranthi,Hero MotoCorp,HEROMOTOCO.NS,2025-12-12,2026-08-10,,open,Add/Buy,5761.31,5701.0,-1.0,-1.7,0.6,ok
-Kranthi,HFCL,HFCL.NS,2026-07-27,2026-11-23,,open,Accumulate/Add,192.36,172.48,-10.3,6.7,-17.0,ok
+Kranthi,Force Motors,FORCEMOT.NS,2026-11-12,2026-11-12,,open,Add,19836.0,21137.0,6.6,3.4,3.2,ok
+Kranthi,Garden Reach Shipbuilders & Engineers,GRSE.NS,2026-09-25,2026-11-25,,open,Buy,2319.0,2192.1,-5.5,13.0,-18.5,ok
+Kranthi,GE Vernova,GVT&D.NS,2026-07-01,2026-10-09,,open,Add/Buy,4883.61,4431.0,-9.3,8.9,-18.2,ok
+Kranthi,GNG Electronics,EBGNG.NS,2026-11-09,2026-11-09,,open,Add,551.2,531.4,-3.6,4.4,-8.0,ok
+Kranthi,Godavari Biorefineries,GODAVARIB.NS,2026-07-21,2026-09-21,,open,Accumulate/Buy,280.15,201.59,-28.0,8.1,-36.2,ok
+Kranthi,Godfrey Phillips,GODFRYPHLP.NS,2026-07-01,2026-07-01,,open,Accumulate,2116.77,1930.0,-8.8,8.9,-17.8,ok
+Kranthi,GRM Overseas,GRMOVER.NS,2026-06-05,2026-06-05,,open,Accumulate,152.18,75.58,-50.3,11.9,-62.2,ok
+Kranthi,Groww,GROWW.NS,2026-08-10,2026-08-10,,open,Buy,193.34,224.44,16.1,6.4,9.7,ok
+Kranthi,HCL Technologies,HCLTECH.NS,2026-07-14,2026-07-14,,open,Accumulate,1144.72,1434.8,25.3,8.7,16.6,ok
+Kranthi,HDFC,HDFCBANK.NS,2026-06-19,2026-09-25,,open,Accumulate/Add/Buy,779.8,874.3,12.1,8.9,3.2,ok
+Kranthi,HEG Advanced Materials,HEGAM.NS,2026-11-27,2026-11-27,,open,Add,285.79,277.37,-2.9,2.1,-5.1,ok
+Kranthi,Heritage Foods,HERITGFOOD.NS,2026-07-17,2026-07-17,,open,Add,331.3,366.9,10.7,7.5,3.3,ok
+Kranthi,Hero MotoCorp,HEROMOTOCO.NS,2025-12-12,2026-08-10,,open,Add/Buy,5761.31,5732.0,-0.5,0.4,-0.9,ok
+Kranthi,HFCL,HFCL.NS,2026-07-27,2026-11-23,,open,Accumulate/Add,192.36,180.74,-6.0,9.0,-15.0,ok
 Kranthi,Hindustan Copper,HINDCOPPER.NS,2025-12-12,2025-12-12,2025-12-29,closed,Add/Buy,380.25,484.83,27.5,-0.4,27.9,ok
-Kranthi,Hindustan Unilever,HINDUNILVR.NS,2026-11-17,2026-11-17,,open,Buy,2009.9,2117.2,5.3,0.9,4.5,ok
-Kranthi,Hitachi Energy (Power India),POWERINDIA.NS,2026-07-02,2026-10-09,,open,Add/Buy,33766.94,31120.0,-7.8,5.9,-13.8,ok
-Kranthi,ICICI Bank,ICICIBANK.NS,2026-08-18,2026-08-18,,open,Buy,1412.0,1593.4,12.8,6.0,6.8,ok
-Kranthi,ICICI Prudential AMC (IPO),ICICIAMC.NS,2025-12-15,2025-12-15,,open,Buy,2534.68,2975.0,17.4,-1.4,18.8,ok
-Kranthi,IGIL,IGIL.NS,2026-04-10,2026-04-10,,open,Add,337.5,429.65,27.3,6.5,20.8,ok
-Kranthi,Indo Farm Equipment,INDOFARM.NS,2026-06-09,2026-11-09,,open,Add,132.32,119.0,-10.1,10.2,-20.2,ok
-Kranthi,Info Edge,NAUKRI.NS,2025-12-29,2025-12-29,,open,Buy,1349.01,1203.8,-10.8,-1.3,-9.5,ok
-Kranthi,Infosys,INFY.NS,2026-07-24,2026-07-27,,open,Accumulate/Buy,1017.59,1151.3,13.1,7.7,5.4,ok
-Kranthi,Inox India,INOXINDIA.NS,2026-04-02,2026-11-27,,open,Accumulate/Add,1240.81,2139.3,72.4,12.7,59.7,ok
-Kranthi,ITC Hotels,ITCHOTELS.NS,2025-12-15,2025-12-15,,open,Accumulate,189.52,184.66,-2.6,-1.6,-0.9,ok
+Kranthi,Hindustan Unilever,HINDUNILVR.NS,2026-11-17,2026-11-17,,open,Buy,2009.9,2146.7,6.8,3.0,3.8,ok
+Kranthi,Hitachi Energy (Power India),POWERINDIA.NS,2026-07-02,2026-10-09,,open,Add/Buy,33766.94,32035.0,-5.1,8.2,-13.3,ok
+Kranthi,ICICI Bank,ICICIBANK.NS,2026-08-18,2026-08-18,,open,Buy,1412.0,1685.1,19.3,8.3,11.1,ok
+Kranthi,ICICI Prudential AMC (IPO),ICICIAMC.NS,2025-12-15,2025-12-15,,open,Buy,2534.68,2925.2,15.4,0.7,14.7,ok
+Kranthi,IGIL,IGIL.NS,2026-04-10,2026-04-10,,open,Add,337.5,470.9,39.5,8.7,30.8,ok
+Kranthi,Indo Farm Equipment,INDOFARM.NS,2026-06-09,2026-11-09,,open,Add,132.32,119.21,-9.9,12.5,-22.4,ok
+Kranthi,Info Edge,NAUKRI.NS,2025-12-29,2025-12-29,,open,Buy,1349.01,1211.1,-10.2,0.8,-11.0,ok
+Kranthi,Infosys,INFY.NS,2026-07-24,2026-07-27,,open,Accumulate/Buy,1017.59,1184.4,16.4,10.0,6.4,ok
+Kranthi,Inox India,INOXINDIA.NS,2026-04-02,2026-11-27,,open,Accumulate/Add,1240.81,2217.6,78.7,15.1,63.6,ok
+Kranthi,ITC Hotels,ITCHOTELS.NS,2025-12-15,2025-12-15,,open,Accumulate,189.52,196.23,3.5,0.5,3.1,ok
 Kranthi,IT stocks,,2026-10-26,2026-10-26,,open,Add,,,,,,no-price
 Kranthi,Jai Bharat Maruti,,2026-07-14,2026-07-14,,open,Buy,,,,,,no-price
-Kranthi,JBM Auto,JBMA.NS,2025-12-15,2025-12-15,,open,Accumulate,575.3,472.3,-17.9,-1.6,-16.3,ok
-Kranthi,Jio Finance,JIOFIN.NS,2026-04-02,2026-10-26,,open,Accumulate/Add,228.94,222.6,-2.8,12.7,-15.5,ok
-Kranthi,Jio Platforms,JPL.NS,2026-10-15,2026-11-25,,open,Buy,1417.5,1371.4,-3.3,12.8,-16.1,ok
+Kranthi,JBM Auto,JBMA.NS,2025-12-15,2025-12-15,,open,Accumulate,575.3,468.4,-18.6,0.5,-19.1,ok
+Kranthi,Jio Finance,JIOFIN.NS,2026-04-02,2026-10-26,,open,Accumulate/Add,228.94,224.55,-1.9,15.1,-17.1,ok
+Kranthi,Jio Platforms,JPL.NS,2026-10-15,2026-11-25,,open,Buy,1417.5,1407.0,-0.7,15.2,-15.9,ok
 Kranthi,JK Enterprises,,2026-07-01,2026-07-01,,open,Add,,,,,,no-price
-Kranthi,Jyoti CNC,JYOTICNC.NS,2026-06-25,2026-06-25,,open,Accumulate,761.45,1058.65,39.0,6.4,32.6,ok
-Kranthi,Kalyan Jewellers,KALYANKJIL.NS,2026-11-12,2026-11-12,,open,Add,710.9,659.5,-7.2,1.2,-8.4,ok
-Kranthi,Karur Vysya Bank,KARURVYSYA.NS,2026-07-22,2026-11-12,,open,Add,336.53,371.1,10.3,6.7,3.6,ok
-Kranthi,KEC International,KEC.NS,2026-07-20,2026-07-20,,open,Add,482.13,292.45,-39.3,5.6,-45.0,ok
-Kranthi,Kotak Mahindra Bank,KOTAKBANK.NS,2026-04-07,2026-07-13,,open,Accumulate/Buy,362.32,500.0,38.0,10.7,27.3,ok
-Kranthi,KPIT Technologies,KPITTECH.NS,2026-09-25,2026-09-25,,open,Buy,519.4,520.0,0.1,10.7,-10.5,ok
-Kranthi,Krishna Institute of Medical Sciences (KIMS),KIMS.NS,2026-08-13,2026-08-13,,open,Buy,807.55,785.5,-2.7,5.0,-7.7,ok
-Kranthi,KRN Heat Exchanger and Refrigeration,KRN.NS,2026-11-12,2026-11-12,,open,Add,1040.0,979.3,-5.8,1.2,-7.1,ok
-Kranthi,Lalithaa Jewellery,LALITHAA.NS,2026-08-25,2026-08-25,,open,Add,249.87,296.25,18.6,5.2,13.3,ok
-Kranthi,Laurus Labs,LAURUSLABS.NS,2025-12-15,2026-09-08,,open,Accumulate/Add,1003.47,2504.4,149.6,-1.6,151.2,ok
-Kranthi,Lemon Tree Hotels,LEMONTREE.NS,2026-08-21,2026-08-21,,open,Add,108.33,123.56,14.1,5.6,8.5,ok
-Kranthi,LG Electronics,LGEINDIA.NS,2026-07-02,2026-08-27,,open,Accumulate/Add,1567.9,1770.9,12.9,5.9,7.0,ok
-Kranthi,LIC,LICI.NS,2026-11-12,2026-11-12,,open,Add,404.0,405.4,0.3,1.2,-0.9,ok
-Kranthi,L&T,LT.NS,2026-04-02,2026-04-02,,open,Add,3578.15,4108.5,14.8,12.7,2.1,ok
-Kranthi,LT Foods,LTFOODS.NS,2026-07-02,2026-07-02,,open,Accumulate,378.75,421.15,11.2,5.9,5.3,ok
+Kranthi,Jyoti CNC,JYOTICNC.NS,2026-06-25,2026-06-25,,open,Accumulate,761.45,1092.6,43.5,8.7,34.8,ok
+Kranthi,Kalyan Jewellers,KALYANKJIL.NS,2026-11-12,2026-11-12,,open,Add,710.9,660.65,-7.1,3.4,-10.4,ok
+Kranthi,Karur Vysya Bank,KARURVYSYA.NS,2026-07-22,2026-11-12,,open,Add,336.53,351.5,4.4,9.0,-4.5,ok
+Kranthi,KEC International,KEC.NS,2026-07-20,2026-07-20,,open,Add,482.13,295.6,-38.7,7.9,-46.6,ok
+Kranthi,Kotak Mahindra Bank,KOTAKBANK.NS,2026-04-07,2026-07-13,,open,Accumulate/Buy,362.32,511.55,41.2,13.1,28.1,ok
+Kranthi,KPIT Technologies,KPITTECH.NS,2026-09-25,2026-09-25,,open,Buy,519.4,529.85,2.0,13.0,-11.0,ok
+Kranthi,Krishna Institute of Medical Sciences (KIMS),KIMS.NS,2026-08-13,2026-08-13,,open,Buy,807.55,779.5,-3.5,7.2,-10.7,ok
+Kranthi,KRN Heat Exchanger and Refrigeration,KRN.NS,2026-11-12,2026-11-12,,open,Add,1040.0,971.0,-6.6,3.4,-10.0,ok
+Kranthi,Lalithaa Jewellery,LALITHAA.NS,2026-08-25,2026-08-25,,open,Add,249.87,305.25,22.2,7.5,14.7,ok
+Kranthi,Laurus Labs,LAURUSLABS.NS,2025-12-15,2026-09-08,,open,Accumulate/Add,1003.47,2573.7,156.5,0.5,156.0,ok
+Kranthi,Lemon Tree Hotels,LEMONTREE.NS,2026-08-21,2026-08-21,,open,Add,108.33,125.44,15.8,7.8,8.0,ok
+Kranthi,LG Electronics,LGEINDIA.NS,2026-07-02,2026-08-27,,open,Accumulate/Add,1567.9,1760.5,12.3,8.2,4.1,ok
+Kranthi,LIC,LICI.NS,2026-11-12,2026-11-12,,open,Add,404.0,410.0,1.5,3.4,-1.9,ok
+Kranthi,L&T,LT.NS,2026-04-02,2026-04-02,,open,Add,3578.15,4200.0,17.4,15.1,2.2,ok
+Kranthi,LT Foods,LTFOODS.NS,2026-07-02,2026-07-02,,open,Accumulate,378.75,407.3,7.5,8.2,-0.6,ok
 Kranthi,LTIMindtree,,2026-06-02,2026-06-02,,open,Buy,,,,,,no-price
 Kranthi,LTIM (LTIMindtree),,2026-08-10,2026-08-10,,open,Add,,,,,,no-price
-Kranthi,Mahindra & Mahindra (M&M),M&M.NS,2026-05-29,2026-05-29,,open,Add,3013.95,3450.0,14.5,8.7,5.7,ok
-Kranthi,Manorama Industries,MANORAMA.NS,2026-07-20,2026-07-20,,open,Add,1600.49,1864.0,16.5,5.6,10.8,ok
-Kranthi,Max Healthcare,MAXHEALTH.NS,2026-11-17,2026-11-17,,open,Add,1030.9,1071.3,3.9,0.9,3.1,ok
-Kranthi,Mazagon Dock,MAZDOCK.NS,2026-03-25,2026-09-25,,open,Add/Buy,2245.35,1890.0,-15.8,9.9,-25.7,ok
-Kranthi,Mphasis,MPHASIS.NS,2026-06-02,2026-06-02,,open,Buy,2325.36,2441.2,5.0,9.0,-4.1,ok
-Kranthi,MTAR Technologies,MTARTECH.NS,2026-05-19,2026-05-19,,open,Accumulate,6810.0,5800.5,-14.8,8.4,-23.2,ok
-Kranthi,Narayana Hrudayalaya,NH.NS,2026-07-24,2026-07-24,,open,Add,1961.5,1962.2,0.0,7.7,-7.7,ok
-Kranthi,Natco Pharma,NATCOPHARM.NS,2025-12-15,2025-12-15,,open,Accumulate,900.79,799.75,-11.2,-1.6,-9.6,ok
-Kranthi,Navin Fluorine,NAVINFLUOR.NS,2026-11-12,2026-11-12,,open,Add,9969.0,10456.5,4.9,1.2,3.7,ok
-Kranthi,NCC,NCC.NS,2026-11-25,2026-11-25,,open,Accumulate,129.17,130.0,0.6,-0.8,1.5,ok
-Kranthi,Netweb Technologies,NETWEB.NS,2026-05-19,2026-11-26,,open,Accumulate/Add,3744.07,4131.6,10.4,8.4,1.9,ok
+Kranthi,Mahindra & Mahindra (M&M),M&M.NS,2026-05-29,2026-05-29,,open,Add,3013.95,3500.0,16.1,11.1,5.1,ok
+Kranthi,Manorama Industries,MANORAMA.NS,2026-07-20,2026-07-20,,open,Add,1600.49,1884.8,17.8,7.9,9.9,ok
+Kranthi,Max Healthcare,MAXHEALTH.NS,2026-11-17,2026-11-17,,open,Add,1030.9,1060.5,2.9,3.0,-0.1,ok
+Kranthi,Mazagon Dock,MAZDOCK.NS,2026-03-25,2026-09-25,,open,Add/Buy,2245.35,1930.0,-14.0,12.2,-26.2,ok
+Kranthi,Mphasis,MPHASIS.NS,2026-06-02,2026-06-02,,open,Buy,2325.36,2444.2,5.1,11.4,-6.2,ok
+Kranthi,MTAR Technologies,MTARTECH.NS,2026-05-19,2026-05-19,,open,Accumulate,6810.0,5873.0,-13.8,10.7,-24.5,ok
+Kranthi,Narayana Hrudayalaya,NH.NS,2026-07-24,2026-07-24,,open,Add,1961.5,1998.0,1.9,10.0,-8.2,ok
+Kranthi,Natco Pharma,NATCOPHARM.NS,2025-12-15,2025-12-15,,open,Accumulate,900.79,805.35,-10.6,0.5,-11.1,ok
+Kranthi,Navin Fluorine,NAVINFLUOR.NS,2026-11-12,2026-11-12,,open,Add,9969.0,10390.5,4.2,3.4,0.9,ok
+Kranthi,NCC,NCC.NS,2026-11-25,2026-11-25,,open,Accumulate,129.17,128.45,-0.6,1.3,-1.8,ok
+Kranthi,Netweb Technologies,NETWEB.NS,2026-05-19,2026-11-26,,open,Accumulate/Add,3744.07,4227.7,12.9,10.7,2.2,ok
 Kranthi,NSE,,2026-09-22,2026-09-22,,open,Buy,,,,,,no-price
-Kranthi,NTPC,NTPC.NS,2026-06-17,2026-06-17,,open,Buy,348.42,319.75,-8.2,6.3,-14.5,ok
+Kranthi,NTPC,NTPC.NS,2026-06-17,2026-06-17,,open,Buy,348.42,335.35,-3.8,8.6,-12.3,ok
 Kranthi,OFIL,,2026-09-11,2026-09-11,,open,Buy,,,,,,no-price
-Kranthi,Olectra Greentech,OLECTRA.NS,2026-06-02,2026-06-02,,open,Add,1284.55,1019.6,-20.6,9.0,-29.7,ok
-Kranthi,ONGC,ONGC.NS,2026-11-12,2026-11-12,,open,Add,224.5,224.31,-0.1,1.2,-1.3,ok
+Kranthi,Olectra Greentech,OLECTRA.NS,2026-06-02,2026-06-02,,open,Add,1284.55,984.65,-23.3,11.4,-34.7,ok
+Kranthi,ONGC,ONGC.NS,2026-11-12,2026-11-12,,open,Add,224.5,223.4,-0.5,3.4,-3.9,ok
 Kranthi,Paytm,,2026-11-20,2026-11-20,,open,Add,,,,,,no-price
 Kranthi,Penar Industries,,2025-12-15,2025-12-15,,open,Add,,,,,,no-price
-Kranthi,Persistent Systems,PERSISTENT.NS,2026-06-02,2026-06-02,,open,Buy,5451.57,6320.0,15.9,9.0,6.9,ok
+Kranthi,Persistent Systems,PERSISTENT.NS,2026-06-02,2026-06-02,,open,Buy,5451.57,6441.5,18.2,11.4,6.8,ok
 Kranthi,Pharma sector,,2026-09-08,2026-09-08,,open,Accumulate,,,,,,no-price
-Kranthi,Piramal Pharma,PPLPHARMA.NS,2026-08-21,2026-08-21,,open,Buy,213.67,231.0,8.1,5.6,2.5,ok
-Kranthi,Power Finance Corporation,PFC.NS,2025-12-15,2025-12-15,,open,Add,324.5,327.8,1.0,-1.6,2.6,ok
-Kranthi,Quality Power,QPOWER.NS,2026-09-08,2026-10-09,,open,Add/Buy,1518.68,1496.8,-1.4,8.3,-9.8,ok
-Kranthi,Radico Khaitan,RADICO.NS,2026-08-10,2026-08-10,,open,Add,4550.0,4646.6,2.1,4.2,-2.0,ok
-Kranthi,Raghav Productivity Enhancers,RPEL.NS,2026-01-07,2026-01-07,,open,Add,937.41,1903.7,103.1,-2.0,105.1,ok
-Kranthi,RateGain,RATEGAIN.NS,2026-06-02,2026-06-02,,open,Add,774.8,681.7,-12.0,9.0,-21.1,ok
-Kranthi,Raymond,RAYMONDREL.NS,2026-07-15,2026-09-28,,open,Add,713.65,651.6,-8.7,6.3,-15.0,ok
-Kranthi,Reliance Industries,RELIANCE.NS,2026-07-03,2026-07-27,,open,Accumulate,1304.0,1382.6,6.0,5.5,0.5,ok
-Kranthi,Rossell Techsys,ROSSTECH.NS,2026-07-20,2026-07-20,,open,Add,978.38,1468.8,50.1,5.6,44.5,ok
-Kranthi,Rubicon Research,RUBICON.NS,2026-11-18,2026-11-27,,open,Add,1658.3,1869.3,12.7,1.5,11.2,ok
+Kranthi,Piramal Pharma,PPLPHARMA.NS,2026-08-21,2026-08-21,,open,Buy,213.67,239.93,12.3,7.8,4.5,ok
+Kranthi,Power Finance Corporation,PFC.NS,2025-12-15,2025-12-15,,open,Add,324.5,339.35,4.6,0.5,4.1,ok
+Kranthi,Quality Power,QPOWER.NS,2026-09-08,2026-10-09,,open,Add/Buy,1518.68,1581.6,4.1,10.6,-6.5,ok
+Kranthi,Radico Khaitan,RADICO.NS,2026-08-10,2026-08-10,,open,Add,4550.0,4808.6,5.7,6.4,-0.7,ok
+Kranthi,Raghav Productivity Enhancers,RPEL.NS,2026-01-07,2026-01-07,,open,Add,937.41,2005.7,114.0,0.0,113.9,ok
+Kranthi,RateGain,RATEGAIN.NS,2026-06-02,2026-06-02,,open,Add,774.8,662.1,-14.5,11.4,-25.9,ok
+Kranthi,Raymond,RAYMONDREL.NS,2026-07-15,2026-09-28,,open,Add,713.65,656.4,-8.0,8.6,-16.6,ok
+Kranthi,Reliance Industries,RELIANCE.NS,2026-07-03,2026-07-27,,open,Accumulate,1304.0,1383.4,6.1,7.7,-1.7,ok
+Kranthi,Rossell Techsys,ROSSTECH.NS,2026-07-20,2026-07-20,,open,Add,978.38,1518.2,55.2,7.9,47.3,ok
+Kranthi,Rubicon Research,RUBICON.NS,2026-11-18,2026-11-27,,open,Add,1658.3,1866.7,12.6,3.7,8.9,ok
 Kranthi,Sai Life Sciences,SAILIFE.NS,2026-07-20,2026-09-08,2026-11-17,closed,Add/Buy,1297.0,1751.5,35.0,4.7,30.3,ok
-Kranthi,Sai Parenterals,SAIPARENT.NS,2026-05-29,2026-11-25,,open,Add/Buy,485.9,468.85,-3.5,8.7,-12.3,ok
-Kranthi,SBI,SBIN.NS,2026-04-07,2026-08-18,,open,Accumulate/Buy,1012.16,1123.9,11.0,10.7,0.3,ok
+Kranthi,Sai Parenterals,SAIPARENT.NS,2026-05-29,2026-11-25,,open,Add/Buy,485.9,471.45,-3.0,11.1,-14.0,ok
+Kranthi,SBI,SBIN.NS,2026-04-07,2026-08-18,,open,Accumulate/Buy,1012.16,1164.5,15.1,13.1,2.0,ok
 Kranthi,SBI Funds Management,,2026-07-21,2026-07-21,,open,Buy,,,,,,no-price
-Kranthi,Schneider Electric,SCHNEIDER.NS,2026-07-22,2026-07-22,,open,Add,1342.3,1032.0,-23.1,6.7,-29.8,ok
+Kranthi,Schneider Electric,SCHNEIDER.NS,2026-07-22,2026-07-22,,open,Add,1342.3,1088.4,-18.9,9.0,-27.9,ok
 Kranthi,SCTL [as heard],,2026-07-27,2026-07-27,,open,Buy,,,,,,no-price
 Kranthi,Sem India,,2026-07-01,2026-07-01,,open,Add,,,,,,no-price
-Kranthi,Shilpa Medicare,SHILPAMED.NS,2026-10-22,2026-10-22,,open,Add,860.8,846.25,-1.7,12.9,-14.6,ok
-Kranthi,Shriram Finance,SHRIRAMFIN.NS,2026-07-27,2026-07-27,,open,Add,1030.09,923.5,-10.3,6.7,-17.1,ok
-Kranthi,Siemens,SIEMENS.NS,2026-10-09,2026-10-09,,open,Buy,3595.0,3595.0,0.0,13.7,-13.7,ok
-Kranthi,Siemens Energy,ENRIN.NS,2026-06-02,2026-06-02,,open,Add,3623.3,3102.0,-14.4,9.0,-23.4,ok
-Kranthi,SKF India,SKFINDIA.NS,2026-08-21,2026-08-21,,open,Add,1596.5,1443.5,-9.6,5.6,-15.2,ok
-Kranthi,Sona BLW Precision Forgings,SONACOMS.NS,2026-09-08,2026-11-05,,open,Add/Buy,804.0,879.0,9.3,8.3,1.0,ok
-Kranthi,Sonata Software,SONATSOFTW.NS,2025-12-29,2025-12-29,,open,Add,347.52,233.84,-32.7,-1.3,-31.4,ok
-Kranthi,South Indian Bank,SOUTHBANK.NS,2026-07-22,2026-11-25,,open,Add,47.53,58.12,22.3,6.7,15.6,ok
-Kranthi,Sterlite Technologies,STLTECH.NS,2026-11-23,2026-11-23,,open,Accumulate,590.8,618.8,4.7,1.0,3.7,ok
-Kranthi,STL Networks,STLNETWORK.NS,2026-11-23,2026-11-23,,open,Add,38.94,42.62,9.5,1.0,8.4,ok
-Kranthi,Syrma SGS Technology,SYRMA.NS,2026-11-04,2026-11-26,,open,Add,1512.6,1502.0,-0.7,6.9,-7.6,ok
-Kranthi,Tata Elxsi,TATAELXSI.NS,2026-11-25,2026-11-25,,open,Add,3819.4,3877.3,1.5,-0.8,2.3,ok
-Kranthi,TCS,TCS.NS,2026-04-10,2026-04-10,,open,Add,2463.85,2572.5,4.4,6.5,-2.1,ok
-Kranthi,TD Power Systems,TDPOWERSYS.NS,2026-07-01,2026-10-12,,open,Buy,595.44,617.65,3.7,6.7,-2.9,ok
-Kranthi,Tejas Networks,TEJASNET.NS,2026-06-17,2026-06-17,,open,Buy,602.0,402.5,-33.1,6.3,-39.5,ok
-Kranthi,Tenneco,TENNIND.NS,2026-04-02,2026-07-02,,open,Accumulate/Add,531.45,449.7,-15.4,12.7,-28.1,ok
-Kranthi,Titan,TITAN.NS,2025-12-15,2026-08-05,,open,Accumulate/Add,3853.56,4675.3,21.3,-1.6,22.9,ok
-Kranthi,TTK Healthcare,TTKHLTCARE.NS,2026-09-21,2026-09-21,,open,Add,1073.3,1052.95,-1.9,9.4,-11.3,ok
-Kranthi,TVS Motors,TVSMOTOR.NS,2026-07-15,2026-09-09,,open,Add/Buy,3612.3,4526.5,25.3,6.3,19.0,ok
-Kranthi,Uno Minda,UNOMINDA.NS,2026-11-05,2026-11-05,,open,Buy,1335.0,1354.0,1.4,4.4,-2.9,ok
-Kranthi,Vedanta Power,VEDPOWER.NS,2026-07-14,2026-07-14,,open,Buy,40.04,34.05,-15.0,6.5,-21.4,ok
-Kranthi,Viyash Scientific,VIYASH.NS,2026-11-17,2026-11-23,,open,Add/Buy,237.4,228.37,-3.8,0.9,-4.7,ok
-Kranthi,Welspun Corp,WELCORP.NS,2026-07-27,2026-07-27,,open,Add,1599.8,2301.9,43.9,6.7,37.2,ok
-Kranthi,Wipro,WIPRO.NS,2026-08-10,2026-08-10,,open,Buy,185.5,192.1,3.6,4.2,-0.6,ok
+Kranthi,Shilpa Medicare,SHILPAMED.NS,2026-10-22,2026-10-22,,open,Add,860.8,890.85,3.5,15.3,-11.8,ok
+Kranthi,Shriram Finance,SHRIRAMFIN.NS,2026-07-27,2026-07-27,,open,Add,1030.09,939.4,-8.8,9.0,-17.8,ok
+Kranthi,Siemens,SIEMENS.NS,2026-10-09,2026-10-09,,open,Buy,3595.0,3730.0,3.8,16.1,-12.4,ok
+Kranthi,Siemens Energy,ENRIN.NS,2026-06-02,2026-06-02,,open,Add,3623.3,3332.1,-8.0,11.4,-19.4,ok
+Kranthi,SKF India,SKFINDIA.NS,2026-08-21,2026-08-21,,open,Add,1596.5,1424.9,-10.7,7.8,-18.6,ok
+Kranthi,Sona BLW Precision Forgings,SONACOMS.NS,2026-09-08,2026-11-05,,open,Add/Buy,804.0,918.9,14.3,10.6,3.6,ok
+Kranthi,Sonata Software,SONATSOFTW.NS,2025-12-29,2025-12-29,,open,Add,347.52,226.6,-34.8,0.8,-35.6,ok
+Kranthi,South Indian Bank,SOUTHBANK.NS,2026-07-22,2026-11-25,,open,Add,47.53,57.97,22.0,9.0,13.0,ok
+Kranthi,Sterlite Technologies,STLTECH.NS,2026-11-23,2026-11-23,,open,Accumulate,590.8,643.0,8.8,3.2,5.7,ok
+Kranthi,STL Networks,STLNETWORK.NS,2026-11-23,2026-11-23,,open,Add,38.94,41.29,6.0,3.2,2.9,ok
+Kranthi,Syrma SGS Technology,SYRMA.NS,2026-11-04,2026-11-26,,open,Add,1512.6,1610.9,6.5,9.1,-2.6,ok
+Kranthi,Tata Elxsi,TATAELXSI.NS,2026-11-25,2026-11-25,,open,Add,3819.4,3905.2,2.2,1.3,1.0,ok
+Kranthi,TCS,TCS.NS,2026-04-10,2026-04-10,,open,Add,2463.85,2600.2,5.5,8.7,-3.2,ok
+Kranthi,TD Power Systems,TDPOWERSYS.NS,2026-07-01,2026-10-12,,open,Buy,595.44,651.75,9.5,8.9,0.5,ok
+Kranthi,Tejas Networks,TEJASNET.NS,2026-06-17,2026-06-17,,open,Buy,602.0,400.8,-33.4,8.6,-42.0,ok
+Kranthi,Tenneco,TENNIND.NS,2026-04-02,2026-07-02,,open,Accumulate/Add,531.45,460.3,-13.4,15.1,-28.5,ok
+Kranthi,Titan,TITAN.NS,2025-12-15,2026-08-05,,open,Accumulate/Add,3853.56,4715.0,22.4,0.5,21.9,ok
+Kranthi,TTK Healthcare,TTKHLTCARE.NS,2026-09-21,2026-09-21,,open,Add,1073.3,1045.25,-2.6,11.7,-14.3,ok
+Kranthi,TVS Motors,TVSMOTOR.NS,2026-07-15,2026-09-09,,open,Add/Buy,3612.3,4613.9,27.7,8.6,19.1,ok
+Kranthi,Uno Minda,UNOMINDA.NS,2026-11-05,2026-11-05,,open,Buy,1335.0,1392.2,4.3,6.6,-2.3,ok
+Kranthi,Vedanta Power,VEDPOWER.NS,2026-07-14,2026-07-14,,open,Buy,40.04,33.95,-15.2,8.7,-23.9,ok
+Kranthi,Viyash Scientific,VIYASH.NS,2026-11-17,2026-11-23,,open,Add/Buy,237.4,229.15,-3.5,3.0,-6.5,ok
+Kranthi,Welspun Corp,WELCORP.NS,2026-07-27,2026-07-27,,open,Add,1599.8,2319.8,45.0,9.0,36.0,ok
+Kranthi,Wipro,WIPRO.NS,2026-08-10,2026-08-10,,open,Buy,185.5,193.56,4.3,6.4,-2.0,ok
 Kranthi,Yash Highvoltage,,2026-10-09,2026-10-09,,open,Buy,,,,,,no-price

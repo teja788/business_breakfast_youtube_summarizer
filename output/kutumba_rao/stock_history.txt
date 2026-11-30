@@ -5,7 +5,7 @@ Each stock (alphabetical) lists his full comment for every date he
 discussed it. Action = his stance that day; level = as stated then,
 not a live quote.
 
-847 stocks.
+854 stocks.
 
 24,000 Put Option (Nifty)
 ------------------------------------------------------------------------------
@@ -78,6 +78,10 @@ Acutaas Chemicals
   2026-09-03  [Hold]  (level: caller cost 3460)
       Kutumba Rao reaffirmed the company after management interviews around
       inauguration of its Korean plant.
+
+  2026-11-30  [Buy]  (level: on declines)
+      Kutumba Rao said the previously discussed chemical stock was performing
+      well but should be accumulated only after a pullback.
 
 
 Adani Energy Solutions
@@ -195,6 +199,13 @@ Aditya Birla Fashion & Retail (ABFRL)
       automatically jump up. A Kumar Mangalam Birla group company on a weak
       wicket post-demerger, but recovery at some point along with economic
       growth could come.
+
+
+Aditya Birla Fashion and Retail
+------------------------------------------------------------------------------
+  2026-11-30  [Hold]  (level: near half of the Rs 70-Rs 75 post-demerger area)
+      The company continued to report losses and the preferred exit was near
+      the start of the demerger rather than after the subsequent fall.
 
 
 Aditya Birla Fashion and Retail (ABFRL)
@@ -459,6 +470,14 @@ Amber Enterprises
       It is a Rs 10 paid-up share, so a stock split is possible.
 
 
+Ambuja Cement
+------------------------------------------------------------------------------
+  2026-11-30  [Hold]  (level: caller down 40%)
+      Kutumba Rao expected cement-company margins to improve and saw possible
+      pricing power as capacity consolidates between the Aditya Birla and
+      Adani groups.
+
+
 Ambuja Cements
 ------------------------------------------------------------------------------
   2026-04-28  [Buy]
@@ -552,6 +571,13 @@ Apcotex Industries
       doubled, top line grew in the June quarter. On declines, definitely buy.
       Start accumulating closer to around 600. Makes synthetic latex,
       synthetic rubber, construction chemicals; good brand name.
+
+
+APL Apollo Tubes
+------------------------------------------------------------------------------
+  2026-11-30  [Hold]  (level: around Rs 1,550-Rs 1,570)
+      The stock had fallen from above Rs 2,000 after the Tata Steel deal,
+      which was reportedly under review.
 
 
 Apollo Hospitals
@@ -1383,6 +1409,10 @@ BLS International
   2026-06-17  [Hold]
       HOLD. Long-term hold.
 
+  2026-11-30  [Sell]  (level: Rs 260-Rs 280 on a rally)
+      Tighter global immigration policies and weak September-quarter margins
+      could pressure the immigration-services business.
+
 
 Blue Cloud Softech
 ------------------------------------------------------------------------------
@@ -1445,6 +1475,11 @@ Bondada Engineering
       prior interview with promoter Raghvendra showing a huge order book, and
       noted solar EPC companies are picking up again. The viewer entered high
       (~Rs 100 above the current price), so patience is needed.
+
+  2026-11-30  [Hold]  (level: possible Rs 340-Rs 350)
+      Recent management commentary was positive, and the stock had already
+      rallied from Rs 230-Rs 240 toward Rs 280 with potential to surprise
+      further.
 
 
 Borosil Renewables
@@ -1972,6 +2007,13 @@ Chennai Petroleum
       ~750 then back above 1,100). Parent-controlled with fixed margins so the
       valuation holds, but if you ask me IOC, BPCL or HPCL would be better
       bets in the future.
+
+
+Clean Science and Technology
+------------------------------------------------------------------------------
+  2026-11-30  [Sell]  (level: on a rally from near Rs 2,700)
+      The latest result disappointed, the stock fell below Rs 3,000 and
+      continued to weaken while many bulls appeared trapped.
 
 
 CMPDI
@@ -2820,6 +2862,14 @@ Finolex Cables
       months rather than holding blindly for years.
 
 
+Finolex Industries
+------------------------------------------------------------------------------
+  2026-11-30  [Sell]  (level: Rs 150-Rs 160)
+      The company and valuation remained decent, but Kutumba Rao described it
+      as only a slow gainer with limited wealth-creation potential from
+      current levels.
+
+
 Finotex Chemicals
 ------------------------------------------------------------------------------
   2026-05-19  [Buy on dips]  (level: ~30 (after correction))
@@ -3140,6 +3190,11 @@ Gold
   2026-10-26  [Buy]  (level: near $4,000 per ounce with stop-loss near $3,900)
       Kutumba Rao preferred waiting for US mid-term clarity but allowed a
       support-based speculative purchase with a strict stop-loss.
+
+  2026-11-30  [Watch]  (level: support near $3,500 per ounce)
+      A sustained break below $3,500 could expose $3,000, while one more month
+      of support confirmation would make an investment entry safer even at a
+      price $100 higher.
 
 
 Gold & Silver (incl. ETFs)
@@ -3506,6 +3561,10 @@ HDFC Bank
   2026-10-22  [Buy]
       Kutumba Rao answered Buy in the rapid-fire viewer segment.
 
+  2026-11-30  [Hold]  (level: average Rs 860)
+      The stock formed a base below Rs 700, reached about Rs 875 and could
+      cross Rs 1,000 while valuation remained near 16 P/E.
+
 
 HDFC Gold ETF FoF / HDFC Silver ETF FoF
 ------------------------------------------------------------------------------
@@ -3832,6 +3891,10 @@ Hindware Home Innovation
       Kutumba Rao said the last quarter improved from loss to profit but
       continuation of profitability was still uncertain.
 
+  2026-11-30  [Hold]  (level: near Rs 150)
+      The stock had been a non-performer, declining from around Rs 260 through
+      lower tops and lower bottoms over six to seven months.
+
 
 Hitachi (Hitachi Energy)
 ------------------------------------------------------------------------------
@@ -3880,6 +3943,11 @@ Hitachi Energy India
   2026-10-26  [Accumulate]  (level: on the current decline)
       Kutumba Rao grouped Hitachi Energy with GE Vernova as a strong energy-
       sector multinational that could do much better.
+
+  2026-11-30  [Watch]  (level: prefer closer to or below Rs 30,000)
+      The stock was near Rs 31,500-Rs 32,000 after correcting from about Rs
+      38,800, while the latest result and six-month performance were broadly
+      flat.
 
 
 Hitech Pipes
@@ -5082,6 +5150,10 @@ Kanohar Electricals
       It is a relatively new listing in a strong segment and announced a good
       result in the latest quarter.
 
+  2026-11-30  [Buy]  (level: Rs 850-Rs 900)
+      The newly listed company reported nearly doubled quarter-on-quarter
+      profit and roughly 60% turnover growth in its first post-listing result.
+
 
 Karur Vysya Bank
 ------------------------------------------------------------------------------
@@ -5141,6 +5213,14 @@ KCP Sugar
       Sugar companies are not performing and results aren't coming as
       expected. With a weak monsoon the crushing season is likely to be poor
       too. As of now it is avoidable - exit in rallies.
+
+
+KEC International
+------------------------------------------------------------------------------
+  2026-11-30  [Hold]  (level: average Rs 812; near Rs 290)
+      Despite high raw-material costs, results were decent, valuation near 18
+      P/E looked attractive, and a technical recovery toward Rs 380-Rs 400 was
+      possible.
 
 
 Kennametal
@@ -7641,6 +7721,13 @@ Polycab
       (branches).
 
 
+Polycab India
+------------------------------------------------------------------------------
+  2026-11-30  [Watch]  (level: strength only above Rs 8,200-Rs 8,300)
+      Rising competition in wires reduced the likelihood of its former high
+      P/E multiples returning; otherwise the stock could remain range-bound.
+
+
 Pondy Oxides & Chemicals (POCL)
 ------------------------------------------------------------------------------
   2026-07-28  [Hold]  (level: caller holding at 510; no fresh buying at these levels)
@@ -8859,6 +8946,10 @@ Siemens Energy India
       Kutumba Rao expected Siemens and similar AI-linked capital-equipment
       names to remain weak for some more time.
 
+  2026-11-30  [Accumulate]  (level: closer to Rs 3,000)
+      Kutumba Rao called it an extremely good MNC stock and saw no reason for
+      existing investors to worry.
+
 
 Sigachi Industries
 ------------------------------------------------------------------------------
@@ -8992,6 +9083,10 @@ Solar Industries
       HOLD. Decent company but fully priced / high-priced; down ~30% from
       highs (~18,850 high, ~17,000 area); defence-stock-type consolidation and
       profit-booking.
+
+  2026-11-30  [Watch]  (level: recent range Rs 19,000-Rs 22,000)
+      The underlying explosives business remained strong, but Kutumba Rao saw
+      insufficient margin of safety after the stock's prior rise.
 
 
 Som Distilleries
@@ -9351,6 +9446,11 @@ Sula Vineyards
       Kutumba Rao called all three holdings extremely weak but advised against
       acting hastily after the decline. A better year-on-year or quarter-on-
       quarter result could support a slow rebound.
+
+  2026-11-30  [Sell]  (level: Rs 180-Rs 190 on a rally)
+      Growth and results had repeatedly disappointed since listing; Kutumba
+      Rao preferred stronger liquor peers such as Radico Khaitan or United
+      Spirits.
 
 
 Sun Pharma
@@ -10840,6 +10940,10 @@ Waaree Energies
       Kutumba Rao cited margin compression and the US tariff issue; he treated
       the BESS opportunity as preliminary and did not give an immediate add
       call.
+
+  2026-11-30  [Sell]  (level: around Rs 2,800 on a technical rally)
+      The stock remained in a lower-top/lower-bottom trend after recently
+      approaching a 52-week low near Rs 2,200.
 
 
 Waaree Energy

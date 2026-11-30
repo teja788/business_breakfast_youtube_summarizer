@@ -84,6 +84,13 @@ OVERRIDES = {
     "CE Info Systems (MapmyIndia)": "MAPMYINDIA.NS",
     "MapmyIndia": "MAPMYINDIA.NS",
     "CAMS": "CAMS.NS",                         # Computer Age Management Services; search hit Precision Camshafts
+    # Exact daily-call variants whose sibling spellings are already validated.
+    "Ambuja Cement": "AMBUJACEM.NS",
+    "Clean Science and Technology": "CLEAN.NS",
+    "Finolex Industries": "FINPIPE.NS",
+    "RCF": "RCF.NS",                          # Rashtriya Chemicals and Fertilizers
+    "Rallis India": "RALLIS.NS",
+    "Morepen Labs": "MOREPENLAB.NS",
 }
 
 # Curated sector by Yahoo symbol. Yahoo's sector API (quoteSummary/v7) 401s from

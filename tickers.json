@@ -58,16 +58,20 @@
     "sector": "Financial Services"
   },
   "Aditya Birla Fashion & Retail (ABFRL)": {
-    "symbol": null,
-    "yahoo_name": null,
-    "priceable": false,
-    "note": "unresolved / no price data"
+    "symbol": "ABFRL.NS",
+    "yahoo_name": "ADITYA BIRLA FASHION & RT",
+    "priceable": true,
+    "last_close": 39.43,
+    "currency": "INR",
+    "sector": "Consumer Cyclical"
   },
   "Aditya Birla Fashion and Retail (ABFRL)": {
-    "symbol": null,
-    "yahoo_name": null,
-    "priceable": false,
-    "note": "unresolved / no price data"
+    "symbol": "ABFRL.NS",
+    "yahoo_name": "ADITYA BIRLA FASHION & RT",
+    "priceable": true,
+    "last_close": 39.43,
+    "currency": "INR",
+    "sector": "Consumer Cyclical"
   },
   "Aditya Birla Money": {
     "symbol": "BIRLAMONEY.NS",
@@ -1576,10 +1580,12 @@
     "note": "fund/option/index — not a single equity"
   },
   "Morepen Labs": {
-    "symbol": null,
+    "symbol": "MOREPENLAB.NS",
     "yahoo_name": null,
-    "priceable": false,
-    "note": "unresolved / no price data"
+    "priceable": true,
+    "last_close": 81.47,
+    "currency": "INR",
+    "sector": "Healthcare"
   },
   "MosChip Technologies": {
     "symbol": "MOSCHIP.NS",
@@ -5785,10 +5791,12 @@
     "sector": "Basic Materials"
   },
   "ABFRL": {
-    "symbol": null,
-    "yahoo_name": null,
-    "priceable": false,
-    "note": "unresolved / no price data"
+    "symbol": "ABFRL.NS",
+    "yahoo_name": "ADITYA BIRLA FASHION & RT",
+    "priceable": true,
+    "last_close": 39.43,
+    "currency": "INR",
+    "sector": "Consumer Cyclical"
   },
   "AU Small Finance Bank": {
     "symbol": "AUBANK.NS",
@@ -5835,10 +5843,12 @@
     "sector": "Consumer Cyclical"
   },
   "RCF": {
-    "symbol": null,
+    "symbol": "RCF.NS",
     "yahoo_name": null,
-    "priceable": false,
-    "note": "unresolved / no price data"
+    "priceable": true,
+    "last_close": 103.87,
+    "currency": "INR",
+    "sector": "Basic Materials"
   },
   "Sula Vineyards": {
     "symbol": "SULA.NS",
@@ -6451,5 +6461,29 @@
     "last_close": 651.2,
     "currency": "INR",
     "sector": "Healthcare"
+  },
+  "Aditya Birla Fashion and Retail": {
+    "symbol": "ABFRL.NS",
+    "yahoo_name": "ADITYA BIRLA FASHION & RT",
+    "priceable": true,
+    "last_close": 39.43,
+    "currency": "INR",
+    "sector": "Consumer Cyclical"
+  },
+  "Ambuja Cement": {
+    "symbol": "AMBUJACEM.NS",
+    "yahoo_name": null,
+    "priceable": true,
+    "last_close": 393.0,
+    "currency": "INR",
+    "sector": "Basic Materials"
+  },
+  "Polycab India": {
+    "symbol": "POLYCAB.NS",
+    "yahoo_name": "POLYCAB INDIA LIMITED",
+    "priceable": true,
+    "last_close": 7591.0,
+    "currency": "INR",
+    "sector": "Industrials"
   }
 }

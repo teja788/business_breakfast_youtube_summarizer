@@ -5,6 +5,9 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| Acutaas Chemicals | Buy | on declines | Buy on declines rather than chase the current sharp rally. | 2026-11-30 | 2 | Accumulate x1, Buy x1 |
+| Kanohar Electricals | Buy | Rs 850-Rs 900 | Prefer buying closer to Rs 900 for a greater margin of safety. | 2026-11-30 | 2 | Buy x2 |
+| Siemens Energy India | Accumulate | closer to Rs 3,000 | Hold existing shares and accumulate fresh positions near Rs 3,000. | 2026-11-30 | 1 | Accumulate x1 |
 | Piramal Pharma | Accumulate | Rs 210-Rs 225 | Start accumulating in the Rs 210-Rs 225 range. | 2026-11-27 | 2 | Buy x1, Accumulate x1 |
 | SMS Pharmaceuticals | Buy | near Rs 484; breakout above Rs 535 | Fresh buying is acceptable with careful attention to levels. | 2026-11-27 | 2 | Buy x2 |
 | VA Tech Wabag | Accumulate | around Rs 1,800 | Accumulate slowly in tranches with an extremely long-term view. | 2026-11-26 | 3 | Buy x2, Accumulate x1 |
@@ -22,7 +25,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | ICICI Bank | Buy | — | A definite good bet among stronger banks. | 2026-11-20 | 2 | Buy x2 |
 | Piramal Finance | Accumulate | — | Prefer larger NBFCs and remain invested. | 2026-11-20 | 1 | Accumulate x1 |
 | Happiest Minds | Buy | — | Buy at current levels. | 2026-11-19 | 4 | Accumulate x2, Buy x2 |
-| Kanohar Electricals | Buy | — | Buy gradually on dips at multiple price points. | 2026-11-18 | 1 | Buy x1 |
 | NSE | Accumulate | Daily SIP; price not stated | Continue the long-term SIP. | 2026-11-11 | 1 | Accumulate x1 |
 | Manipal Hospitals | Accumulate | Daily SIP; price not stated | Continue the long-term SIP. | 2026-11-11 | 1 | Accumulate x1 |
 | Hyundai Motor India | Accumulate | Daily SIP; price not stated | Continue the long-term SIP. | 2026-11-11 | 1 | Accumulate x1 |
@@ -118,7 +120,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Power Sector ETF | Buy | — | Power stocks will perform brilliantly in the next 3-5 years. Any power sector ETF is a good investment. | 2026-08-17 | 1 | Buy x1 |
 | Larsen & Toubro | Buy | — | His large-cap pick when asked for a stock idea for a caller's son's birthday. | 2026-08-13 | 2 | Buy x2 |
 | Kwality Wall's (India) | Buy | — | Mid-cap pick for the caller's son. Ice cream company; anchor added valuations are attractive. | 2026-08-13 | 1 | Buy x1 |
-| Acutaas Chemicals | Accumulate | about 10% below its 52-week high; 3,100-3,300 a good buy | Buy without any doubt, start accumulating. A past workshop investment idea; a performing chemical stock near its 52-week high. | 2026-08-11 | 1 | Accumulate x1 |
 | Sandhar Technologies | Buy | around 650; recovered from ~400 to 750 | You can buy it. Not a bad stock; hold at 650 as the result is still to come and should be decent enough. | 2026-08-07 | 1 | Buy x1 |
 | Apcotex Industries | Accumulate | currently 635-636; accumulate around 600 | Good consistent performer from Asian Paints group. Profit doubled in June quarter. Start accumulating around 600. | 2026-08-06 | 1 | Accumulate x1 |
 | LIC | Buy | buy near 380; could reach 500 in 6 months | Green shoe selling pressure exists but LIC shifting to equities in portfolio. Could reach 500 in next 6 months. | 2026-08-05 | 2 | Accumulate x1, Buy x1 |
@@ -309,4 +310,4 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Anantaraj | Buy | ~500, stop loss 460-470 | Risky buy after recent fall/spike and correction | 2025-12-09 | 1 | Buy x1 |
 | Poonawalla | Buy | ~450 | NBFC strength; medium-term view, no big short-term gains | 2025-12-09 | 1 | Buy x1 |
 
-_Total stocks: 303._
+_Total stocks: 304._
