@@ -5,6 +5,8 @@ _Buy = Buy / Add / Accumulate calls only. Auto-generated from the *.kranti.json 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| FirstCry | Buy | — | Suitable only for an extremely long-term investor who believes in India's infant-products theme; it is not a short-term call. | 2026-12-02 | 1 | Buy x1 |
+| Unimech | Add | — | Add slowly on dips rather than chase after the rise from about Rs 900 to almost Rs 1,900. | 2026-12-02 | 1 | Add x1 |
 | INOX India | Add | — | Add only on dips and with a long-term view after the stock's strong one-year rally. | 2026-11-27 | 3 | Add x2, Accumulate x1 |
 | Rubicon Research | Add | — | Add slowly on dips for the medium to long term after recent outperformance. | 2026-11-27 | 2 | Add x2 |
 | HEG Advanced Materials | Add | — | Add on dips for the long term because Kranthi saw value in the demerged business. | 2026-11-27 | 1 | Add x1 |
@@ -168,4 +170,4 @@ _Buy = Buy / Add / Accumulate calls only. Auto-generated from the *.kranti.json 
 | ITC Hotels | Accumulate | — | Accumulate slowly for the long term. | 2025-12-15 | 1 | Accumulate x1 |
 | Penar Industries | Add | — | Good pedigree, conveyor-belts engineering, ~20 PE, decent company; add on dips if long-term view. | 2025-12-15 | 1 | Add x1 |
 
-_Total stocks: 162._
+_Total stocks: 164._

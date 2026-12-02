@@ -6485,5 +6485,37 @@
     "last_close": 7591.0,
     "currency": "INR",
     "sector": "Industrials"
+  },
+  "Fineotex Chemical": {
+    "symbol": "FCL.NS",
+    "yahoo_name": "FINEOTEX CHEMICAL LIMITED",
+    "priceable": true,
+    "last_close": 46.96,
+    "currency": "INR",
+    "sector": "Basic Materials"
+  },
+  "FirstCry": {
+    "symbol": "FIRSTCRY.NS",
+    "yahoo_name": null,
+    "priceable": true,
+    "last_close": 165.32,
+    "currency": "INR",
+    "sector": "Consumer Cyclical"
+  },
+  "Rain Industries": {
+    "symbol": "RAIN.NS",
+    "yahoo_name": "RAIN INDUSTRIES LIMITED",
+    "priceable": true,
+    "last_close": 160.78,
+    "currency": "INR",
+    "sector": "Basic Materials"
+  },
+  "Unimech": {
+    "symbol": "UNIMECH.NS",
+    "yahoo_name": "UNIMECH AEROSPACE N MFG L",
+    "priceable": true,
+    "last_close": 1912.0,
+    "currency": "INR",
+    "sector": "Industrials"
   }
 }

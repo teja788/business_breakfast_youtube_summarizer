@@ -91,6 +91,7 @@ OVERRIDES = {
     "RCF": "RCF.NS",                          # Rashtriya Chemicals and Fertilizers
     "Rallis India": "RALLIS.NS",
     "Morepen Labs": "MOREPENLAB.NS",
+    "FirstCry": "FIRSTCRY.NS",                 # = Brainbees Solutions; brand-name search misses it
 }
 
 # Curated sector by Yahoo symbol. Yahoo's sector API (quoteSummary/v7) 401s from

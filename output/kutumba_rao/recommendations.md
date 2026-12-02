@@ -5,6 +5,9 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| Hindware Home Innovation | Hold | caller average Rs 238 | Existing holders may wait until the demerger is completed; do not buy solely for the demerger. | 2026-12-02 | 3 | Hold x2, Watch x1 |
+| Viyash Scientific | Hold | caller average Rs 260; confirmation above Rs 260-Rs 270 | Wait through the next quarterly result and hold with patience. | 2026-12-02 | 1 | Hold x1 |
+| Rain Industries | Hold | caller down 20% | Hold the existing position. | 2026-12-02 | 1 | Hold x1 |
 | HDFC Bank | Hold | average Rs 860 | Hold the existing position; fresh investors may buy on declines. | 2026-11-30 | 7 | Hold x4, Buy x2, Accumulate x1 |
 | Waaree Energies | Sell | around Rs 2,800 on a technical rally | Use a rally to exit. | 2026-11-30 | 6 | Watch x2, Buy x1, Hold x1, Avoid x1, Sell x1 |
 | Gold | Watch | support near $3,500 per ounce | Buy for a genuine household need; as an investment, wait for support confirmation. | 2026-11-30 | 3 | Avoid x1, Buy x1, Watch x1 |
@@ -15,7 +18,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Hitachi Energy India | Watch | prefer closer to or below Rs 30,000 | Wait for a safer ETF entry near Rs 30,000. | 2026-11-30 | 3 | Accumulate x2, Watch x1 |
 | BLS International | Sell | Rs 260-Rs 280 on a rally | Exit on a rally and shift to a better stock. | 2026-11-30 | 2 | Hold x1, Sell x1 |
 | Solar Industries | Watch | recent range Rs 19,000-Rs 22,000 | Existing investors may hold, but avoid a fresh ETF entry at the current level. | 2026-11-30 | 2 | Hold x1, Watch x1 |
-| Hindware Home Innovation | Hold | near Rs 150 | Wait for a technical recovery rather than sell at the current 52-week-low area. | 2026-11-30 | 2 | Watch x1, Hold x1 |
 | Kanohar Electricals | Buy | Rs 850-Rs 900 | Prefer buying closer to Rs 900 for a greater margin of safety. | 2026-11-30 | 2 | Buy x2 |
 | Ambuja Cement | Hold | caller down 40% | Continue holding; do not sell now. | 2026-11-30 | 1 | Hold x1 |
 | KEC International | Hold | average Rs 812; near Rs 290 | Hold near the 52-week low and do not panic. | 2026-11-30 | 1 | Hold x1 |
@@ -860,4 +862,4 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | IndiGo | Avoid | — | Flight-cancellation chaos; big negative, possible 14-15% correction | 2025-12-05 | 1 | Avoid x1 |
 | Transformers and Rectifiers | Sell | — | Negative news, weak Sept result; exit on rallies | 2025-12-05 | 1 | Sell x1 |
 
-_Total stocks: 854._
+_Total stocks: 856._

@@ -5,6 +5,11 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| Infibeam Avenues | Avoid | — | Avoid unless the investor has a high risk appetite; execution has not matched management commentary over the last two to three years. | 2026-12-02 | 1 | Avoid x1 |
+| FirstCry | Buy | — | Suitable only for an extremely long-term investor who believes in India's infant-products theme; it is not a short-term call. | 2026-12-02 | 1 | Buy x1 |
+| Fineotex Chemical | Hold | — | Hold the fundamentally reasonable company; a medium- or short-term investor may exit into a rally after consolidation. | 2026-12-02 | 1 | Hold x1 |
+| Wockhardt | Book Profit | — | At the fully priced valuation, recover the original capital at the current price and keep the remaining shares free of cost. | 2026-12-02 | 1 | Book Profit x1 |
+| Unimech | Add | — | Add slowly on dips rather than chase after the rise from about Rs 900 to almost Rs 1,900. | 2026-12-02 | 1 | Add x1 |
 | Laurus Labs | Hold | — | Hold while momentum remains strong; book profit only if cash is needed. | 2026-11-30 | 11 | Hold x7, Add x3, Accumulate x1 |
 | Apollo Micro Systems | Hold | — | Hold the existing position at present. | 2026-11-30 | 5 | Hold x3, Add x2 |
 | Tejas Networks | Hold | — | Hold at current valuation while watching the next couple of quarters for an earnings revival. | 2026-11-30 | 4 | Hold x3, Buy x1 |
@@ -418,4 +423,4 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | KNR Construction | Hold | — | Infra stocks in consolidation/downtrend for 18 months; order book strong; hold at current price, rally possible after budget as govt infra focus rises | 2025-12-05 | 1 | Hold x1 |
 | BF Utilities | Hold | — | Decent company, corrected in this price range; hold for next one year if long term, exit on rallies if short-term trading | 2025-12-05 | 1 | Hold x1 |
 
-_Total stocks: 412._
+_Total stocks: 417._

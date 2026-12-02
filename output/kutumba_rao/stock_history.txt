@@ -5,7 +5,7 @@ Each stock (alphabetical) lists his full comment for every date he
 discussed it. Action = his stance that day; level = as stated then,
 not a live quote.
 
-854 stocks.
+856 stocks.
 
 24,000 Put Option (Nifty)
 ------------------------------------------------------------------------------
@@ -3894,6 +3894,11 @@ Hindware Home Innovation
   2026-11-30  [Hold]  (level: near Rs 150)
       The stock had been a non-performer, declining from around Rs 260 through
       lower tops and lower bottoms over six to seven months.
+
+  2026-12-02  [Hold]  (level: caller average Rs 238)
+      The December 11 record date and 1:1 demerger were already known and
+      discounted, while the stock remained an underperformer with doubtful
+      return potential.
 
 
 Hitachi (Hitachi Energy)
@@ -8038,6 +8043,13 @@ Radico Khaitan
       liquor stocks may perhaps also be outperformers in the medium term.
 
 
+Rain Industries
+------------------------------------------------------------------------------
+  2026-12-02  [Hold]  (level: caller down 20%)
+      Prices of calcined coke and other products were improving, and the stock
+      again looked attractive after correcting from its recent rally.
+
+
 Rainbow Children's Medicare
 ------------------------------------------------------------------------------
   2026-06-30  [Accumulate]  (level: 1275-1300 (on dips))
@@ -10828,6 +10840,14 @@ Vishnu Prakash R Punglia
   2026-04-10  [Sell]  (level: on rallies)
       Company very erratic, one result doesn't tally with another and it keeps
       behaving that way; if you ask me, exit on rallies.
+
+
+Viyash Scientific
+------------------------------------------------------------------------------
+  2026-12-02  [Hold]  (level: caller average Rs 260; confirmation above Rs 260-Rs 270)
+      Recent block deals near Rs 200-Rs 230 require time to absorb; sequential
+      earnings improvement and a sustained move above Rs 260-Rs 270 are needed
+      to confirm a revival.
 
 
 Viyash Scientific (formerly Sequent Scientific)
