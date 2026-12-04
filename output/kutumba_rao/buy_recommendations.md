@@ -5,6 +5,7 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| NCC | Accumulate | caller at a loss | Average only with a year-plus horizon. | 2026-12-04 | 5 | Accumulate x3, Add x1, Buy x1 |
 | Acutaas Chemicals | Buy | on declines | Buy on declines rather than chase the current sharp rally. | 2026-11-30 | 2 | Accumulate x1, Buy x1 |
 | Kanohar Electricals | Buy | Rs 850-Rs 900 | Prefer buying closer to Rs 900 for a greater margin of safety. | 2026-11-30 | 2 | Buy x2 |
 | Siemens Energy India | Accumulate | closer to Rs 3,000 | Hold existing shares and accumulate fresh positions near Rs 3,000. | 2026-11-30 | 1 | Accumulate x1 |
@@ -208,7 +209,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Carborundum Universal | Buy | — | Stable Murugappa Group stock; no excitement but stable returns - medium-to-long term only. | 2026-05-07 | 1 | Buy x1 |
 | Micron | Buy | — | Certainly invest; could become a $1 trillion company - growth story likely to run another 3-5 years. | 2026-05-07 | 1 | Buy x1 |
 | Hospital sector (KIMS / Fortis / Apollo Hospitals) | Buy | — | Refused to name one - take two, three or four: KIMS a good choice, plus Fortis and leader Apollo. | 2026-05-07 | 1 | Buy x1 |
-| NCC | Buy | — | At bottom valuation; good for one-year-plus horizon | 2026-04-29 | 4 | Accumulate x2, Add x1, Buy x1 |
 | Larsen & Toubro (L&T) | Buy | — | Put the modest amount into one name rather than four diversified | 2026-04-29 | 2 | Buy x2 |
 | Jio Finance | Buy | — | Clear-cut outperformer; buyable at current levels | 2026-04-29 | 1 | Buy x1 |
 | Tata Power | Buy | — | One of his two explicit long-term power picks | 2026-04-29 | 1 | Buy x1 |

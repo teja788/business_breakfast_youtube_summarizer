@@ -1,0 +1,142 @@
+# Business Breakfast | Stock/Share Market News | 4th December 2026 || TV5 Money
+# Uploaded: 2026-12-04
+# https://youtu.be/Zde5o4wxmn4
+# Telugu -> English translation by Codex
+
+[Anchor Vasanth:] Good morning. Welcome to Business Breakfast, presented by LIC and One Finger Revolution, Capston Home Services -- all home services in one app. We have entered the Friday weekend session, the last trading day of the week, and it is a very important decision day. The RBI monetary-policy decision will be announced today. Will the interest rate rise by 0.25% or 0.5%? The RBI Governor will announce the decision at 10:00 a.m.; only after that will the market have a clear direction.
+
+Yesterday, apparently because of fear of a large 0.5% rate hike, the markets fell for a third consecutive day. Nifty and Sensex declined, with selling pressure particularly in financial stocks. Breadth was weak, though stock-specific action still produced good moves in the broader market.
+
+Internationally, the dollar index is worrying at 105.13. A high dollar index is not good for us. Oil is trading weakly around $90-$93 and is offering some relief, although the US 10-year bond yield is still 5.09%. The dollar index and US bond yields can reduce inflows into India or pull back risk-free money that had come here. Both are adverse. Oil is still above $90, though it has eased from $95-$96 to $92-$93.
+
+US investors traded while watching Nvidia CEO Jensen Huang's Senate testimony. Nvidia and other chip stocks recovered from lower levels, helping Nasdaq close higher. US data was positive: the ISM Services Index was strong, and jobless claims were said to be at their lowest since 1969. That supported the positive trend in US markets.
+
+Cryptocurrencies, however, are very weak. Bitcoin fell 14%, while other cryptocurrencies declined 11%-15%. Bitcoin is now below $50,000. US intelligence agencies, and AI companies such as OpenAI and Anthropic, are warning firms to adopt post-quantum cryptography standards and give importance to cybersecurity. Advances in AI and quantum computing may undermine the foundations of existing cryptography. Earlier, people regarded cryptocurrency as foolproof and immune to hacking and cyber threats. That belief is now becoming a misconception because AI may be able to steal and decrypt crypto data. The expectation of such risks is producing heavy selling in the crypto market.
+
+In India, FIIs sold Rs 1,100 crore yesterday, their first selling day after 22 days of purchases. Buying had already slowed over the previous two or three sessions. Nifty has fallen for three straight sessions, losing about 500 points. It has also been unable to cross 26,000 for six sessions, making that level a large hurdle. What trigger can carry it through -- the RBI policy or something else? Will it remain around here, and will FII money return?
+
+November was an exceptional month for Indian markets and set a record for FII inflows: FIIs brought Rs 1.35 lakh crore into Indian markets. Much of that was ETF money and some was short covering. ETF investors follow momentum; they have neither love nor hatred for any country or market. They came to India because it appeared to be an anti-AI trade or AI-hedging market while AI stocks corrected in Taiwan, Korea and Japan and US bond yields changed. We should not be surprised if they leave just as quickly.
+
+The holiday season is approaching, and FII activity normally becomes thin after December 15 until nearly January 10. Without follow-through, Nifty may again underperform. We saw short covering in the index as well as in large-, mid- and small-cap stocks. The rupee recovered well against the dollar from 96 to 91.5. Considering these factors, activity in Nifty over the next month is uncertain. Mid- and small-cap stocks may outperform on company-specific news. We also need to watch the MTF book: leveraged MTF activity earlier carried the mid- and small-cap rally forward, and later both the MTF book and these stocks saw selling.
+
+In the IPO market, we discussed Encube Ethicals yesterday. It is India's largest pure-play topical-pharma specialist, the number-two topical-generics player in the US, and also a CDMO player. Marquee investors had already participated pre-IPO. Its anchor book included leading Indian institutional investors, including R.K. Damani, Amansa and ENAM. It may be one of the recent sensational IPOs, with a large subscription likely. We can apply and test our luck. But investors are ignoring IPOs that lack attraction. Swara Baby Products was only 0.22 times subscribed by yesterday. Investors are being alert, intelligent and selective rather than getting swept along, and are trying to earn good IPO returns.
+
+[Anchor Vasanth:] Let us speak to the analyst. Kutumba Rao garu, on Friday morning Nifty looks slightly weak after yesterday's losses. Can the trend change after the RBI policy?
+
+[Kutumba Rao:] Good morning. After three days of falls, whether the trend changes today depends entirely on the RBI, but we must see what we expect from it. Four or five things need careful attention. First, will the RBI get ahead of the curve and raise rates by 50 basis points, or only 25? If it raises 50 basis points at once, one might conclude that rates will not rise again quickly over the next six months. If it raises only 25, doubts will remain that it could increase rates again in January or March.
+
+Second, what does the RBI think about inflation? Its October-December target was 6%, while October inflation was 6.09%. Its January-March target was 5.7%. Based on current estimates, the El Nino effect, food inflation at a strong 8.94%, and core inflation around 4.5%, average January-March inflation may reach 6.2%. We must see whether the RBI adopts an aggressive stance.
+
+Third is growth. The RBI had indicated 7.1%, with earlier Q3 and Q4 projections of 6.9% and 6.8%. The latest number was a resilient, strong 7.9%, so we must see whether it revises the growth outlook and what commentary it gives. Did growth come with investment or only with consumption? Investment-led growth is non-inflationary. Consumption-led growth clearly contributes to inflation. The RBI's steps will depend on this understanding.
+
+Liquidity management also matters. Liquidity has been tight; in December we saw the daily CRR limit reduced from 99 to 90. Will it be revised again? Does the RBI expect excess liquidity after the success of the FCNR issue and the rupee's strengthening? We also need its comments on external risk.
+
+Watch all these points in the RBI commentary. Interest-rate-linked sectors, especially automobiles because of auto finance, and banks may make wild moves after the decision. FIIs clearly sold after 16 sessions; we have to observe over the next few sessions whether this is the start of a trend or a one-off sale.
+
+The dollar is at a 21-week high and is having its longest winning week in the last two years. Crypto weakness and fears that AI will break encryption security are sending investors back to the dollar as a safe-haven asset. A stronger dollar is weak and dangerous for emerging markets because investors may return more money to the US. The market expects the US Fed to raise rates by 25 basis points and has already factored that in. Only a surprise above 25 basis points would affect the US market; otherwise the key is whether the Fed commentary is hawkish or dovish.
+
+There are also cash-market changes from Monday. The weighted average of the last half hour will be used. Apart from futures expiring the same day, other futures will trade until 3:45 p.m. The post-3:30 cash session will be limited to ten minutes, from 3:30 to 3:40. We need to observe Monday's impact. Because the changes were announced earlier and volumes have improved, I do not expect major derivative-volume changes on Monday.
+
+MTF declined from September to 1.44 lakh in October, but has jumped again to 1.5 lakh, close to a record. Even though we advise avoiding MTF, small investors increasingly prefer it. An interesting observation is that three of the top five stocks by MTF are Reliance group companies: Reliance Industries, Jio Platforms and Jio Finance; HDFC Bank is another. Three Reliance stocks carrying such high MTF quantities is noteworthy.
+
+Today the weekend factor also has to be priced in. Activity may be stock-specific. IEX is proposing to start the Indian Mineral Exchange, and traded volume is also increasing, so a relief rally may be due in IEX. Sky Gold is an active jewellery stock doing a QIP at a price of Rs 872; watch the market response. In local stock Azad Engineering, the managing director has resigned. Since this is a fancied stock, observe whether it is a routine resignation or something else and whether it affects the price. Paras Defence has signed a new, global agreement and may be active.
+
+Overall, the market will behave stock-specifically. VIX fell to 15.3, well below 16, after yesterday's fall, and may move below 15. PCR is close to 0.8. The market may therefore be returning to a buying zone. Watch crude, the RBI decision and FII action. The rupee was flat again at 92.97 and is likely to move after the RBI decision. It is still a buy-on-declines market, but on the upside Nifty must cross and hold 25,800. With 26,000 a strong resistance, take aggressive fresh positions only if 25,800 is crossed with volume.
+
+[Anchor Vasanth:] Legendary investor Warren Buffett used to say: invest only in a business you know and can understand; do not enter businesses you cannot understand. Tollywood Bigg Boss king Nagarjuna seems to have absorbed and applied that idea. Yesterday he bought 100,000 Capston Services shares in the open market at Rs 585. He already held a 1.6% stake in the unlisted Capston Home Services. Now he has bought a stake in the listed B2B company as well.
+
+Recently promoter Kodali Srikanth sold some Capston Services shares and invested in Home Services. Several film celebrities bought shares in the company. Kalyan Ram bought 20 lakh shares. Newly married Vijay Deverakonda and Rashmika bought 100,000 shares. Dr Gopichand of Star Hospitals, Mallemala Shyam Prasad Reddy and Karvy Yugandhar also invested. This reflects their conviction in the company's future and business, especially the home-services business. Urban Company created a huge market capitalization and has nearly doubled since listing, to roughly Rs 30,000-Rs 33,000 crore. Capston is being viewed as the second listed company with a home-services subsidiary. A December 10 stock split may also be driving interest: Capston is splitting its Rs 5 face-value share to Rs 1 in a 1:5 ratio.
+
+Hyderabad has fewer institutional investors than Mumbai, but HNI and retail participation in equities has increased sharply and is still rising. At a wedding last night, HNIs and a fundraising intermediary told me that a company seeking Rs 250 crore or even Rs 500 crore no longer needs to go to Bombay; it can raise that money in Hyderabad. A good SME company recently raised Rs 250 crore in a preferential issue solely from Hyderabad investors. I will explain that interesting company and business model in future. It is excellent that Telugu investors are investing on such a large scale.
+
+After the break we will speak with Kranthi and Ramakrishna. A large deal occurred in IDFC First Bank: 47.18 crore shares at Rs 84.09, and reports say the bank raised Rs 7,500 crore with board approval.
+
+[Anchor Vasanth:] Kranthi garu, we were discussing how Hyderabad is becoming a local fundraising market. It may not compete with Mumbai, but we are trying at our level. How do Mumbai circles view the Hyderabad market?
+
+[Kranthi:] It is a very welcome move, Vasanth garu. The risk appetite of local investors is increasing. If Rs 500 crore to Rs 1,000 crore of local money can be mobilized and subscribed, that is welcome. HNIs and industrialists have good risk appetite. Even Bombay investors are increasingly interested in Hyderabad- and Andhra-based companies. There are newly listed defence companies, in addition to software companies already in the listed space, and interest in new companies and pharma companies is increasing.
+
+Local investors have seen the wealth-creation journey. Awareness has grown that investing in a well-performing business can produce returns on equity and investment without the strain and day-to-day operational pressure of starting a new business, obtaining approvals and running it. If one identifies a good promoter or management and invests in a good business, the returns may be higher. That observation is driving local fund mobilization. Family offices are also increasing in Hyderabad. Businesses that used to invest individually are adopting the family-office culture seen across India. I recently met a person who sold his listed company and now invests privately through a family office. Some Capston investors are family offices; Kalyan Ram's investment came through one.
+
+[Anchor Vasanth:] This culture is expanding, and investors are taking risk. Buying Capston at Rs 585 suggests an expectation that the investment may double in two or three years; few now enter with a lower expectation. Hyderabad is becoming a platform for excellent investment opportunities. There is also a Hyderabad Investors Club; Ramakrishna garu is a member.
+
+[Ramakrishna:] Yes. It is a very active group. They invest privately, including in unlisted spaces. They regularly conduct workshops, invite investors and promoters, take inputs, and invest if the opportunity appears eligible and attractive. Many HNIs are in the group.
+
+[Anchor Vasanth:] Try to enter such groups when a genuine opportunity is available, though access may not be open to everyone. They can generate gossip, real leads and good investment ideas. Do not join just any WhatsApp group. I mean groups that meet physically, share ideas and move forward. Such groups may exist in Hyderabad, Vijayawada, Visakhapatnam or other cities. Use your judgment, do your homework, and analyze the information. Warren Buffett's message is to do your homework.
+
+Ramakrishna garu, what trading strategy should investors use this Friday?
+
+[Ramakrishna:] Markets have been consolidating over the last few sessions. This is healthy after a one-way 4,000-point rally. In the last two sessions, long lower shadows formed on the candles, showing buying whenever the market dipped intraday. Moving averages continue to trend upward. Nifty's 50-SMA is close to crossing its 200-SMA; that happened in Sensex yesterday and in Bank Nifty about ten sessions ago. The overall structure remains intact and bullish, though the steep rise is producing profit-booking and consolidation.
+
+Momentum indicators have softened during consolidation. RSI is below 70 at 60.97, MACD has a bearish crossover, and red histogram bars are forming. That is normal in consolidation. FIIs were net sellers yesterday after many days, but I think this is only a pause. They may become net buyers again after Nifty crosses 26,000. This consolidation may not last long; once it is complete and 26,000 is crossed, the market can move beyond the all-time high.
+
+Nifty has clear Fibonacci-retracement support at 25,217. By open interest, 25,800 and 25,400 have the highest call and put writing. Support appears at 25,400 through Tuesday. The temporary resistance is 25,800, while 26,000 is the clear resistance. In Bank Nifty, the highest call/put writing is near 64,000. We may see a big Bank Nifty move after today's RBI decision; open interest suggests a bullish scenario.
+
+[Anchor Vasanth:] In pre-open trade, Nifty is positive by about 30 points, Sensex by 270, and Bank Nifty is slightly positive. Let us take callers.
+
+[Caller 1:] I hold Bharat Coking Coal from Rs 42 and am at a small loss. Should I hold or sell? I also hold Ujjivan Small Finance Bank at a loss. Should I average it or just hold?
+
+[Panel response, attribution not explicit in captions:] Hold Ujjivan Small Finance Bank. The caller did not state his purchase price, but the stock may take a better route again. It recently reached 70 and corrected from there, and has been reporting decent quarter-on-quarter results. It currently has an interim CEO; once the RBI approves a full-time CEO, the stock could rise.
+
+Bharat Coking Coal has been weak since listing. Coal India subsidiaries are listing one by one; some perform and some do not. Watch whether Bharat Coking Coal pays a dividend. If shifting for dividend purposes, move to Coal India. Another listed Coal India subsidiary, possibly called CMPDI/Central Mine Planning and Design Institute, is performing well and could also be considered. The auto-captioned company name is uncertain.
+
+[Caller 2:] I am Kiran from Vijayawada. I have four stocks at a 25% loss: Crompton, Tata Motors Passenger Vehicles, Jio Platforms and Bajaj Electricals. Can I average them, or should I book the loss or hold for one year?
+
+[Panel response, preceding speaker not explicit:] Definitely add Jio Platforms. It is one of only two companies operating in its market, and it can be averaged.
+
+[Anchor Vasanth:] Kutumba Rao garu, what about Tata Motors Passenger Vehicles and Crompton?
+
+[Kutumba Rao:] We discussed Crompton yesterday after a large move and correction because of management problems. I do not know his purchase level. For now, wait and watch. The stock has already reached a 52-week low. Wait for Q3 results, assess the business impact, and then decide. [No clear Tata Motors Passenger Vehicles answer is audible in this transcript.]
+
+[Anchor Vasanth:] Kranthi garu, what is your view on Bajaj Electricals?
+
+[Kranthi:] The stock is in a strong downtrend. Its last few quarterly results were very flat. If he has an extremely long-term horizon, he can hold; otherwise exit when a rally comes.
+
+[Anchor Vasanth:] IDFC First Bank will be in the limelight today after its board approved a Rs 7,500 crore fundraise.
+
+[Caller 3:] I am Subba Reddy from Jammalamadugu. I hold Infosys at Rs 1,094, HDFC Bank at Rs 750, and a third stock whose auto-captioned name sounds like "PECE Cosma" at Rs 450. Where should I exit?
+
+[Anchor Vasanth:] Ramakrishna garu, for the short term, where should he exit Infosys and HDFC Bank?
+
+[Ramakrishna:] Plan exits only if these are short-term positions. For one or two years, HDFC Bank and Infosys can definitely be held. A short-term trader can exit HDFC Bank if it decisively breaks the Rs 820-Rs 825 region downward. For Infosys, use the recent swing low around Rs 1,080-Rs 1,081 as the stop-loss and exit if that region breaks.
+
+[Anchor Vasanth:] Infosys is also positive in pre-open trade. Let us take the last caller.
+
+[Caller 4:] I am Ganesh calling from Dubai. I am at a loss in NCC, Nuvoco Vistas and Spandana; the loss in Spandana is 70%. Should I sell or average?
+
+[Anchor Vasanth:] We advised exiting Spandana a long time ago because it had various issues. Kutumba Rao garu, can NCC and Nuvoco Vistas be averaged?
+
+[Kutumba Rao:] I do not know his purchase prices. There is slight bullishness and intermittent accumulation in cement stocks. Ambuja being put in the F&O ban list and other signs suggest larger investors are accumulating. Hold Nuvoco Vistas. Its 52-week high is around Rs 400 and it is now around Rs 355, only about 10% lower.
+
+NCC's order book is increasing and quarter-on-quarter results show some improvement, though it is weak along with other infrastructure stocks. All infrastructure stocks are currently weak because of under-ownership. If averaging, do it only with a long-term view and the ability to wait more than a year, not for three or six months.
+
+[Anchor Vasanth:] Markets opened weak. Nifty is down 45 points, Sensex is slightly positive, and Bank Nifty is down 280 points as nervousness appears before the RBI policy. Shriram Finance, HDFC Bank and Bajaj Finserv are among Nifty's top losers. There is some buying in the IT pack. HCL Tech, Tech Mahindra, BEL, BSE, HDFC Bank, Power Grid, TCS, Bajaj Finance, Max Healthcare, M&M, L&T, Tech Mahindra and Reliance Industries show opening gains. UltraTech Cement, Bharti Airtel, Shriram Finance, HDFC Life, SBI and Sun Pharma show selling. Happiest Minds has a slightly positive opening, while the mid- and small-cap indices are down.
+
+IDFC First Bank opened slightly [the caption is incomplete]. The issue is through warrants: a Rs 3,900 crore preferential issue at Rs 84.09. Marquee international investors such as Warburg Pincus and ADIA appear on the list. Capston opened well at Rs 626, and Naukri also opened well. I have an internet issue here.
+
+Ramakrishna garu, what trading advice would you give now?
+
+[Ramakrishna:] Do not trade until 10:10. Volatility may ease once the interest-rate decision is released; attempt trades only after that. Yesterday we said go long only above the previous day's high, and that did not work, though the short worked perfectly. Today, after 10:10 and at least ten minutes after the decision, try a long if Nifty recovers from the 25,450-25,500 zone. If the market instead moves one-way upward -- which may be less likely -- attempt longs only above 25,800.
+
+[Anchor Vasanth:] The IT index is up 600 points, a 1.8% rise. TCS, HCL Tech, Infosys and Tech Mahindra are seeing buying.
+
+Bhanu sent an email with many stocks. We will try to give quick advice. Kutumba Rao garu: Ashok Leyland, hold or sell? He is at a loss.
+
+[Kutumba Rao:] Hold.
+
+[Anchor Vasanth:] Cochin Shipyard, at a 23% loss?
+
+[Kutumba Rao:] Hold.
+
+[Anchor Vasanth and rapid panel exchange:] Heritage Foods at a 23% loss; IFB; JWL.
+
+[Kutumba Rao:] JWL: sell on rallies.
+
+[Anchor Vasanth:] Tejas Networks -- these are all weak stocks; note that. Jayaprakash bought Airfloa Rail Technology at Rs 320. Railway coaches have a good future, and the company is also entering aerospace and defence. Kranthi garu, do you track it?
+
+[Kranthi:] No, I do not track it at all. We can examine it in a future episode. [No call given.]
+
+[Anchor Vasanth:] Another message, under the name Cherry, says he bought Vidya Wires at Rs 117 and it is down 40%. Wire and cable companies, including Vidya Wires, have fallen sharply from their highs. It was once a heavily speculated counter. Kutumba Rao garu, can Vidya Wires be held?
+
+[Kutumba Rao:] No. It is not a stock with strong fundamentals and is speculative. It rose with the sector wave and is now declining. I would sell on rallies.
+
+[Anchor Vasanth:] IEX is up 4% today, its first move in many days. Nifty and Bank Nifty are fluctuating between gains and losses, while individual counters are making good moves. Thank you Kutumba Rao garu, Kranthi garu and Ramakrishna garu. This is the weekend Business Breakfast show. Business Weekend will air tomorrow, and we will meet again in Monday morning's Breakfast show. Thank you.

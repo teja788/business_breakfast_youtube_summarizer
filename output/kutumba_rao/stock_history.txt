@@ -5,7 +5,7 @@ Each stock (alphabetical) lists his full comment for every date he
 discussed it. Action = his stance that day; level = as stated then,
 not a live quote.
 
-856 stocks.
+859 stocks.
 
 24,000 Put Option (Nifty)
 ------------------------------------------------------------------------------
@@ -703,6 +703,9 @@ Ashok Leyland
   2026-08-27  [Hold]  (level: entry 160, current ~180)
       Kutumba Rao said the stock offers trading opportunities and had moved
       well after results.
+
+  2026-12-04  [Hold]  (level: caller at a loss)
+      A direct hold response was given during the rapid email segment.
 
 
 Ashoka Buildcon
@@ -2069,6 +2072,9 @@ Cochin Shipyard
       after the result, maybe closer to about 1,400 where it would trade at an
       attractive ~45 PE. Until then, hold.
 
+  2026-12-04  [Hold]  (level: caller down 23%)
+      A direct hold response was given during the rapid email segment.
+
 
 Coforge
 ------------------------------------------------------------------------------
@@ -2164,6 +2170,13 @@ Crompton Greaves Consumer
       Part of the same question from caller Shruti. Kutumba Rao said the
       remaining two stocks should be exited on rallies: 'Crompton and Sonata
       -- exit.'
+
+
+Crompton Greaves Consumer Electricals
+------------------------------------------------------------------------------
+  2026-12-04  [Watch]  (level: at a 52-week low; caller down about 25%)
+      The stock corrected after management-related issues; assess the next-
+      quarter business impact rather than averaging immediately.
 
 
 Cummins India
@@ -5118,6 +5131,12 @@ Just Dial
       Ambani takeovers.
 
 
+JWL
+------------------------------------------------------------------------------
+  2026-12-04  [Sell]  (level: not stated)
+      The stock was among a group of weak counters in the caller's portfolio.
+
+
 Jyothi CNC
 ------------------------------------------------------------------------------
   2026-08-04  [Watch]  (level: wait for significant correction)
@@ -6733,6 +6752,11 @@ NCC
       Kutumba Rao said the worst appears over but did not advise immediate
       averaging.
 
+  2026-12-04  [Accumulate]  (level: caller at a loss)
+      The order book and quarter-on-quarter results were improving, but
+      infrastructure stocks remained weak and recovery may take longer than
+      three to six months.
+
 
 NCC (Nagarjuna Construction)
 ------------------------------------------------------------------------------
@@ -7111,6 +7135,10 @@ Nuvoco Vistas
   2026-09-22  [Hold]  (level: corrected after moving from about Rs 330 to Rs 450)
       Kutumba Rao cited recent performance, small-unit acquisitions and
       potentially better cement demand because of fewer rainy days.
+
+  2026-12-04  [Hold]  (level: about Rs 355 versus Rs 400 52-week high)
+      The stock was only about 10% below its 52-week high, while cement
+      counters showed intermittent accumulation.
 
 
 Nvidia
@@ -10680,6 +10708,13 @@ Viceroy Hotels
       and they have brought the stock close to its 52-week high. 'These are
       not wealth creators - they are stocks that are like boarding a running
       bus and getting off a running bus.'
+
+
+Vidya Wires
+------------------------------------------------------------------------------
+  2026-12-04  [Sell]  (level: caller average Rs 117; down 40%)
+      Kutumba Rao described the stock as speculative and lacking strong
+      fundamentals after rising with the wires-and-cables sector wave.
 
 
 Vikram Engineering

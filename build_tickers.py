@@ -92,6 +92,7 @@ OVERRIDES = {
     "Rallis India": "RALLIS.NS",
     "Morepen Labs": "MOREPENLAB.NS",
     "FirstCry": "FIRSTCRY.NS",                 # = Brainbees Solutions; brand-name search misses it
+    "Crompton Greaves Consumer Electricals": "CROMPTON.NS",  # exact daily-call variant
 }
 
 # Curated sector by Yahoo symbol. Yahoo's sector API (quoteSummary/v7) 401s from

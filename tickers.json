@@ -6517,5 +6517,21 @@
     "last_close": 1912.0,
     "currency": "INR",
     "sector": "Industrials"
+  },
+  "Bajaj Electricals": {
+    "symbol": "BAJAJELEC.NS",
+    "yahoo_name": "BAJAJ ELECT.LTD",
+    "priceable": true,
+    "last_close": 277.2,
+    "currency": "INR",
+    "sector": "Consumer Cyclical"
+  },
+  "Crompton Greaves Consumer Electricals": {
+    "symbol": "CROMPTON.NS",
+    "yahoo_name": null,
+    "priceable": true,
+    "last_close": 191.25,
+    "currency": "INR",
+    "sector": "Consumer Cyclical"
   }
 }

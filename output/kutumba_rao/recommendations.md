@@ -5,6 +5,13 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| NCC | Accumulate | caller at a loss | Average only with a year-plus horizon. | 2026-12-04 | 17 | Hold x11, Accumulate x3, Add x1, Watch x1, Buy x1 |
+| Ashok Leyland | Hold | caller at a loss | Hold the existing position. | 2026-12-04 | 7 | Hold x4, Buy x1, Wait x1, Buy on dips x1 |
+| Nuvoco Vistas | Hold | about Rs 355 versus Rs 400 52-week high | Hold the existing position. | 2026-12-04 | 3 | Hold x3 |
+| Cochin Shipyard | Hold | caller down 23% | Hold the existing position. | 2026-12-04 | 2 | Hold x2 |
+| Crompton Greaves Consumer Electricals | Watch | at a 52-week low; caller down about 25% | Wait for Q3 results before deciding. | 2026-12-04 | 1 | Watch x1 |
+| JWL | Sell | not stated | Sell on rallies. | 2026-12-04 | 1 | Sell x1 |
+| Vidya Wires | Sell | caller average Rs 117; down 40% | Sell on rallies. | 2026-12-04 | 1 | Sell x1 |
 | Hindware Home Innovation | Hold | caller average Rs 238 | Existing holders may wait until the demerger is completed; do not buy solely for the demerger. | 2026-12-02 | 3 | Hold x2, Watch x1 |
 | Viyash Scientific | Hold | caller average Rs 260; confirmation above Rs 260-Rs 270 | Wait through the next quarterly result and hold with patience. | 2026-12-02 | 1 | Hold x1 |
 | Rain Industries | Hold | caller down 20% | Hold the existing position. | 2026-12-02 | 1 | Hold x1 |
@@ -75,7 +82,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | ICICI Bank | Buy | — | A definite good bet among stronger banks. | 2026-11-20 | 2 | Buy x2 |
 | Piramal Finance | Accumulate | — | Prefer larger NBFCs and remain invested. | 2026-11-20 | 1 | Accumulate x1 |
 | Gold ETF | Avoid | gold near $3,500 per ounce | Avoid a short-horizon fresh purchase; another 5%-10% correction is possible. | 2026-11-20 | 1 | Avoid x1 |
-| NCC | Hold | Rs 229 | Hold; consider fresh purchases only after momentum returns. | 2026-11-18 | 16 | Hold x11, Accumulate x2, Add x1, Watch x1, Buy x1 |
 | Kaynes Technology | Avoid | — | Avoid immediately after heavy short-selling following the results. | 2026-11-18 | 2 | Watch x1, Avoid x1 |
 | Birla Corporation | Hold | — | Hold despite a 20% caller loss. | 2026-11-18 | 2 | Hold x2 |
 | JM Financial | Hold | Rs 113 | Hold despite current weakness near Rs 113. | 2026-11-18 | 2 | Hold x2 |
@@ -193,7 +199,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Ganesh Ecosphere | Hold | current levels | Hold for the two- to three-year horizon while monitoring results. | 2026-09-23 | 1 | Hold x1 |
 | Pace Digitek | Watch | current levels | Expected to remain active. | 2026-09-22 | 4 | Hold x2, Buy x1, Watch x1 |
 | Ashoka Buildcon | Hold | caller down 30% | Patience is required; do not expect rapid new-age-stock momentum. | 2026-09-22 | 2 | Hold x2 |
-| Nuvoco Vistas | Hold | corrected after moving from about Rs 330 to Rs 450 | Hold at least through the Q2 result. | 2026-09-22 | 2 | Hold x2 |
 | Pine Labs | Watch | current levels | Expected to see active stock-specific trade. | 2026-09-22 | 1 | Watch x1 |
 | SPAL Semiconductor | Avoid | current levels | Avoid this speculative, name-driven semiconductor counter. | 2026-09-22 | 1 | Avoid x1 |
 | Spandana Sphoorty | Sell | about Rs 220; caller down 70% | Exit rather than average because better microfinance and NBFC choices exist. | 2026-09-22 | 1 | Sell x1 |
@@ -275,7 +280,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | BCL Industries | Avoid | 36-37 | Avoid at current levels because speculation is excessive and performance has disappointed. | 2026-08-31 | 1 | Avoid x1 |
 | Shreeji Shipping Global | Hold | stop 600 | Hold for now with a stop-loss at Rs 600, but treat the operator-driven counter cautiously. | 2026-08-31 | 1 | Hold x1 |
 | Biocon | Buy | ~518 | Buy on declines and hold; immediate averaging is not necessary. | 2026-08-27 | 7 | Buy x3, Watch x2, Accumulate x1, Add x1 |
-| Ashok Leyland | Hold | entry 160, current ~180 | Continue holding; there is no need to sell. | 2026-08-27 | 6 | Hold x3, Buy x1, Wait x1, Buy on dips x1 |
 | AGI Greenpac | Hold | entry 935 | Be patient and do not panic over the 25% loss. | 2026-08-27 | 6 | Hold x4, Buy x2 |
 | Reliance Industries | Hold | entry 1400 | Hold through the current large-cap consolidation. | 2026-08-27 | 4 | Hold x2, Add x1, Accumulate x1 |
 | KPI Green Energy | Hold | ~320 | Do not sell near the 52-week low. | 2026-08-27 | 3 | Hold x2, Add x1 |
@@ -856,10 +860,9 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Macrotech Developers (Lodha) | Watch | — | Best of times likely over; wait, don't rush to buy | 2025-12-09 | 1 | Watch x1 |
 | Anantaraj | Buy | ~500, stop loss 460-470 | Risky buy after recent fall/spike and correction | 2025-12-09 | 1 | Buy x1 |
 | Poonawalla | Buy | ~450 | NBFC strength; medium-term view, no big short-term gains | 2025-12-09 | 1 | Buy x1 |
-| Cochin Shipyard | Hold | fresh buy ~1400 | Fundamentally sound but bought high; don't average | 2025-12-09 | 1 | Hold x1 |
 | Shiva Cement | Hold | — | JSW Group link supports it; hold, exit after Q3 if no improvement | 2025-12-09 | 1 | Hold x1 |
 | Meesho IPO | Sell | — | Sell for listing profits | 2025-12-09 | 1 | Sell x1 |
 | IndiGo | Avoid | — | Flight-cancellation chaos; big negative, possible 14-15% correction | 2025-12-05 | 1 | Avoid x1 |
 | Transformers and Rectifiers | Sell | — | Negative news, weak Sept result; exit on rallies | 2025-12-05 | 1 | Sell x1 |
 
-_Total stocks: 856._
+_Total stocks: 859._
