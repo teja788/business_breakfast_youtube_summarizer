@@ -5,6 +5,7 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| Morepen Laboratories | Hold | — | Hold for now; if it is only a speculative trading position, exit into a rally after the recent speculative activity fizzled out. | 2026-12-09 | 1 | Hold x1 |
 | Bajaj Electricals | Hold | — | Hold only with an extremely long-term horizon; otherwise exit into a rally because the stock is in a strong downtrend and recent quarterly results have been flat. | 2026-12-04 | 1 | Hold x1 |
 | Infibeam Avenues | Avoid | — | Avoid unless the investor has a high risk appetite; execution has not matched management commentary over the last two to three years. | 2026-12-02 | 1 | Avoid x1 |
 | FirstCry | Buy | — | Suitable only for an extremely long-term investor who believes in India's infant-products theme; it is not a short-term call. | 2026-12-02 | 1 | Buy x1 |
@@ -424,4 +425,4 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | KNR Construction | Hold | — | Infra stocks in consolidation/downtrend for 18 months; order book strong; hold at current price, rally possible after budget as govt infra focus rises | 2025-12-05 | 1 | Hold x1 |
 | BF Utilities | Hold | — | Decent company, corrected in this price range; hold for next one year if long term, exit on rallies if short-term trading | 2025-12-05 | 1 | Hold x1 |
 
-_Total stocks: 418._
+_Total stocks: 419._

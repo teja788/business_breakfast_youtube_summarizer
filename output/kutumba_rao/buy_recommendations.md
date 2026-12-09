@@ -5,7 +5,9 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
-| NCC | Accumulate | caller at a loss | Average only with a year-plus horizon. | 2026-12-04 | 5 | Accumulate x3, Add x1, Buy x1 |
+| NCC | Accumulate | caller average Rs 189; stated first target Rs 170-Rs 180 | Average and hold for a medium-term return. | 2026-12-09 | 6 | Accumulate x4, Add x1, Buy x1 |
+| ASK Automotive | Buy | about 5%-10% below a recent 52-week high | Buy at a carefully chosen technical entry level. | 2026-12-09 | 1 | Buy x1 |
+| NTPC | Buy | caller average Rs 350; about 10-12 times earnings | Buy for the long term; existing holders can hold. | 2026-12-08 | 7 | Buy x6, Accumulate x1 |
 | Acutaas Chemicals | Buy | on declines | Buy on declines rather than chase the current sharp rally. | 2026-11-30 | 2 | Accumulate x1, Buy x1 |
 | Kanohar Electricals | Buy | Rs 850-Rs 900 | Prefer buying closer to Rs 900 for a greater margin of safety. | 2026-11-30 | 2 | Buy x2 |
 | Siemens Energy India | Accumulate | closer to Rs 3,000 | Hold existing shares and accumulate fresh positions near Rs 3,000. | 2026-11-30 | 1 | Accumulate x1 |
@@ -109,7 +111,6 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Endurance Technologies | Buy | — | Good large-cap stock. Check entry point carefully before buying. | 2026-08-20 | 1 | Buy x1 |
 | Deepak Nitrite | Buy | — | Good stock but dead-cat-bounce-like bounces recently. Check entry point carefully. | 2026-08-20 | 1 | Buy x1 |
 | IndiaMART | Buy | — | Good stock but dead-cat-bounce-like bounces recently. Check entry point carefully. | 2026-08-20 | 1 | Buy x1 |
-| NTPC | Buy | — | Stable PSU Maharatna with good dividend yields. Definitely buy with a 3-5 year horizon. | 2026-08-19 | 6 | Buy x5, Accumulate x1 |
 | BSE Ltd | Buy | — | Contrarian buy on weakness ahead of NSE IPO. Multiple brokerage downgrades are a game; stock should rebound from lower levels. | 2026-08-19 | 1 | Buy x1 |
 | Laser Power | Accumulate | — | Attractive recent IPO in power cables/conductors. Good demand. Accumulate on dips, but limited history so be cautious. | 2026-08-19 | 1 | Accumulate x1 |
 | State Bank of India (SBI) | Buy | — | His pick for bank stocks at the present time. | 2026-08-18 | 3 | Buy x2, Accumulate x1 |
@@ -310,4 +311,4 @@ _Buy = Buy / Add / Accumulate calls only. Price = as stated on the last date sug
 | Anantaraj | Buy | ~500, stop loss 460-470 | Risky buy after recent fall/spike and correction | 2025-12-09 | 1 | Buy x1 |
 | Poonawalla | Buy | ~450 | NBFC strength; medium-term view, no big short-term gains | 2025-12-09 | 1 | Buy x1 |
 
-_Total stocks: 304._
+_Total stocks: 305._

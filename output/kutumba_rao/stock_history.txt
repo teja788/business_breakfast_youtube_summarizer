@@ -5,7 +5,7 @@ Each stock (alphabetical) lists his full comment for every date he
 discussed it. Action = his stance that day; level = as stated then,
 not a live quote.
 
-859 stocks.
+862 stocks.
 
 24,000 Put Option (Nifty)
 ------------------------------------------------------------------------------
@@ -39,6 +39,9 @@ Aavas Financiers
       It has corrected badly from its highs (more than 5 percent off, down to
       about half). At this level he would wait and watch; there is no need to
       buy in a hurry.
+
+  2026-12-08  [Watch]  (level: near a 52-week low)
+      The stock had risen briefly and then slid back toward its 52-week low.
 
 
 AB Capital
@@ -746,6 +749,13 @@ Asian Paints
       was moving toward its 52-week high.
 
 
+ASK Automotive
+------------------------------------------------------------------------------
+  2026-12-09  [Buy]  (level: about 5%-10% below a recent 52-week high)
+      The stock remained strong and resilient and could attempt its 52-week
+      high again.
+
+
 ASMS (Bartronics)
 ------------------------------------------------------------------------------
   2026-06-04  [Avoid]
@@ -804,6 +814,10 @@ Astral
   2026-04-30  [Hold]
       A good large-cap, not a bad stock; short-term market may correct but
       medium-to-long term it will jump; hold.
+
+  2026-12-08  [Hold]  (level: caller average Rs 1,392; base near Rs 1,200)
+      The stock was showing strength after consolidating near its base, while
+      Q2 was good but broadly treated as flat by the market.
 
 
 AstraZeneca Pharma
@@ -1405,6 +1419,9 @@ Birlasoft
   2026-05-21  [Sell]  (level: ~360 (rally))
       Weak, exit on rallies; near 52-wk low; result only slightly better, top
       line flat; technical rally to ~360 possible - exit near there.
+
+  2026-12-08  [Watch]  (level: caller average Rs 546)
+      Kutumba Rao described the stock as weak for now.
 
 
 BLS International
@@ -3339,6 +3356,14 @@ Gujarat Ambuja Exports (GAEL)
       fresh buying advised; if already holding, use a trailing stop and hold.
 
 
+Gujarat Fluorochemicals
+------------------------------------------------------------------------------
+  2026-12-09  [Hold]  (level: caller already in good profit; brokerage target discussed at Rs 8,829)
+      Partial profit-booking to make the remaining position free of cost was
+      acceptable, but Kutumba Rao preferred waiting because fluorochemical
+      companies were doing well and the stock could move further.
+
+
 Gujarat Pipavav Port (GPPL)
 ------------------------------------------------------------------------------
   2026-06-08  [Hold]  (level: ~180)
@@ -3777,6 +3802,10 @@ Himadri Speciality Chemical
       In the same chemicals discussion Kutumba Rao added that there is an
       opportunity in Himadri Speciality too; even if it takes a little time,
       it will also perform.
+
+  2026-12-09  [Watch]  (level: not stated)
+      A strong S&P Global sustainability-assessment rank could attract ESG
+      funds.
 
 
 Himadri Speciality Chemicals
@@ -6757,6 +6786,11 @@ NCC
       infrastructure stocks remained weak and recovery may take longer than
       three to six months.
 
+  2026-12-09  [Accumulate]  (level: caller average Rs 189; stated first target Rs 170-Rs 180)
+      Infrastructure had been ignored despite consistently good results; the
+      stated target is below the caller's cost and is preserved exactly as
+      spoken.
+
 
 NCC (Nagarjuna Construction)
 ------------------------------------------------------------------------------
@@ -7121,6 +7155,11 @@ NTPC
   2026-10-21  [Hold]  (level: caller holds at Rs 185; near a 52-week low)
       Kutumba Rao called NTPC the largest power player and said its yield was
       attractive at the current level.
+
+  2026-12-08  [Buy]  (level: caller average Rs 350; about 10-12 times earnings)
+      NTPC was the country's largest integrated power utility and offered a
+      good yield, though investors should not expect the fast moves seen in
+      power-equipment companies.
 
 
 Nuvoco Vistas
@@ -7504,6 +7543,10 @@ PCBL
       corrected a lot earlier and are recovering again, so rather than booking
       out fully, keep them as trading stocks: book part of the profit
       periodically and hold the balance with a trailing stop loss.
+
+  2026-12-08  [Hold]  (level: caller average Rs 540)
+      The stock had moved from correction into consolidation and demand for
+      its product was slowly improving.
 
 
 Pennar Industries
@@ -8459,6 +8502,10 @@ Sai Parenterals
       Kutumba Rao described the newly listed company as one that long-term
       investors could buy, while avoiding a specific entry level.
 
+  2026-12-08  [Hold]  (level: caller average Rs 470; consolidating around Rs 465-Rs 475)
+      The Australian business and domestic expansion need time to ramp up; an
+      investor without the patience to wait could exit into a small rally.
+
 
 Sai Silks Kalamandir
 ------------------------------------------------------------------------------
@@ -9115,6 +9162,11 @@ SMS Pharmaceuticals
   2026-11-27  [Buy]  (level: near Rs 484; breakout above Rs 535)
       After consolidation, a move above Rs 535 could create potential toward
       Rs 625-Rs 630.
+
+  2026-12-08  [Watch]  (level: around Rs 512 at the open)
+      The CRAMS operation was expected to begin next quarter and the CDMO
+      facility by the second quarter of FY28, with peptides plus CDMO seen as
+      a favourable combination.
 
 
 Solar Industries
@@ -11194,6 +11246,12 @@ Zeal Aqua
   2026-09-16  [Avoid]  (level: about Rs 11; caller cost Rs 16.86)
       Kutumba Rao described it as effectively a penny/trading-company stock
       and not a good investment.
+
+
+Zee Entertainment
+------------------------------------------------------------------------------
+  2026-12-08  [Watch]  (level: caller average Rs 245)
+      Kutumba Rao described the stock as very weak.
 
 
 Zensar Technologies

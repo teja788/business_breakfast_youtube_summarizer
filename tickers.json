@@ -6533,5 +6533,37 @@
     "last_close": 191.25,
     "currency": "INR",
     "sector": "Consumer Cyclical"
+  },
+  "ASK Automotive": {
+    "symbol": "ASKAUTOLTD.NS",
+    "yahoo_name": "ASK AUTOMOTIVE LIMITED",
+    "priceable": true,
+    "last_close": 622.45,
+    "currency": "INR",
+    "sector": "Consumer Cyclical"
+  },
+  "Birlasoft": {
+    "symbol": "BSOFT.NS",
+    "yahoo_name": "BIRLASOFT LIMITED",
+    "priceable": true,
+    "last_close": 310.75,
+    "currency": "INR",
+    "sector": "Technology"
+  },
+  "Gujarat Fluorochemicals": {
+    "symbol": "FLUOROCHEM.NS",
+    "yahoo_name": "GUJARAT FLUOROCHEM LTD",
+    "priceable": true,
+    "last_close": 5579.6,
+    "currency": "INR",
+    "sector": "Basic Materials"
+  },
+  "Zee Entertainment": {
+    "symbol": "ZEEL.NS",
+    "yahoo_name": "ZEE ENTERTAINMENT ENT LTD",
+    "priceable": true,
+    "last_close": 69.0,
+    "currency": "INR",
+    "sector": "Communication Services"
   }
 }

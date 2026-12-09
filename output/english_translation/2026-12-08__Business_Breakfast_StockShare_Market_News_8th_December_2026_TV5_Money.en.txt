@@ -1,0 +1,128 @@
+# Business Breakfast | Stock/Share Market News | 8th December 2026 || TV5 Money
+# Uploaded: 2026-12-08
+# https://youtu.be/naEdfilUieQ
+# Telugu -> English translation by Codex
+
+[Anchor Vasanth:] Good morning. Welcome to Business Breakfast, presented by LIC and One Finger Revolution, Capston Home Services -- all home services in one app.
+
+There are many cues this Tuesday morning, globally and locally. The most important is Brent crude, which is below $90 this morning and trading near $89.41. We recently saw $95-$96, so crude has corrected by more than $6. That is welcome news for the Indian economy and for all of us.
+
+Locally, today is Nifty's Tuesday expiry, and tomorrow the US Federal Reserve will announce its interest-rate decision. The second favourable cue is the US 10-year Treasury yield at 4.987%, below 5%. The third is the dollar index, which was above 105 yesterday morning and is now near 104.6. Every day some favourable factor is helping the market and turning that day's direction positive.
+
+Nifty again came very close yesterday to the crucial 26,000 mark, which has become a very large barrier. Can it cross and hold 26,000 this morning? It briefly came there earlier and retreated. We must monitor the data daily because the environment around us keeps changing.
+
+US equities closed lower last night: Nasdaq fell 1.5% and the S&P 500 fell 1.1%. This too can help us because India is now an AI-hedge market, a central destination for the anti-AI trade. Whenever the AI trade reverses, India benefits. We saw the IT index and IT stocks behave very strongly yesterday. The index rose 4.6%, Coforge 6.1%, Tech Mahindra 5.3%, HCL Tech 5%, LTIMindtree 4.9%, and Mphasis, TCS and Infosys at least 3%; only Wipro rose less, at 2.77%. The IT index gained about 1,500 points. Since July 1, IT stocks from Wipro to Coforge have recovered roughly 20%-60%, depending on the stock.
+
+This is the anti-AI trade, but the broader narrative around IT services has also changed. At the start of the year we discussed an existential threat and said these companies might have to change their business models merely to survive. Now post-quantum cryptography protocols have entered the picture. Even companies that enthusiastically embraced AI are viewing it more cautiously and saying implementation must slow down. AI-model makers such as OpenAI and Anthropic themselves say AI should not be implemented this quickly because it could threaten systems and even human survival. The IT-services narrative is therefore moving from an existential threat and AI-led outsourcing to "structural recomposition."
+
+The Philadelphia Semiconductor Index fell 4%. Nvidia lost 5.5% after criticism that Jensen Huang and the company had managed risk poorly. AMD fell 5%, SanDisk 11.5%, Intel 5% and Micron 7%. Tesla fell 11% after Elon Musk reportedly decided against a Tesla-SpaceX merger. The AI trade has become a fear trade in those stocks, which is favourable for the Indian market and Indian IT.
+
+Japan's economy is weakening; its GDP was below expectations because of weak spending. Korea and Taiwan, where only a few stocks dominate the market, are also weak. By contrast, India has a well-diversified economy and sector participation, including pharma, chemicals, defence and aerospace. The focus has shifted away from AI and data centres. Indian markets are therefore in a position to outperform others and can head beyond 26,000 toward record highs, although momentum and sector leadership will keep changing.
+
+Until recently, data-centre stocks such as Netweb Technologies, E2E Networks, HFCL and Sterlite Technologies, and related companies such as KRN Heat Exchanger and Transformers & Rectifiers, dominated. Now preference has shifted to CDMO names such as Laurus Labs, Divi's Laboratories and Acutaas Chemicals. Every sector develops a narrative and reaches peak valuations. Data-centre stocks previously traded above 100 times earnings; pharma now shows a similar pattern. People say one must look at three-to-five-year forward earnings rather than a trailing P/E of 110. We hear the same argument in every rotation. Retail investors should remain careful, book some profit near peak valuations and not be swept away by the rush. Love for a sector can disappear suddenly.
+
+Precision-engineering stocks performed very well and then corrected. New names such as Unimech and Jyoti CNC replaced earlier favourites. That is normal. In defence, a consortium of Bharat Forge, BEML and Data Patterns has won a Rs 15,000 crore fighter-jet project. Defence is a decade-long opportunity, and the companies can perform better going forward, though the winning stocks will rotate. At one time HAL and BEL lead; at another, BEML, Data Patterns, Solar Industries or Apollo Micro Systems may perform.
+
+Small caps have outperformed mid caps over the last few sessions. Capston was spectacular yesterday: from around Rs 600 ahead of its split, it crossed Rs 700. Viewers' interest contributed, but craze and reality are different. A craze does not continue forever. Fortunately, every purchase level in Capston has so far been profitable, but any stock can reverse. Position sizing and risk management must guide every investment.
+
+Let us speak with the analyst. Kutumba Rao garu, this Tuesday expiry appears set for a positive opening based on GIFT Nifty. Will markets trade in profit all day, and how will the cash-market changes affect today?
+
+[Kutumba Rao:] The cash-market method changed yesterday, Vasanth garu, and the first day went smoothly. Today is the first settlement under the new system, so we must see how the market reacts. If Nifty attempts 26,000 in the morning and holds above it, the market may enter a new orbit and could attempt its lifetime high in this series.
+
+For now there are more positive signals. The anti-AI trade in the US and renewed interest across Indian IT stocks suggest that the current rally may sustain. Sector rotation can keep the market standing. Markets never move exactly as we expect, however, and chart their own path. After today's expiry test, we should have more clarity on whether the new cash-market structure will hold permanently.
+
+The rupee strengthened by almost 25 paise yesterday to 92.73. As long as it shows strength, I do not expect aggressive FII selling. FIIs sold only modestly yesterday, while domestic institutions bought more than Rs 3,000 crore. FIIs bought aggressively through the end of November and the first couple of December sessions; they may simply be pausing to breathe. Their net buying over the last six weeks has been very large and is what supported the market.
+
+It is difficult to say how long the IT rally will continue, but the worst appears to be over for the sector. We said that when TCS was near Rs 2,000, and it has risen almost 25% from there. Several beaten-down large caps, including HDFC Bank, have also jumped nearly 25% selectively.
+
+Activity has not disappeared from small and mid caps, but the sectors and season have changed, and buying is selective. Breadth was almost flat yesterday: about 1,903 advances against as many as 1,715 declines. There were around 130 stocks at 52-week highs and as many as 85 at lows. Watch this churn carefully ahead of third-quarter results. Some stocks will benefit and some will weaken.
+
+The pre-open may be strong despite weak US markets. Tomorrow, however, our market will take direction from the US reaction to the Fed decision and then from Asian markets. I do not expect very aggressive trading or very high volumes today even if Nifty trades above 26,000.
+
+VIX declined modestly but remains near 15. A move toward 14 would suggest a sustainable rally, though we must see whether that happens. Aggressive call open interest is at 26,000 and call writing is visible at 26,200, creating heavy resistance across 26,000-26,200. The highest put interest has shifted from 25,500 to 25,700, making 25,700 a major support. Bank Nifty remains on its own path; the highest call interest is at 65,000 and suggests that even with rotation it may not weaken quickly.
+
+PCR has risen slowly from 0.89 on Friday to 1.19 in two sessions. Watch carefully: near 1.4, profit-booking may appear. Speculative longs were visible in Acutaas Chemicals, Tata Elxsi, L&T Finance and Manappuram. We said around Tata Elxsi's last result that the worst appeared over; yesterday some of its options appreciated 150%-200%. Short build-up was visible in Apar Industries, KFin Technologies, Pidilite Industries and Jubilant FoodWorks. Conviction delivery buying appeared in United Spirits, Alkem, JSW Energy and Britannia.
+
+Liquor stocks may become active as Carlsberg's IPO approaches; watch its pricing. OYO is another main-board IPO to observe. At around Rs 12-Rs 13, it is the lowest-priced main-board IPO in about a decade; the last comparable issue may have been a railway stock at Rs 19. Understand that most of the money raised will be used to clear debt.
+
+VA Tech Wabag may see news-led activity because it is building a separate platform for municipal water. Municipal corporations may use municipal bonds to focus more on sanitation and water, making the company more aggressive in bidding. Endurance Technologies announced a new unit, and Centum Electronics signed a deal with Rafael.
+
+The most important deal is the Rs 15,000 crore fifth-generation fighter-jet project won by Bharat Forge, BEML and Data Patterns. Surprisingly, the PSU partner is BEML, an earth-moving-equipment company, rather than BDL or BEL; perhaps its metallurgical skills are the reason. Dilip Buildcon may be active after a fresh order. AU Small Finance Bank has a QIP at Rs 992 after recently showing considerable strength. Fortis Healthcare made a large Rs 2,333 crore deal to acquire Gleneagles; the stock should eventually respond positively even if it is initially weak. Watch block deals in newer companies such as Corona Remedies.
+
+Also watch LG Electronics, which is starting a smart-solutions motor-vehicle facility in Sri City. We earlier gave it as an investment idea near Rs 1,500. It is a good stock, another Maruti-type company. TIPS is moving toward delisting at Rs 400; we have not seen many delistings lately, so watch it.
+
+Just as Capston rose before its split record date, Bosch was widely ignored. We mentioned it below Rs 50,000 because of its split and bonus; yesterday it reached an all-time high near Rs 56,800. Fundamentally good companies with splits or bonuses can see smart movement before the record date.
+
+Overall, stay invested and buy on declines; there is no need to rush to sell. Use a distant trailing stop-loss to protect profits. In stocks with very large gains, booking about 25% of the profit and making the remainder free of cost is advisable.
+
+SMS Pharmaceuticals may also be active. Its CRAMS operation is expected to start next quarter and its CDMO facility may be fully ready by the second quarter of FY28. It will be the third major company entering peptides. It may cross its 52-week high and move further; watch it. We saw a similarly large move in Laurus yesterday. CDMO plus peptides could be a very good combination for pharma companies.
+
+[Anchor Vasanth:] SMS Pharma may strengthen investors' portfolios; it has already given good returns over the last few years. We will see what happens. Many viewers sent messages about Capston. Bhavani Shankar thanked us for strengthening his portfolio by a tonne through Capston.
+
+The credit belongs entirely to management, which is moving the company forward well. Confidence from several celebrity investors has also been visible. The market sees home services as a game changer. With the record date and stock split, the counter is preparing for corporate action.
+
+Let us take a break. Afterward, we will see whether Kranthi has joined and speak with Ramakrishna. The pre-open is positive: Nifty is up around 48-50 points, while Bank Nifty and Sensex are positive. The rupee has strengthened further to 92.59 against the dollar.
+
+Ramakrishna garu, this is an important Tuesday-expiry trading day. How should one trade?
+
+[Ramakrishna:] This is the first expiry after the cash-market changes. Contracts and instruments expiring today will still close at 3:30 p.m.; only the non-expiring monthly and next-week contracts will remain available until 3:45. Expiry traders should not face a problem because the last 30-minute average price will be available and they can remain in the expiring contracts until the final minute.
+
+Technically, for the first time in seven or eight months Nifty's 50-SMA is poised to cross its 200-SMA. It almost touched and crossed yesterday and may move above today. This is called a golden crossover. After such a crossover, the scenario generally holds for at least four or five months. Markets may therefore be exciting over the next four to five months, crossing all-time highs and then possibly giving another 5%-6% index return.
+
+Bank Nifty had the crossover about ten sessions ago and Sensex two days ago; Nifty may do so today. Our markets appear to be moving back into a mildly bullish phase after consolidation. Bank Nifty underperformed slightly yesterday, while Nifty rose 0.87%, particularly because of a strong rally in the last half hour. We had identified 25,800 as resistance and suggested short attempts there. It offered a couple of intraday opportunities before crossing the level in the final 30 minutes.
+
+Momentum indicators are firming after softening over several sessions. RSI has reached around 65, and although MACD is below its reference line, it is turning upward. Nifty's bullish case is returning. Bank Nifty still appears to be consolidating, although some smaller banks performed well yesterday. Crude near $89 is a relief for India and the market. Buy-on-dips mode remains steady; every dip is becoming a buying opportunity.
+
+Open interest suggests resistance at 26,200. Put support has moved upward from 25,500 to 25,750, so 25,750 appears to be confirmed support for today.
+
+[Anchor Vasanth:] Bharat Forge, BEML and Data Patterns are all higher at the open: Data Patterns 7%, Bharat Forge 4.5% and BEML 3.5%. This AMCA order creates a second fighter-jet manufacturing entity besides HAL. The consortium beat Tata Advanced Systems and another consortium of L&T, BEL and Dynamatic Technologies as the lowest bidder. The three winning stocks will benefit at the open.
+
+Let us take a caller.
+
+[Caller 1:] I am stuck in Sai Parenterals at Rs 470. Please discuss it. I also have a general doubt: whenever I buy a stock it falls; when it returns to my purchase price I sell, and then it rises. It happened with HDFC Bank too. How should this be managed?
+
+[Anchor Vasanth:] You are entirely responsible; your behaviour and mindset are the cause. When a fundamentally good, quality company falls after you buy it, you become afraid. When it rises back to your price, you sell, and then regret it as it keeps rising. This is a common retail-investor tendency. Behavioural control is important. Decide whether your annual target is 10%, 12% or 15%, and retain conviction. Investors who panic by looking at the price every day cannot remain in the market.
+
+Kutumba Rao garu, would you add anything?
+
+[Kutumba Rao:] There is little to add. Markets are an emotional game. Entering without homework lets fear and greed carry you away, making you book losses or fail to hold profits. This happens even to people regarded as very large investors. Change the pattern through meditation or, if necessary, counselling from a market psychologist.
+
+[Anchor Vasanth:] What about Sai Parenterals? When can it leave this Rs 465-Rs 475 band?
+
+[Kutumba Rao:] It is consolidating, so we have to wait. The IPO came near Rs 400, and we said it was a good IPO in which one could invest. Many did not invest then because the market was weak. Once it started rising, many bought at higher levels around Rs 550-Rs 600, and the stock went straight to Rs 700. Sanity and consolidation arrived after the first results.
+
+When a stock corrects, people immediately panic and ask whether the best times are over. We need to give it two or three quarters. The promoter has appeared on our show and explained how the Australian business is ramping up and what expansion is planned here. Give the company a chance. If you lack the courage, exit on a small rally and move to a stock with momentum; nothing can be done if you remain afraid after buying.
+
+[Anchor Vasanth:] Patience is needed. We saw similar weakness in Laurus Labs, which tested patience for a year and a half or two years before delivering strong returns. I am not saying Sai Parenterals will do exactly the same, but it is a good company and the promoter appears sincere. The market may take time to notice and reward that work.
+
+After the break, Nifty moved from a positive opening to a 17-20 point loss, while Bank Nifty remained strong with a 240-point gain. Banking stocks may outperform today, although yesterday's roughly 190-point cash-market gain also needs to be adjusted. Data Patterns and the other consortium stocks opened strongly. Anthem Biosciences corrected 9%. Adani Power fell 4% after a large block trade in which domestic mutual funds bought and a foreign investor sold.
+
+Among Nifty gainers were Shriram Finance, Grasim Industries, Asian Paints, InterGlobe Aviation, Hindustan Unilever and Eicher Motors. Selling appeared in Tech Mahindra, BEL, TCS, HCL Tech and NTPC. Mid-cap losers included Wockhardt, Adani Power, Tech Mahindra, Tata Elxsi, BEL, Neuland Laboratories, Nuvama, Mphasis, Chambal Fertilisers, Max Healthcare and HCL Tech. Data Patterns was up 10%, Afcons Infrastructure 6.5% and Bharat Forge almost 6%; IFCI, Godrej Properties, Fortis Healthcare, Ola Electric, Swan Energy, Signature Global, Force Motors and DB Realty were also higher. Breadth favoured advances.
+
+Ramakrishna garu, any trading idea?
+
+[Ramakrishna:] Although the headline is flat, the market is technically strong. Attempt a long near 25,850; there is no need to short today. Treat any dip as a buying opportunity with a 50-point stop-loss. Stock-specifically, attempt BPCL with a Rs 12 positional stop-loss. Falling crude may allow BPCL to rise; this positional trade can be held for a few months.
+
+[Anchor Vasanth:] Local stocks SMS Pharma at Rs 512, Avantel, MosChip and Apollo Micro Systems opened positively; Apollo Micro Systems was almost 2% higher.
+
+Sunil Kalkota sent only a thank-you message and requested a 24-hour Telugu business channel. D.V. Ramana Rao says he made a Rs 5 lakh single payment into SBI Life and it reaches its payment date on January 24. We do not know the scheme; perhaps it is a ULIP. Check the invested amount and current profit. Banks often redirect customers toward products carrying obligations for the bank, so be careful with such schemes.
+
+J.V. Murthy asks Ramakrishna to suggest one breakout stock every day. We will focus more on stock-specific ideas; Ramakrishna gave one today.
+
+Ganapathi bought PCBL at Rs 540. Can he hold or average it? Kutumba Rao garu?
+
+[Kutumba Rao:] Hold it. The stock entered a corrective mode and is now consolidating. It is a good stock, and demand for its product is slowly improving. Hold.
+
+[Anchor Vasanth:] Vidyasagar bought Astral at Rs 1,392. Can he add for the long term?
+
+[Kutumba Rao:] Astral is showing good strength. Definitely hold it. Fresh buying should be done at support levels. It has already come close to the bottom and consolidated after forming a base near Rs 1,200. If you ask me, buy only after seeing the next quarter, Q3, results. Q2 was good enough, but the market broadly treated it as flat.
+
+[Anchor Vasanth:] Srinath holds NTPC from Rs 350 and is also at a loss in CESC and Adani Power. Can he add? Power-generation companies are not the market's preferred theme now; interest is in power-equipment companies such as TD Power, Quality Power and KSH International. Kutumba Rao garu, can these generation companies be bought here?
+
+[Kutumba Rao:] There is value in power-generation companies, without doubt, but patience is required. Ultimately, who buys the equipment from the power-equipment companies? These same generators. Examine their capex and operations carefully. NTPC is the country's largest integrated power utility. It offers a good yield and the stock has reached an attractive 10-12 times earnings. Buy for the long term; if you already own it, hold. Do not expect the fast moves seen in power-equipment companies.
+
+[Anchor Vasanth:] Venkat Rao holds Birlasoft at Rs 546, Zee at Rs 245 and Aavas Financiers. Should he hold or exit?
+
+[Kutumba Rao:] All three are weak for now, without doubt. Zee is very weak. Aavas recently rose and then slid back toward a 52-week low. Reshuffle the three positions around the results.
+
+[Anchor Vasanth:] Nifty is currently positive, but all the strength is in Bank Nifty, our index of the morning. Thank you, Kutumba Rao garu and Ramakrishna garu. This concludes today's Breakfast show. Thank you for watching.
