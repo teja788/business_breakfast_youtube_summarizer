@@ -5,6 +5,9 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| NCC | Hold | — | Do not average; hold until a possible pre-Budget infrastructure rally, then exit and rotate into better-performing sectors. | 2026-12-10 | 5 | Hold x3, Avoid x1, Accumulate x1 |
+| Tata Power | Hold | — | Long-term investors should hold; medium- or short-term holders can exit into a bottom-fishing rally and shift to stronger sectors. | 2026-12-10 | 1 | Hold x1 |
+| Crompton Greaves Consumer Electricals | Hold | — | The stock is attractive at current valuations; medium- or short-term holders can exit into a bottom-fishing rally and shift to performing sectors and companies. | 2026-12-10 | 1 | Hold x1 |
 | Morepen Laboratories | Hold | — | Hold for now; if it is only a speculative trading position, exit into a rally after the recent speculative activity fizzled out. | 2026-12-09 | 1 | Hold x1 |
 | Bajaj Electricals | Hold | — | Hold only with an extremely long-term horizon; otherwise exit into a rally because the stock is in a strong downtrend and recent quarterly results have been flat. | 2026-12-04 | 1 | Hold x1 |
 | Infibeam Avenues | Avoid | — | Avoid unless the investor has a high risk appetite; execution has not matched management commentary over the last two to three years. | 2026-12-02 | 1 | Avoid x1 |
@@ -39,7 +42,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Energy Infrastructure Trust | Buy | — | Suitable for an investor specifically seeking an InvIT with a decent distribution yield. | 2026-11-26 | 1 | Buy x1 |
 | Cochin Shipyard | Accumulate | — | Accumulate slowly for two to three years; order execution is long-cycle and fresh orders are encouraging. | 2026-11-25 | 8 | Add x3, Accumulate x2, Watch x1, Hold x1, Buy x1 |
 | Infosys | Hold | — | Hold despite recent underperformance because valuation is attractive. | 2026-11-25 | 7 | Hold x4, Watch x1, Buy x1, Accumulate x1 |
-| NCC | Accumulate | — | Hold and, with patience, accumulate at attractive valuation for a possible pre-budget infra rally. | 2026-11-25 | 4 | Hold x2, Avoid x1, Accumulate x1 |
 | Sai Parenterals | Add | — | Continue holding and add slowly on dips while tracking execution of acquisition and earnings guidance. | 2026-11-25 | 3 | Buy x2, Add x1 |
 | Mazagon Dock Shipbuilders | Hold | — | Do not sell merely to switch to GRSE; both are fundamentally attractive. | 2026-11-25 | 3 | Hold x2, Buy x1 |
 | Jio Platforms | Buy | — | Fresh capital may be invested for its stable post-listing performance and potential FII interest. | 2026-11-25 | 3 | Buy x3 |
@@ -425,4 +427,4 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | KNR Construction | Hold | — | Infra stocks in consolidation/downtrend for 18 months; order book strong; hold at current price, rally possible after budget as govt infra focus rises | 2025-12-05 | 1 | Hold x1 |
 | BF Utilities | Hold | — | Decent company, corrected in this price range; hold for next one year if long term, exit on rallies if short-term trading | 2025-12-05 | 1 | Hold x1 |
 
-_Total stocks: 419._
+_Total stocks: 421._
