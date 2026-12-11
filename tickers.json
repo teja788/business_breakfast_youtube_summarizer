@@ -6565,5 +6565,21 @@
     "last_close": 69.0,
     "currency": "INR",
     "sector": "Communication Services"
+  },
+  "Indo-MIM": {
+    "symbol": "INDOMIM.NS",
+    "yahoo_name": "INDO-MIM LIMITED",
+    "priceable": true,
+    "last_close": 1434.9,
+    "currency": "INR",
+    "sector": "Industrials"
+  },
+  "RBL Bank": {
+    "symbol": "RBLBANK.NS",
+    "yahoo_name": "RBL BANK LIMITED",
+    "priceable": true,
+    "last_close": 413.05,
+    "currency": "INR",
+    "sector": "Financial Services"
   }
 }

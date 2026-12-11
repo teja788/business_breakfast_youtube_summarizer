@@ -5,6 +5,11 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| NSE | Add | — | Add the unlisted shares on dips. | 2026-12-11 | 3 | Buy x1, Hold x1, Add x1 |
+| Astra Microwave | Add | — | The stock is strong and consolidating near Rs 1,800; add slowly on dips, with about Rs 1,500 a good level. | 2026-12-11 | 1 | Add x1 |
+| Indo-MIM | Add | — | The stock has held strongly above Rs 1,400; add near Rs 1,300 if a market reaction brings a correction. | 2026-12-11 | 1 | Add x1 |
+| Ujjivan Small Finance Bank | Hold | — | Private banks require patience ahead of possible post-Budget M&A activity; do not add fresh, but hold an existing position. | 2026-12-11 | 1 | Hold x1 |
+| RBL Bank | Hold | — | Private banks require patience ahead of possible post-Budget M&A activity; do not add fresh, but hold an existing position. | 2026-12-11 | 1 | Hold x1 |
 | NCC | Hold | — | Do not average; hold until a possible pre-Budget infrastructure rally, then exit and rotate into better-performing sectors. | 2026-12-10 | 5 | Hold x3, Avoid x1, Accumulate x1 |
 | Tata Power | Hold | — | Long-term investors should hold; medium- or short-term holders can exit into a bottom-fishing rally and shift to stronger sectors. | 2026-12-10 | 1 | Hold x1 |
 | Crompton Greaves Consumer Electricals | Hold | — | The stock is attractive at current valuations; medium- or short-term holders can exit into a bottom-fishing rally and shift to performing sectors and companies. | 2026-12-10 | 1 | Hold x1 |
@@ -116,7 +121,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Eternal | Hold | — | Continue to hold. | 2026-11-04 | 2 | Add x1, Hold x1 |
 | NIBE | Hold | — | Hold while it consolidates because the long-term outlook remains good. | 2026-11-04 | 2 | Hold x2 |
 | Lalithaa Jewellery | Hold | — | Continue to hold for now. | 2026-11-04 | 2 | Add x1, Hold x1 |
-| NSE | Hold | — | Hold without fear; long-term investors should treat any sharp decline after the mixed quarter as a buying opportunity. | 2026-11-04 | 2 | Buy x1, Hold x1 |
 | Escorts Kubota | Hold | — | Hold for now and exit on a rally rather than booking the caller's 31% loss immediately; the company is fundamentally strong, though tractor sales and medium-term conditions remain soft. | 2026-11-04 | 1 | Hold x1 |
 | Anant Raj | Hold | — | Hold for now; after the demerger, sell the real-estate shares and retain the data-center shares. | 2026-11-04 | 1 | Hold x1 |
 | BEML | Hold | — | Hold and buy on dips. | 2026-11-04 | 1 | Hold x1 |
@@ -427,4 +431,4 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | KNR Construction | Hold | — | Infra stocks in consolidation/downtrend for 18 months; order book strong; hold at current price, rally possible after budget as govt infra focus rises | 2025-12-05 | 1 | Hold x1 |
 | BF Utilities | Hold | — | Decent company, corrected in this price range; hold for next one year if long term, exit on rallies if short-term trading | 2025-12-05 | 1 | Hold x1 |
 
-_Total stocks: 421._
+_Total stocks: 425._

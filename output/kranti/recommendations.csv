@@ -1,4 +1,9 @@
 Stock,Latest action,Price/level,Summary,First suggested,Last suggested,Times suggested (days),Action history,All dates
+NSE,Add,,Add the unlisted shares on dips.,2026-09-22,2026-12-11,3,"Buy x1, Hold x1, Add x1","2026-09-22,2026-11-04,2026-12-11"
+Astra Microwave,Add,,"The stock is strong and consolidating near Rs 1,800; add slowly on dips, with about Rs 1,500 a good level.",2026-12-11,2026-12-11,1,Add x1,2026-12-11
+Indo-MIM,Add,,"The stock has held strongly above Rs 1,400; add near Rs 1,300 if a market reaction brings a correction.",2026-12-11,2026-12-11,1,Add x1,2026-12-11
+Ujjivan Small Finance Bank,Hold,,"Private banks require patience ahead of possible post-Budget M&A activity; do not add fresh, but hold an existing position.",2026-12-11,2026-12-11,1,Hold x1,2026-12-11
+RBL Bank,Hold,,"Private banks require patience ahead of possible post-Budget M&A activity; do not add fresh, but hold an existing position.",2026-12-11,2026-12-11,1,Hold x1,2026-12-11
 NCC,Hold,,"Do not average; hold until a possible pre-Budget infrastructure rally, then exit and rotate into better-performing sectors.",2026-07-01,2026-12-10,5,"Hold x3, Avoid x1, Accumulate x1","2026-07-01,2026-11-04,2026-11-12,2026-11-25,2026-12-10"
 Tata Power,Hold,,Long-term investors should hold; medium- or short-term holders can exit into a bottom-fishing rally and shift to stronger sectors.,2026-12-10,2026-12-10,1,Hold x1,2026-12-10
 Crompton Greaves Consumer Electricals,Hold,,The stock is attractive at current valuations; medium- or short-term holders can exit into a bottom-fishing rally and shift to performing sectors and companies.,2026-12-10,2026-12-10,1,Hold x1,2026-12-10
@@ -110,7 +115,6 @@ SCTL [as heard],Hold,,Hold through the result and review it afterward; it can co
 Eternal,Hold,,Continue to hold.,2026-07-27,2026-11-04,2,"Add x1, Hold x1","2026-07-27,2026-11-04"
 NIBE,Hold,,Hold while it consolidates because the long-term outlook remains good.,2026-08-24,2026-11-04,2,Hold x2,"2026-08-24,2026-11-04"
 Lalithaa Jewellery,Hold,,Continue to hold for now.,2026-08-25,2026-11-04,2,"Add x1, Hold x1","2026-08-25,2026-11-04"
-NSE,Hold,,Hold without fear; long-term investors should treat any sharp decline after the mixed quarter as a buying opportunity.,2026-09-22,2026-11-04,2,"Buy x1, Hold x1","2026-09-22,2026-11-04"
 Escorts Kubota,Hold,,"Hold for now and exit on a rally rather than booking the caller's 31% loss immediately; the company is fundamentally strong, though tractor sales and medium-term conditions remain soft.",2026-11-04,2026-11-04,1,Hold x1,2026-11-04
 Anant Raj,Hold,,"Hold for now; after the demerger, sell the real-estate shares and retain the data-center shares.",2026-11-04,2026-11-04,1,Hold x1,2026-11-04
 BEML,Hold,,Hold and buy on dips.,2026-11-04,2026-11-04,1,Hold x1,2026-11-04

@@ -5,6 +5,10 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 
 | Stock | Latest action | Price / level | What he said | Last suggested | Times (days) | Action history |
 |-------|---------------|---------------|--------------|----------------|--------------|----------------|
+| HDFC Bank | Hold | Bought Rs 725; resistance Rs 870-Rs 880 | Hold for an extremely long-term horizon. | 2026-12-11 | 8 | Hold x5, Buy x2, Accumulate x1 |
+| Nava | Hold | Bought Rs 660 | Hold through the present consolidation. | 2026-12-11 | 5 | Hold x3, Accumulate x2 |
+| Yatharth Hospitals | Sell | Exit on rallies | The stock is slightly weak and the best short-term phase may be over. | 2026-12-11 | 4 | Sell x2, Hold x1, Buy x1 |
+| Gold | Avoid | Below $3,500/oz risks $3,000/oz; India Rs 1,10,000-Rs 1,12,000 | Stay away until clear support is visible. | 2026-12-11 | 4 | Avoid x2, Buy x1, Watch x1 |
 | NCC | Accumulate | caller average Rs 189; stated first target Rs 170-Rs 180 | Average and hold for a medium-term return. | 2026-12-09 | 18 | Hold x11, Accumulate x4, Add x1, Watch x1, Buy x1 |
 | Himadri Speciality Chemical | Watch | not stated | Watch for possible ESG-fund interest. | 2026-12-09 | 2 | Buy x1, Watch x1 |
 | Gujarat Fluorochemicals | Hold | caller already in good profit; brokerage target discussed at Rs 8,829 | Hold with a trailing stop-loss. | 2026-12-09 | 1 | Hold x1 |
@@ -26,9 +30,7 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Hindware Home Innovation | Hold | caller average Rs 238 | Existing holders may wait until the demerger is completed; do not buy solely for the demerger. | 2026-12-02 | 3 | Hold x2, Watch x1 |
 | Viyash Scientific | Hold | caller average Rs 260; confirmation above Rs 260-Rs 270 | Wait through the next quarterly result and hold with patience. | 2026-12-02 | 1 | Hold x1 |
 | Rain Industries | Hold | caller down 20% | Hold the existing position. | 2026-12-02 | 1 | Hold x1 |
-| HDFC Bank | Hold | average Rs 860 | Hold the existing position; fresh investors may buy on declines. | 2026-11-30 | 7 | Hold x4, Buy x2, Accumulate x1 |
 | Waaree Energies | Sell | around Rs 2,800 on a technical rally | Use a rally to exit. | 2026-11-30 | 6 | Watch x2, Buy x1, Hold x1, Avoid x1, Sell x1 |
-| Gold | Watch | support near $3,500 per ounce | Buy for a genuine household need; as an investment, wait for support confirmation. | 2026-11-30 | 3 | Avoid x1, Buy x1, Watch x1 |
 | Bondada Engineering | Hold | possible Rs 340-Rs 350 | Hold the existing position. | 2026-11-30 | 3 | Hold x3 |
 | Acutaas Chemicals | Buy | on declines | Buy on declines rather than chase the current sharp rally. | 2026-11-30 | 3 | Accumulate x1, Hold x1, Buy x1 |
 | Siemens Energy India | Accumulate | closer to Rs 3,000 | Hold existing shares and accumulate fresh positions near Rs 3,000. | 2026-11-30 | 3 | Hold x2, Accumulate x1 |
@@ -181,7 +183,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | Amara Raja | Hold | caller bought at Rs 920; discussed near Rs 745 | Hold with patience. | 2026-10-06 | 1 | Hold x1 |
 | Shadowfax | Buy | — | Prefer as a logistics alternative. | 2026-10-06 | 1 | Buy x1 |
 | Groww | Buy | buy on declines; preferred entry around Rs 170 | Buy every dip. | 2026-10-05 | 4 | Buy x2, Hold x1, Watch x1 |
-| Nava | Hold | near Rs 559 | Hold; the worst appeared to be over and the stock was recovering. | 2026-10-05 | 4 | Accumulate x2, Hold x2 |
 | Ather Energy | Watch | after a strong rally and move into correction | Wait before fresh buying; do not hurry. | 2026-09-30 | 5 | Accumulate x1, Buy x1, Hold x1, Add x1, Watch x1 |
 | Cupid | Avoid | around a P/E of 286 | Do not buy the highly speculative counter. | 2026-09-30 | 4 | Hold x1, Accumulate x1, Watch x1, Avoid x1 |
 | Capstone Services | Buy | current levels for a three-to-five-year horizon | Accumulate for the long term. | 2026-09-30 | 3 | Buy x2, Hold x1 |
@@ -192,7 +193,6 @@ _All calls: Buy / Add / Accumulate / Hold / Reduce / Sell / Avoid / Book Profit 
 | RCF | Watch | caller entry Rs 134 | Wait for quarterly results before deciding whether to average. | 2026-09-29 | 1 | Watch x1 |
 | ABFRL | Watch | caller entry Rs 65 | Wait for quarterly results before deciding whether to average. | 2026-09-29 | 1 | Watch x1 |
 | Lemon Tree Hotels | Sell | switch to Indian Hotels | Move to the larger hotel company favoured by the market. | 2026-09-28 | 3 | Hold x2, Sell x1 |
-| Yatharth Hospitals | Sell | after a rise toward Rs 1,180 and trading near Rs 1,110 | Book partial profit and use a trailing stop on the remainder. | 2026-09-28 | 3 | Hold x1, Buy x1, Sell x1 |
 | Bank of Baroda | Sell | caller was down about 17% | Shift the position to SBI. | 2026-09-28 | 3 | Watch x1, Accumulate x1, Sell x1 |
 | Turtlemint | Buy | current levels after a roughly 30-50% correction | Hold existing shares; only courageous investors should buy for a rebound. | 2026-09-28 | 3 | Hold x1, Watch x1, Buy x1 |
 | Indian Hotels | Buy | by switching from Lemon Tree Hotels | Preferred larger hotel exposure. | 2026-09-28 | 1 | Buy x1 |
